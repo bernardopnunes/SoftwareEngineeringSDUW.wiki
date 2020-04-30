@@ -40,7 +40,7 @@ Group Members:
 9. Yufei Zhang
 ```
 ```html
-Group: Wiki Master
+Group: Wiki
 Frameworks: Django and Flask
 Group Members:
 1. Jiarui Song
