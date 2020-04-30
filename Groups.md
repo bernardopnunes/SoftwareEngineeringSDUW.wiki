@@ -30,7 +30,7 @@ Group: Wiki Master
 Frameworks: Django and Flask
 Group Members:
 1. Shuaicong Yu (@soysc)
-2. Hongrui Lu
+2. Hongrui Lu (@Henry-727)
 3. Junyu An (@annnjunyu)
 4. Chengyuan Cui (@Ccycui)
 5. Runze Tang (@s140335)
