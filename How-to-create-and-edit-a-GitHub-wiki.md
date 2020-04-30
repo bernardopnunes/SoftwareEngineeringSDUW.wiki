@@ -31,18 +31,16 @@ After clicking on the "Create the First Page" button, you will see the following
 [[images/edit_page.png]]
 
 In the editing page, use the first input text field to add a title to your page. Add the main content in the second text area (the largest one). Note that this Wiki page use **Markdown** edit mode. 
-After you finish editing, select the **preview** tab to view how your wiki page looks like. If you are happy with it, press the "Save Page" button.
+After you finish editing, select the **preview** tab to view how your wiki page looks like. 
 
 The "edit message" text field is used to add comments related to the edits you made to the page. Although it is optional, we highly recommend you to specify the changes made. As this is a collaborative Wiki, it is always good to know what was added/changed/removed and its reasons.
 
-After you have done all of above step, you can save the page. The "Save page button" is under the edit message block.
-After you save the page, you will see:
+If you are satisfied with the appearance of your page, press the "Save Page" button. You may see something like the image below. 
+
 
 [[images/edit_and_new_page.png]]
 
-This is the home/main page of your wiki. In this page, you can press "Edit" button to edit the home page. Or you can press "New page" button to create a new wiki page. The editing for new page is like the home page.
-
-
+Congrats! You have just created your home/main page of your Wiki. Click on the "Edit" button to edit your home page or click on the "New Page" button to create a new Wiki page. The process to create and edit new pages are the same. 
 
 <a id="topics" />
 
