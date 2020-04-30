@@ -101,7 +101,7 @@ Group Members:
 ```
 ```html
 Group: Beauty and the Beast
-Frameworks: Django and Springboot
+Frameworks: Flask and SpringMVC
 Group Members:
 1.Xinwei Wei
 2.Nuan Song
