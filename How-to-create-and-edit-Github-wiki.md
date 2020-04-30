@@ -19,13 +19,14 @@ In this page, we will talk about how to create a GitHub page and how to edit it.
 
 1. Create a new GitHub project on your GitHub account
 2. Go to the project repository you have just created
+3. Click on the "Wiki" tab that can be found in the menu bar
+4. Now, click on the "Create the First Page" button
 
 You may see something similar to the image below:
 
 [[images/create_wiki.png]]
 
-3. Click on the "Wiki" tab that can be found in the menu bar
-4. Now, click on the "Create the First Page" button
+
 
 You will see now the following page (a page that you can edit):
 
