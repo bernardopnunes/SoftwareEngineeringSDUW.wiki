@@ -1,5 +1,3 @@
-# How to create and edit a GitHub Wiki
-
 Before we start, we would like to say that this tutorial is based on the [GitHub markdown guides](https://guides.github.com/features/mastering-markdown/)[1] and [adam-p/markdown-here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)[2]. We strongly recommend you to visit these pages for more information. Please, feel free to add new information here if you find it useful!
 
 In this page, we will talk about how to create a GitHub page and how to edit it. Below you will find the list of topics addressed in this tutorial:
@@ -46,33 +44,29 @@ Congrats! You have just created your home/main page of your Wiki. Click on the "
 
 ## How to add topics/sections
 
-After we have our wiki pages, now we can add some topics or sections title to our wiki.
+This is very easy! After creating a Wiki page, you can add some topics/sections to your Wiki. A topic/section is called here as Headings.
 
-In markdown, the title normally called "heading". There are six inbuilt size for the heading, from H1 to H6, and the H1 is the largest while the H6 is the smallest. 
+As in the HTML markup language, the headings size range from H1 (largest) to H6 (smallest). Here, the size of the headings is specified by the number of hashtags (#) used, e.g, "#" is equivalent to the H1 html tag and "######" is equivalent to the H6 tag. 
 
-The character "#" is setting the heading for page. The number of "#" control the size of heading, e.g, "#" for H1 and "######" for H6. After we use "#", the text behind it will be the heading.
-
-For example, the codes for different size heading are below:
+For example, the following code:
 
 ```html
-# H1
-## H2
-### H3
-#### H4
-##### H5
-###### H6
+# Title H1
+## Title H2
+### Title H3
+#### Title H4
+##### Title H5
+###### Title H6
 ```
-And the corresponding effects for above codes in wiki pages are:
-# H1
-## H2
-### H3
-#### H4
-##### H5
-###### H6
+may result in the following sections/topics:
+# Title H1
+## Title H2
+### Title H3
+#### Title H4
+##### Title H5
+###### Title H6
 
-Then, you can change the text behind the "#" to your topic title for topic/section title.
-What is more, since there is a division line under the heading for H1 "#" and H2 "##", we suggest you to use H1 and H2 for your topic/section title.
-
+Note that since there is a horizontal rule (line) after headings H1 "#" and H2 "##", we recommend you to use H1 and H2 for your main topic/section titles.
 
 
 <a id="lists" />
