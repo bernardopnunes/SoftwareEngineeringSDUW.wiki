@@ -6,7 +6,7 @@ Group Members:
 3. Rongqing Shi
 4. Wenzheng Yang(@WenzhengYang)
 5. Xiaoying Fan(@fanxiaoy)
-6. Peiyan Hu
+6. Peiyan Hu(@Rutovu)
 7. Xingzhu Wang(@whhcoco)
 8. Yuqi Wang
 9. Shuyi Wang
