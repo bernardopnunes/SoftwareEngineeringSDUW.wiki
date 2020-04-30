@@ -237,33 +237,34 @@ However, we should obey the following rules for this operation:
 
 ## How to add anchor links
 
-When our wiki page is long, it could be difficult for visitor to locate the target section they want. In this case, we may want to add anchor links to the top of our wiki page, which can help visitor to jump to their target section of current wiki page quickly.
+When our Wiki page is long, it can be difficult for a user to locate a section within a page. To help users find a specific section, we often use anchor links. 
 
-Below image shows the anchor link for anchor links of this wiki page:
+The image below illustrates the use of anchor links:
 [[images/anchor.png|width=420px]]
 
-If you click one of the anchor link, you may notice that the page will jump to the corresponding section.
-To achieve this, we can add a "anchor link" at the top of the page at first. Then we can add a kind of "flag" in the middle of the wiki page, which is the position you want the "anchor link" jump to. Normally , the "flag" will be set to the position which is above the target section/topic title.
+If you click on one of the anchor links, the page will scroll to the corresponding section.
 
-For the code of the "anchor link":
+How to do it? For this, we need to create an "anchor link". And, also create an anchor where the anchor link will point to. 
+
+Code for "anchor links":
 ```html
 <a href="#link_name"> Text or description for the link </a>
 
-For the anchor link of this section of this wiki page:
+For the anchor link of this section of this Wiki page:
 
 <a href="#anchor"> How to add anchor links </a>
 ```
 
-And for the code of the "flag":
+Code for the anchor:
 ```html
 <a id="link_name" />
 
-For the flag of this section of this wiki page:
+For the anchor of this section of this Wiki page:
 
 <a id="anchor" />
 ```
 
-Please note that the "link_name" should be the same for one pair of "anchor link" and "flag".
+Note that the "link_name" should be the same for both "anchor link" and "anchor". This is how they link one to the other.
 
 
 
