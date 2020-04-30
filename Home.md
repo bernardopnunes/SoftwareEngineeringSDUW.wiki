@@ -8,7 +8,7 @@ This course is led by @bernardopnunes with the help of our teacher assistants @z
 
 Let's start?!
 
-Do you have a group? If not, go to the [Groups] page.
+Do you have a group? If not, go to the [Groups](Group) page.
 
 Do you know how to use the GitHub Wiki? No? No worries! @zhihengzhou and @dehaiXXX will teach you during the first tutorial. We also prepared a step-by-step guide to help you build your own Wiki papes: [How to create and edit Github wiki](How-to-create-and-edit-Github-wiki).
 
