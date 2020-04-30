@@ -99,3 +99,16 @@ Group Members:
 10. Yiran Wang(@1ran)
 11. Xiaoxuan Wang(@Wiliingwii)
 ```
+```html
+Group: Beauty and the Beast
+Frameworks: Django and Springboot
+Group Members:
+1.Xinwei Wei
+2.Nuan Song
+3.Xiaowen Ma
+4.Zuyao Guo
+5.Rundong Li
+6.Qianyi Zhu
+7.Zhiyu Gu
+8.Zesen Zhu
+```
