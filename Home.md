@@ -1,20 +1,23 @@
 [[images/software_engineering.jpg|width=600px|align=left|float]][1]
 
-Hello World! Welcome to the Software Engineering course, a course offered by [the Australian National University](The-Australian-National-University) and [the Shandong University (SDUW)](The-Shandong-University).
+**Hello World! **
 
-This is a sample wiki for your first part of assignment. In this assignment, you are required to create multiple wiki pages to introduce several programming frameworks in groups (contain 8 to 10 students). You can choose any programming framework as topic, e.g. Django for web development. Please note that different groups should have **different** frameworks as topic.
+Welcome to the Software Engineering course, a course offered by [the Australian National University (ANU)](The-Australian-National-University) and [the Shandong University (SDUW)](The-Shandong-University).
 
-You are welcome to clone this wiki to you local folder and inspect it, you can type below command in your terminal/command-line to clone this wiki:
+This course is led by @bernardopnunes with the help of our teacher assistants @zhihengzhou and @ ---. If you have any questions, do not hesitate to ask us, we are here to help you. You can also contact our class representatives: @ XYZ and @ ZYX.
+
+Let's start?!
+
+Do you have a group? If not, go to the [Groups] page.
+
+Do you know how to use the GitHub Wiki? No? No worries! @zhihengzhou and @dehaiXXX will teach you during the first tutorial. We also prepared a step-by-step guide to help you build your own Wiki papes: [How to create and edit Github wiki](How-to-create-and-edit-Github-wiki).
+
+You can work on this Wiki locally if you prefer. Use the command below in your terminal:
+
 ```html
 git clone https://github.com/bernardopnunes/SoftwareEngineeringSDUW.wiki.git
 ```
-
-In this wiki, we will introduce 
-* [The Australian National University](The-Australian-National-University)
-* [How to create and edit Github wiki](How-to-create-and-edit-Github-wiki)
-
-
-This wiki is inspired by following Github projects' wiki, please feel free to take a look for these wiki(s):
+This Wiki is inspired by the following Github projects:
 * [Netflix/Hystrix](https://github.com/Netflix/Hystrix/wiki#what-is-hystrix)
 * [d3/d3](https://github.com/d3/d3/wiki)
 * [mcMMO-Dev/mcMMO](https://github.com/mcMMO-Dev/mcMMO/wiki)
