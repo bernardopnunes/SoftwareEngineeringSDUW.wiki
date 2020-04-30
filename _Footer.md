@@ -7,7 +7,7 @@ Group Members:
 4. Wenzheng Yang(@WenzhengYang)
 5. Xiaoying Fan(@fanxiaoy)
 6. Peiyan Hu
-7. Xingzhu Wang
+7. Xingzhu Wang(@whhcoco)
 8. Yuqi Wang
 9. Shuyi Wang
 10. Yiran Wang(@1ran)
