@@ -138,12 +138,11 @@ The output will be:
 
 
 
-
 <a id='tables' />
 
 ## How to add tables
 
-Apart from lists and links, we may also want to create tables in our wiki.
+Besides lists and links, you may also want to create tables in our Wiki.
 
 The code for a sample table is:
 ```html
@@ -154,7 +153,7 @@ The code for a sample table is:
 | row 3  col 1  | row 3  col 2  | row 2  col 3  |
 ```
 
-The table will be:
+The output will be:
 
 | Head 1        | Head 2        | Head 3        |
 | ------------- |:-------------:| -------------:|
@@ -168,24 +167,24 @@ The table will be:
 
 ## How to add images
 
-To make our wiki visual appealing, we may want to add images to our wiki. 
 
-Basically, there are two ways to add images.
-The first one is loading online images directly by using its url. The grammar for this is similar to the links:
+Basically, there are two ways to add images to your Wiki.
+The first is using the image URL. 
+For example:
 ```html
 ![Alt text](image url)
 
-For example:
+Or, more specifically:
 
 ![Alt text](https://seofiles.s3.amazonaws.com/seo/media/cache/6b/0b/6b0b91e1e3f3cc4c4244d8d5b1740944.jpg)
 ```
 
-The image for example code is:
+The output for the code above will be:
 ![Alt text](https://seofiles.s3.amazonaws.com/seo/media/cache/6b/0b/6b0b91e1e3f3cc4c4244d8d5b1740944.jpg)[2]
 
-Please note that the extension of the image url should be a valid image extension (e.g. jpg, jpeg, png...)
+Note that the file extension must be a valid one such as jpg, jpeg, png.
 
-The second one is upload your local images to the wiki. It is more complex than the online one, but this way is more stable than previous one because the online url may become invalid somedays. 
+You can also upload your local images to your Wiki. It is a bit more complex than the first method, but safer as the image will be hosted on your Wiki and not on someone's else Web site (if they delete, the image will no longer be shown no your Wiki). 
 
 To achieve it, we should clone the wiki project to our local path first. You can choose any path in your laptop as the source folder for the project. Then open the terminal/command-line in the source folder and type in:
 ```html
