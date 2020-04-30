@@ -90,7 +90,7 @@ Unordered list:
 * Item
 ```
 
-And the code will show us:
+This codes will generate the following output:
 
 Ordered list:
 1. Item 1
@@ -108,35 +108,34 @@ Unordered list:
 
 ## How to create internal and external links
 
-When we constructing our wiki, we may want to add some links in to the page. For now, we would like to introduce you two kinds of the link:
-* Internal links: Links will go to the pages in your wiki/website
-* External links: Links will go to other website (e.g. Baidu, wikipedia)
+Wikis may have two different types of links: 
+* Internal links: Links that point to other pages within your Wiki; and,
+* External links: Links that point to external pages, e.g., another Web site (e.g. Baidu, Wikipedia).
 
-For internal link, we can use the relative path to redirect:
+To create an internal link, it is necessary to specify it in two parts:
 ```html
-[Text or description for the link](relative path for the internal link)
+[title/description of the link](relative path for the internal link)
 ```
 
-For example, in this sample wiki, we have two more wiki pages which are "Home.md" and "The-Australian-National-University.md". Then, the code for redirecting to these pages is:
+For example, in this Wiki, we have at least these two other pages: "Home.md" and "The-Australian-National-University.md". Thus, to create a link to them, we need to write the following code:
 ```html
 * [Text for Home link](Home)
 * [Text for ANU link](The-Australian-National-University)
 ```
 
-And it will show us:
+The output of this code is:
 * [Text for Home link](Home)
 * [Text for ANU link](The-Australian-National-University)
 
-For external links, the grammar is same as the internal link, but we should use the absolute url address as the link.
-For example, the code:
+To create an external link, use the absolute URL address.
+For example:
 ```html
 * [Concept of programming framework in "zhihu"](https://www.zhihu.com/question/325988088)
 ```
 
-will show:
+The output will be:
 * [Concept of programming framework in "zhihu"](https://www.zhihu.com/question/325988088)
 
-By using the links, we can make the visitor redirect to other pages easily.
 
 
 
