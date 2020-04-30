@@ -31,11 +31,9 @@ After clicking on the "Create the First Page" button, you will see the following
 [[images/edit_page.png]]
 
 In the editing page, use the first input text field to add a title to your page. Add the main content in the second text area (the largest one). Note that this Wiki page use **Markdown** edit mode. 
+After you finish editing, select the **preview** tab to view how your wiki page looks like. If you are happy with it, press the "Save Page" button.
 
-
-After we finish editing, we can press the **preview** button to inspect the wiki page. Make sure you have preview the editing and the page is showing what you want before saving the page.
-
-The "edit message" in above edit page is the message you want to add for this edit. It is like the message when you commit codes to Github. Although it is optional, we highly suggest you to add what you have done in this edit in the message. Because it can help the group works.
+The "edit message" text field is used to add comments related to the edits you made to the page. Although it is optional, we highly recommend you to specify the changes made. As this is a collaborative Wiki, it is always good to know what was added/changed/removed and its reasons.
 
 After you have done all of above step, you can save the page. The "Save page button" is under the edit message block.
 After you save the page, you will see:
