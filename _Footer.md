@@ -1,6 +1,6 @@
 Group: The Beauties
 
-Frameworks: Django and bottle
+Frameworks: Django and Bottle
 
 Group Members:
 1. Jiayu Wang
