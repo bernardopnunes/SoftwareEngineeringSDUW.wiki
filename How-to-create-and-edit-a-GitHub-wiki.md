@@ -1,4 +1,4 @@
-# How to create and edit GitHub Wiki
+# How to create and edit a GitHub Wiki
 
 Before we start, we would like to say that this tutorial is based on the [GitHub markdown guides](https://guides.github.com/features/mastering-markdown/)[1] and [adam-p/markdown-here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)[2]. We strongly recommend you to visit these pages for more information. Please, feel free to add new information here if you find it useful!
 
@@ -22,13 +22,11 @@ In this page, we will talk about how to create a GitHub page and how to edit it.
 3. Click on the "Wiki" tab that can be found in the menu bar
 4. Now, click on the "Create the First Page" button
 
-You may see something similar to the image below:
+Check the image below:
 
 [[images/create_wiki.png]]
 
-
-
-You will see now the following page (a page that you can edit):
+After clicking on the "Create the First Page" button, you will see the following page (a page that you can edit):
 
 [[images/edit_page.png]]
 
