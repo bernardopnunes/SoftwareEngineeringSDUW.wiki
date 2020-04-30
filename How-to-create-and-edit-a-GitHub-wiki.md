@@ -236,7 +236,7 @@ In this case, the image name is "software_engineering.jpg" and it is in the imag
 ```
 
 The image for example is shown below, which is same to the online example.
-[[images/software_engineering.jpg]][2]
+[[images/software_engineering.jpg|600px]][2]
 
 However, we should obey the following rules for this operation:
 * Please make sure the project is **up-to-date** before you adding the images to your local project folder.
@@ -251,7 +251,7 @@ However, we should obey the following rules for this operation:
 When our wiki page is long, it could be difficult for visitor to locate the target section they want. In this case, we may want to add anchor links to the top of our wiki page, which can help visitor to jump to their target section of current wiki page quickly.
 
 Below image shows the anchor link for anchor links of this wiki page:
-[[images/anchor.png]]
+[[images/anchor.png|width=420px]]
 
 If you click one of the anchor link, you may notice that the page will jump to the corresponding section.
 To achieve this, we can add a "anchor link" at the top of the page at first. Then we can add a kind of "flag" in the middle of the wiki page, which is the position you want the "anchor link" jump to. Normally , the "flag" will be set to the position which is above the target section/topic title.
