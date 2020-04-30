@@ -30,7 +30,8 @@ After clicking on the "Create the First Page" button, you will see the following
 
 [[images/edit_page.png]]
 
-In the editing page, you can type any content you want in the edit text block (the largest one). The top text block is for editing the page's title/topic. Please note that the wiki page here use **markdown** language mainly. 
+In the editing page, use the first input text field to add a title to your page. Add the main content in the second text area (the largest one). Note that this Wiki page use **Markdown** edit mode. 
+
 
 After we finish editing, we can press the **preview** button to inspect the wiki page. Make sure you have preview the editing and the page is showing what you want before saving the page.
 
