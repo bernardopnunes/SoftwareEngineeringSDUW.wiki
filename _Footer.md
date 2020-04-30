@@ -1,7 +1,5 @@
-Group: The Beauties
-
-Frameworks: Django and Bottle
-
+Group: The Beauties\
+Frameworks: Django and Bottle\
 Group Members:
 1. Jiayu Wang
 2. Xuehan Liu
