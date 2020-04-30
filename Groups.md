@@ -70,7 +70,7 @@ Group Members:
 
 ```html
 Group:California
-Frameworks:Django and Bottle
+Frameworks:Django and SpringMVC
 Group Members:
 1.Zhang Yiqun(@YiqunZhang)
 2.Xu Yuang (@itwai)
