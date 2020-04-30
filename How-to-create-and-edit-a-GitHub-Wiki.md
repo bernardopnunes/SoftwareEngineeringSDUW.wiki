@@ -71,13 +71,13 @@ Note that since there is a horizontal rule (line) after headings H1 "#" and H2 "
 
 <a id="lists" />
 
-## How to create ordered or unordered lists
+## How to create ordered and unordered lists
 
-Sometimes we want to add lists to our wiki. There are two types of list in markdown:
-* The first one is ordered list, which means there is a numeric label for each item. It is normally used when the items in this list have a order.
-* The second one is unordered list, which means the label for item is not a numeric number. It is normally used when the items in this list are equally important.
+There are two types of lists using the Markdown editing mode:
+* The ordered list (1, 2, 3...N). It is often used when the items described follows a specific order.
+* And, the unordered list (bullet list). It is often used when the items described does not follow a specific order or are equally important.
 
-The code for above two lists are:
+The code for the two lists is presented below:
 ```html
 Ordered list:
 1. Item 1
