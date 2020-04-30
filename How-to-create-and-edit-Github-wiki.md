@@ -244,7 +244,7 @@ However, we should obey the following rules for this operation:
 When our wiki page is long, it could be difficult for visitor to locate the target section they want. In this case, we may want to add anchor links to the top of our wiki page, which can help visitor to jump to their target section of current wiki page quickly.
 
 Below image shows the anchor link for anchor links of this wiki page:
-[[images/anchor.png|width=600px]]
+[[images/anchor.png|width=420px]]
 
 If you click one of the anchor link, you may notice that the page will jump to the corresponding section.
 To achieve this, we can add a "anchor link" at the top of the page at first. Then we can add a kind of "flag" in the middle of the wiki page, which is the position you want the "anchor link" jump to. Normally , the "flag" will be set to the position which is above the target section/topic title.
