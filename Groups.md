@@ -29,15 +29,15 @@ ADD YOUR GROUP AND FRAMEWORKS HERE:
 Group: Wiki Master
 Frameworks: Django and Flask
 Group Members:
-1. Shuaicong Yu
+1. Shuaicong Yu (@soysc)
 2. Hongrui Lu
-3. Junyu An
-4. Chengyuan Cui
-5. Runze Tang
-6. Haoyu Xi
-7. Hongxiang Zhang
-8. Richeng Zhang
-9. Yufei Zhang
+3. Junyu An (@annnjunyu)
+4. Chengyuan Cui (@Ccycui)
+5. Runze Tang (@s140335)
+6. Haoyu Xi (@xhy1599)
+7. Hongxiang Zhang (@harrison4anewbe)
+8. Richeng Zhang (@discoverduau)
+9. Yufei Zhang (@zhangyufei233)
 ```
 ```html
 Group: Wiki
