@@ -6,7 +6,7 @@ This is a sample wiki for your first part of assignment. In this assignment, you
 
 You are welcome to clone this wiki to you local folder and inspect it, you can type below command in your terminal/command-line to clone this wiki:
 ```html
-git clone https://github.com/bernardopnunes/Software_Engineering_Wiki.wiki.git
+git clone https://github.com/bernardopnunes/SoftwareEngineeringSDUW.wiki.git
 ```
 
 In this wiki, we will introduce 
