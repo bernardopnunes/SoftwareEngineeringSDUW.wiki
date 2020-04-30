@@ -1,6 +1,6 @@
 [[images/software_engineering.jpg|width=600px|align=left|float]][1]
 
-**Hello World! **
+**Hello World!**
 
 Welcome to the Software Engineering course, a course offered by [the Australian National University (ANU)](The-Australian-National-University) and [the Shandong University (SDUW)](The-Shandong-University).
 
@@ -8,7 +8,7 @@ This course is led by @bernardopnunes with the help of our teacher assistants @z
 
 Let's start?!
 
-Do you have a group? If not, go to the [Groups](Group) page.
+Do you have a group? If not, go to the [Groups](Groups) page.
 
 Do you know how to use the GitHub Wiki? No? No worries! @zhihengzhou and @dehaiXXX will teach you during the first tutorial. We also prepared a step-by-step guide to help you build your own Wiki papes: [How to create and edit Github wiki](How-to-create-and-edit-Github-wiki).
 
