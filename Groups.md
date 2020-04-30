@@ -25,3 +25,17 @@ _Now, if another group, say Group 3, also chooses Django and Flask, they will ha
 ***
 
 ADD YOUR GROUP AND FRAMEWORKS HERE:
+```html
+Group: Wiki Master
+Frameworks: Django and Flask
+Group Members:
+1. Shuaicong Yu
+2. Hongrui Lu
+3. Junyu An
+4. Chengyuan Cui
+5. Runze Tang
+6. Haoyu Xi
+7. Hongxiang Zhang
+8. Richeng Zhang
+9. Yufei Zhang
+```
