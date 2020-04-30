@@ -1,9 +1,11 @@
-This page is a tutorial page for Github wiki. This tutorial is based on [Github markdown guides](https://guides.github.com/features/mastering-markdown/)[1] and [adam-p/markdown-here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)[2]. Please feel free to have a look for the original site.
+# How to create and edit GitHub Wiki
 
-In this page, we will talk about how to create a Github page and how to edit it. Below are quick links for different part of this tutorial:
-* <a href="#create"> How to create, edit, and add new Github wiki page </a>
-* <a href="#topics"> How to add topic/section title </a>
-* <a href="#lists"> How to create ordered or unordered lists </a>
+Before we start, we would like to say that this tutorial is based on the [GitHub markdown guides](https://guides.github.com/features/mastering-markdown/)[1] and [adam-p/markdown-here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)[2]. We strongly recommend you to visit these pages for more information. Please, feel free to add new information here if you find it useful!
+
+In this page, we will talk about how to create a GitHub page and how to edit it. Below you will find the list of topics addressed in this tutorial:
+* <a href="#create"> How to create, edit, and add a new GitHub Wiki page </a>
+* <a href="#topics"> How to add a topic/section title </a>
+* <a href="#lists"> How to create ordered and unordered lists </a>
 * <a href="#links"> How to create internal and external links </a>
 * <a href="#tables"> How to add tables </a>
 * <a href="#images"> How to add images </a>
@@ -13,17 +15,23 @@ In this page, we will talk about how to create a Github page and how to edit it.
 
 <a id="create" />
 
-## How to create, edit, and add new Github wiki page
+## How to create, edit, and add new GitHub Wiki page
 
-First, create a new Github project, then go the the project page in your browser, then you can see:
+1. Create a new GitHub project on your GitHub account
+2. Go to the project repository you have just created
+
+You may see something similar to the image below:
 
 [[images/create_wiki.png]]
 
-In above page, click the "wiki" button in the menu bar, then click the "Create the first page" button. After that, you'll see the edit page in your browser:
+3. Click on the "Wiki" tab that can be found in the menu bar
+4. Now, click on the "Create the First Page" button
+
+You will see now the following page (a page that you can edit):
 
 [[images/edit_page.png]]
 
-In the edit page, you can type any content you want in the edit text block (the largest one). The top text block is for editing the page's title/topic. Please note that the wiki page here use **markdown** language mainly. 
+In the editing page, you can type any content you want in the edit text block (the largest one). The top text block is for editing the page's title/topic. Please note that the wiki page here use **markdown** language mainly. 
 
 After we finish editing, we can press the **preview** button to inspect the wiki page. Make sure you have preview the editing and the page is showing what you want before saving the page.
 
@@ -244,7 +252,7 @@ However, we should obey the following rules for this operation:
 When our wiki page is long, it could be difficult for visitor to locate the target section they want. In this case, we may want to add anchor links to the top of our wiki page, which can help visitor to jump to their target section of current wiki page quickly.
 
 Below image shows the anchor link for anchor links of this wiki page:
-[[images/anchor.png|width=420px]]
+[[images/anchor.png]]
 
 If you click one of the anchor link, you may notice that the page will jump to the corresponding section.
 To achieve this, we can add a "anchor link" at the top of the page at first. Then we can add a kind of "flag" in the middle of the wiki page, which is the position you want the "anchor link" jump to. Normally , the "flag" will be set to the position which is above the target section/topic title.
