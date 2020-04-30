@@ -1,1 +1,0 @@
-[Home](Home) | [ANU](The-Australian-National-University) | [How to](How-to-create-and-edit-Github-wiki)
