@@ -5,7 +5,7 @@ Group Members:
 2. Xuehan Liu(@lxhwww)
 3. Rongqing Shi
 4. Wenzheng Yang(@WenzhengYang)
-5. Xiaoying Fan
+5. Xiaoying Fan(@fanxiaoy)
 6. Peiyan Hu
 7. Xingzhu Wang
 8. Yuqi Wang
