@@ -1,10 +1,9 @@
 [[images/software_engineering.jpg|width=600px|align=left|float]][1]
 
 **Hello World!**
-
 Welcome to the Software Engineering course, a course offered by [the Australian National University (ANU)](The-Australian-National-University) and [the Shandong University (SDUW)](The-Shandong-University).
 
-This course is led by @bernardopnunes with the help of our teacher assistants @zhihengzhou and @ ---. If you have any questions, do not hesitate to ask us, we are here to help you. You can also contact our class representatives: @ XYZ and @ ZYX.
+This course is led by @bernardopnunes with the help of our teacher assistants @zhihengzhou and @ dehaizhao. If you have any questions, do not hesitate to ask us, we are here to help you. You can also contact our class representatives: @ XYZ and @ ZYX.
 
 Let's start?!
 
