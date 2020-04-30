@@ -184,9 +184,9 @@ The output for the code above will be:
 
 Note that the file extension must be a valid one such as jpg, jpeg, png.
 
-You can also upload your local images to your Wiki. It is a bit more complex than the first method, but safer as the image will be hosted on your Wiki and not on someone's else Web site (if they delete, the image will no longer be shown no your Wiki). 
+You can also upload your local images to your Wiki. It is a bit more complex than the first method, but safer as the image will be hosted on your Wiki and not on someone's else Web site (if they delete, the image will no longer be shown on your Wiki). 
 
-To achieve it, we should clone the wiki project to our local path first. You can choose any path in your laptop as the source folder for the project. Then open the terminal/command-line in the source folder and type in:
+To upload an image, you must clone the Wiki project to your local computer first. You can choose any path in your computer as the source folder for your project. After that, open the terminal/command-line in the source folder and type in:
 ```html
 git clone project_url
 
@@ -195,41 +195,41 @@ To clone this wiki:
 git clone https://github.com/bernardopnunes/SoftwareEngineeringSDUW.wiki.git
 ```
 
-You can find your wiki url in your Github wiki page. The url is around the right-bottom of the page.
+You can find your Wiki URL in your GitHub Wiki page. The URL is on the right side of the Wiki's page.
 
-If your already clone the project to your laptop, you can **go the project folder** and type in following code in terminal/command-line to update the project:
+After cloning the project to your computer, you can **go to the project folder**, and type the following command in the terminal/command-line, to update your project:
 ```html
 git pull project_url
 
-To update this wiki:
+If you are working with the course's Wiki, use the following command (be careful and be sure you are doing the right thing!):
 
 git pull https://github.com/bernardopnunes/SoftwareEngineeringSDUW.wiki.git
 ```
 
-After you have the **newest** version of project in your laptop, you can add images to the project folder. We suggest you to have a folder for images only. In this case, you can create a folder called "images" in your **project folder**. Then you can move any local image you want to the "images" folder.
+After that, you will have the **newest** version of the project in your computer, you can add images to the project folder. We recommend you to create a folder specific for images (it will help to organize the files). For example, in this case, you can create a folder called "images" in your **project folder**. Then you can move any local image you want to the "images" folder.
 
-After that, we need to push the project back to the Github to upload all the images to your online wiki. By doing this, we should open the terminal/command-line in the project folder and type in:
+Good! Now, we need to push the project back to the GitHub to upload all the images to your online Wiki. By doing this, we should open the terminal/command-line in the project folder and type the following command:
 ```html
 git add .
 git commit -m "Add images"
 git push -u origin master
 ```
 
-Now, we have uploaded the images into the Github wiki. To add the local images to the wiki, we can just simply use the code:
+Now, we have uploaded the images into the GitHub wiki. To add the local images to the Wiki, we can just simply use the following command:
 ```html
 [[your images path]]
 
-In this case, the image name is "software_engineering.jpg" and it is in the images folder. Then the code should be
+In this case, the image name is "software_engineering.jpg" and it is in the images folder. Then, the code should be:
 
 [[images/software_engineering.jpg]]
 ```
 
-The image for example is shown below, which is same to the online example.
+The image shown below is the same as the one used in the online example.
 [[images/software_engineering.jpg|600px]][2]
 
 However, we should obey the following rules for this operation:
 * Please make sure the project is **up-to-date** before you adding the images to your local project folder.
-* Please **do not make any change** while someone is uploading the images.
+* Please **do not make any changes** while someone is uploading images.
 
 
 
