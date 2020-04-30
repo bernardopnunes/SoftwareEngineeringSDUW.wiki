@@ -1,6 +1,6 @@
 [[images/software_engineering.jpg|width=600px|align=left|float]][1]
 
-Welcome to the sample wiki for Software engineering course for SDUW (2020)! 
+Hello World! Welcome to the Software Engineering course, a course offered by [the Australian National University](The-Australian-National-University) and [the Shandong University (SDUW)](The-Shandong-University).
 
 This is a sample wiki for your first part of assignment. In this assignment, you are required to create multiple wiki pages to introduce several programming frameworks in groups (contain 8 to 10 students). You can choose any programming framework as topic, e.g. Django for web development. Please note that different groups should have **different** frameworks as topic.
 
