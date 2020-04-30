@@ -196,7 +196,7 @@ git clone project_url
 
 To clone this wiki:
 
-git clone https://github.com/ZhihengZhou/Software_Engineering_Wiki.wiki.git
+git clone https://github.com/bernardopnunes/SoftwareEngineeringSDUW.wiki.git
 ```
 
 You can find your wiki url in your Github wiki page. The url is around the right-bottom of the page.
@@ -207,7 +207,7 @@ git pull project_url
 
 To update this wiki:
 
-git pull https://github.com/ZhihengZhou/Software_Engineering_Wiki.wiki.git
+git pull https://github.com/bernardopnunes/SoftwareEngineeringSDUW.wiki.git
 ```
 
 After you have the **newest** version of project in your laptop, you can add images to the project folder. We suggest you to have a folder for images only. In this case, you can create a folder called "images" in your **project folder**. Then you can move any local image you want to the "images" folder.
