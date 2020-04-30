@@ -18,7 +18,7 @@ _Note that if different groups choose the same Framework (e.g., Django), the con
 
 _In addition, all groups must describe TWO different Frameworks. If one group chooses to work with Django and Flask, no other group will be able to work with both. We will use the first-come, first-served basis to determine which group can work with the chosen Frameworks._
 
-_For example: Group 1 chooses Django and Flask; and, Group 2 chooses Django and Ruby on Rails. This is OK, as there is at least one Framework in each group that is different._
+_For example: Group 1 chooses Django and Flask; and, Group 2 chooses Django and Ruby on Rails. This is OK, as there is at least one Framework in each group that is different. However, must groups must contribute to the Django Wiki page with, at least, the minimum number of words required._
 
 _Now, if another group, say Group 3, also chooses Django and Flask, they will have to change the chosen Frameworks (at least one of them), as Group 1 chose them first._
 
