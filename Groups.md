@@ -112,3 +112,17 @@ Group Members:
 7.Zhiyu Gu
 8.Zesen Zhu
 ```
+```html
+Group: 9-up
+Frameworks: PHPthink and SSH
+Group Members:
+1. Xiaoyu Liu(@liuxiaoyu1104)
+2. Jiawei Du(@jiawei0114)
+3. Yuchen Fang@Yuchen1108
+4. Yushu Gao(@Diana-Gao)
+5. Bowei Wang (@CarlGGbo) 
+6. Jifeng Li (@LiJifeng-Reed)
+7. Jiayin Chen（@cjy2001）
+8. Junru He(@Jane-HJR)
+9. Yuqi Huang(@Mars2056)
+```
