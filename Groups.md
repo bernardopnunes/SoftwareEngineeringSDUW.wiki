@@ -87,7 +87,7 @@ Group Members:
 Group: The Beauties
 Frameworks: Django and Bottle
 Group Members:
-1. Jiayu Wang
+1. Jiayu Wang(@Jiayu-Wang)
 2. Xuehan Liu(@lxhwww)
 3. Rongqing Shi
 4. Wenzheng Yang(@WenzhengYang)
