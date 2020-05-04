@@ -40,16 +40,16 @@ Group Members:
 9. Yufei Zhang (@zhangyufei233)
 ```
 ```html
-Group: Wiki
+Group: right light team
 Frameworks: Django and tornado
 Group Members:
-1. Jiarui Song
-2. Yucheng Liu
-3. Kangdao Liu
-4. Shihao Wang
+1. Jiarui Song (@BY-sjr)
+2. Yucheng Liu (@MapleSea777)
+3. Kangdao Liu (@JackLiu-Zbc)
+4. Shihao Wang (@pppfl-y)
 5. Ruibo Cheng
-6. YU Han
-7. Ao Gao
+6. YU Han (@hy-1019)
+7. Ao Gao (@LeuE)
 8. Guangyu DU
 ```
 ```html
@@ -87,7 +87,7 @@ Group Members:
 Group: The Beauties
 Frameworks: Django and Bottle
 Group Members:
-1. Jiayu Wang(@Jiayu-Wang)
+1. Jiayu Wang
 2. Xuehan Liu(@lxhwww)
 3. Rongqing Shi
 4. Wenzheng Yang(@WenzhengYang)
