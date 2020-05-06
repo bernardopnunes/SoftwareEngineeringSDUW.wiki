@@ -24,7 +24,8 @@ _Now, if another group, say Group 3, also chooses Django and Flask, they will ha
 
 ***
 
-ADD YOUR GROUP AND FRAMEWORKS HERE:
+List of Groups
+
 ```html
 Group: Wiki Master
 Frameworks: Django and Flask
