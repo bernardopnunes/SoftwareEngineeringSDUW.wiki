@@ -154,3 +154,18 @@ Group Members:
 8.Shaofei Xu(@Sophie973)
 9.Rao Wang(@Wendy-rao)
 ```
+```html
+Group: The Hateful Eight
+
+Frameworks: Django and turbogears
+
+Group:
+Zekai Guo
+Zhiling Li
+Yunsheng Chang
+Yuanyuchen Li
+Yujian Huang
+Xunhai Liu
+Lin Long
+Songjiang Xie
+```
