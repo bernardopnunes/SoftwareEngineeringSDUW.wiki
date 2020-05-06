@@ -182,7 +182,7 @@ Group Members:
 Group: Seven Dwarves
 Frameworks: Django and SSH
 Group Members:
-1. Zekai Song
+1. Zekai Song(@Alice-szk)
 2. Hongzheng Guan
 3. Yaqing Zhang(zyqDemon)
 4. Hongrui Zhu
