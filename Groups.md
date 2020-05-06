@@ -156,10 +156,8 @@ Group Members:
 ```
 ```html
 Group: The Hateful Eight
-
 Frameworks: Django and turbogears
-
-Group:
+Group Members:
 1. Zekai Guo
 2. Zhiling Li
 3. Yunsheng Chang
