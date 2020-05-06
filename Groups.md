@@ -63,7 +63,7 @@ Group Members:
 4. Jiaming Gu(@olivergu6657688)
 5. Kaixun Jiang
 6. Weize Kong(@kongkk233)
-7. Lihao Sun
+7. Lihao Sun(@sunlihao2018)
 8. Xiaonan Zhao
 9. Yangbohan Miao(@S1mp13)
 10. Tianhao Sun (@stickice)
