@@ -95,7 +95,7 @@ Group Members:
 5. Xiaoying Fan(@fanxiaoy)
 6. Peiyan Hu(@Rutovu)
 7. Xingzhu Wang(@whhcoco)
-8. Yuqi Wang
+8. Yuqi Wang(@wyqw)
 9. Shuyi Wang(@Wangsyy)
 10. Yiran Wang(@1ran)
 11. Xiaoxuan Wang(@Wiliingwii)
