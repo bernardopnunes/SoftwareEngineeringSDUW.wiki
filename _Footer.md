@@ -1,5 +1,7 @@
 Group: Team Wang
+
 Frameworks: Vue.js and React.js
+
 Group Members:
 1. Li Yang 
 2. Nie Jiayu ((@NYYY0421)
