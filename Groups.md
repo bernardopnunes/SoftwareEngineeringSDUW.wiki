@@ -104,14 +104,14 @@ Group Members:
 Group: Beauty and the Beast
 Frameworks: Flask and SpringMVC
 Group Members:
-1.Xinwei Wei
-2.Nuan Song
-3.Xiaowen Ma
-4.Zuyao Guo
-5.Rundong Li
-6.Qianyi Zhu
-7.Zhiyu Gu
-8.Zesen Zhu
+1.Xinwei Wei(@vipbuddy)
+2.Nuan Song(@songnuan007)
+3.Xiaowen Ma(@xwwwM)
+4.Zuyao Guo(@zu-yao)
+5.Rundong Li(@Mark-Lii)
+6.Qianyi Zhu(@thousand-one)
+7.Zhiyu Gu(@kreamyu)
+8.Zesen Zhu(@zzs8026)
 ```
 ```html
 Group: 9-up
