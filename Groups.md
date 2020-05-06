@@ -169,3 +169,14 @@ Group:
 7. Lin Long
 8. Songjiang Xie
 ```
+```html
+Group: Petty and Low Group
+Frameworks: Vue.js and Bootstrap
+Group Members:
+1. Yongrui Zhao (@YongRuiZhao)
+2. Chenhe Du (@Edward-HE)
+3. Jianhang Wang 
+4. Lai Xu 
+5. Menglong Xing (@lalalawowowo)
+6. Shuaijie Xu 
+```
