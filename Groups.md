@@ -188,7 +188,7 @@ Group Members:
 2. Hongzheng Guan
 3. Yaqing Zhang
 4. Hongrui Zhu
-5. Ruilong Wang(@Will-Turner-What-Ever)
+5. Ruilong Wang (@Will-Turner-What-Ever)
 6. Jingkai Zhou
 7. Jiale Zhao
 ```
