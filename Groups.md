@@ -175,7 +175,7 @@ Frameworks: Vue.js and Bootstrap
 Group Members:
 1. Yongrui Zhao (@YongRuiZhao)
 2. Chenhe Du (@Edward-HE)
-3. Jianhang Wang 
+3. Jianhang Wang (@2016236566)
 4. Lai Xu 
 5. Menglong Xing (@lalalawowowo)
 6. Shuaijie Xu 
