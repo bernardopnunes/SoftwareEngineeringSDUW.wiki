@@ -66,7 +66,7 @@ Group Members:
 7. Lihao Sun
 8. Xiaonan Zhao
 9. Yangbohan Miao
-10. Tianhao Sun
+10. Tianhao Sun (@stickice)
 ```
 
 ```html
