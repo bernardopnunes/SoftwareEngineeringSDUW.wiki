@@ -178,5 +178,5 @@ Group Members:
 3. Jianhang Wang (@2016236566)
 4. Lai Xu 
 5. Menglong Xing (@lalalawowowo)
-6. Shuaijie Xu 
+6. Shuaijie Xu (@transcriptase947)
 ```
