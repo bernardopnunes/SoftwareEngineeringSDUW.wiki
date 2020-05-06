@@ -59,7 +59,7 @@ Frameworks: Ember and Angular
 Group Members:
 1. Zijun Wang
 2. Jia Gao
-3. Huachen Gao
+3. Huachen Gao(@GaoHchen)
 4. Jiaming Gu(@olivergu6657688)
 5. Kaixun Jiang
 6. Weize Kong(@kongkk233)
