@@ -62,7 +62,7 @@ Group Members:
 3. Huachen Gao
 4. Jiaming Gu(@olivergu6657688)
 5. Kaixun Jiang
-6. Weize Kong
+6. Weize Kong(@kongkk233)
 7. Lihao Sun
 8. Xiaonan Zhao
 9. Yangbohan Miao
