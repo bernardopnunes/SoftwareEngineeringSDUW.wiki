@@ -1,5 +1,7 @@
 Group: The Hateful Eight 
+
 Frameworks: Django and turbogears
+
 Group Members:     
 1. Zekai Guo   
 2. Zhiling Li
