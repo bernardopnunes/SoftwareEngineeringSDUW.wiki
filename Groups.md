@@ -58,7 +58,7 @@ Group:dsNo1
 Frameworks: Ember and Angular
 Group Members:
 1. Zijun Wang
-2. Jia Gao
+2. Jia Gao(@gaojia1999)
 3. Huachen Gao(@GaoHchen)
 4. Jiaming Gu(@olivergu6657688)
 5. Kaixun Jiang
