@@ -131,14 +131,14 @@ Group Members:
 Group: EDG  
 Frameworks: Spring and SpringMVC  
 Group Members:     
-1. Yimin Zhang     
+1. Yimin Zhang(@xiaozhuzhu2333)     
 2. Yizhao Yang  
 3. Zhao Xu  
 4. Rui Zhang  
 5. Junyi Li  
 6. Chen Wang  
 7. Mengdian Xie  
-8. Mengjie Liu  
+8. Mengjie Liu(@liumengjie0119)  
 ```
 ```html
 Group: goodgood
