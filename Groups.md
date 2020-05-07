@@ -193,9 +193,7 @@ Group Members:
 
 ```html
 Group: Team Wang
-
 Frameworks: Vue.js and React.js
-
 Group Members:
 1. Li Yang 
 2. Nie Jiayu ((@NYYY0421)
@@ -205,6 +203,6 @@ Group Members:
 6. Pang Yuntian (@KP71)
 7. Wang Hongzhe (@dzbwwwhz)
 8. Cao Zidi (@Sean-9)
-9. Chen Yiming
-10. Sun Yuze
+9. Chen Yiming (@schalker-cn)
+10. Sun Yuze (@Fury1004)
 ```
