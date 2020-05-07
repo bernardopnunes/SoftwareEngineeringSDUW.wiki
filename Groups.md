@@ -115,7 +115,7 @@ Group Members:
 ```
 ```html
 Group: 9-up
-Frameworks: PHPthink and SSH
+Frameworks: Vue.js and SSH
 Group Members:
 1. Xiaoyu Liu(@liuxiaoyu1104)
 2. Jiawei Du(@jiawei0114)
