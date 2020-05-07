@@ -3,7 +3,7 @@ Django is an open-source framework for Web development. And the underlying code 
 # Design of Django
 For now, Django has become the web developer's first choice. It obeys the MVC design model, which represents Model, View, and Controller.
 |   layer  |            function                         |
-|:---------|--------------------------------------------:|
-|  Model   |Dealing with data. exp: How to access data...|
-|  view    |Dealing with the appearance                  |
+|:---------:|:--------------------------------------------|
+|Model|Dealing with data. exp: How to access data...|
+|view|Dealing with the appearance                  |
 |Controller|Dealing with logic between model and template|
