@@ -61,7 +61,7 @@ Group Members:
 2. Jia Gao(@gaojia1999)
 3. Huachen Gao(@GaoHchen)
 4. Jiaming Gu(@olivergu6657688)
-5. Kaixun Jiang
+5. Kaixun Jiang (@deep-kaixun)
 6. Weize Kong(@kongkk233)
 7. Lihao Sun(@sunlihao2018)
 8. Xiaonan Zhao
