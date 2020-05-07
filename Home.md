@@ -4,6 +4,8 @@
 
 [Review](https://github.com/dehaitest/SDUWdemo/wiki/Review)
 
+[Have fun](https://ncase.me/trust/)
+
 Welcome to the Software Engineering course, a course offered by [the Australian National University (ANU)](The-Australian-National-University) and [the Shandong University (SDUW)](The-Shandong-University).
 
 This course is led by @bernardopnunes with the help of our teacher assistants @zhihengzhou and @ dehaizhao. If you have any questions, do not hesitate to ask us, we are here to help you. You can also contact our class representatives: @ XYZ and @ ZYX.
