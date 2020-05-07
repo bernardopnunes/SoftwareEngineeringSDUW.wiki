@@ -1,6 +1,10 @@
 ## Groups:
 1. Wiki Master
-2. 
+2. right light team
+3. California
+4. The Beauties
+5. The Hateful Eight
+6. Seven Dwarves
 
 
 # What is Django
