@@ -2,7 +2,7 @@
 
 **Hello World!**
 
-[Review](https://github.com/dehaitest/SDUWdemo/wiki/Review)
+[Review](https://github.com/dehaitest/SDUWdemo/wiki/Review-lecture-3)
 
 [Have fun](https://ncase.me/trust/)
 
