@@ -7,12 +7,121 @@
 6. Seven Dwarves
 
 
+* <a href="#Whatis"> What is Django </a>
+* <a href="#DesignDjango"> Design of Django </a>
+* <a href="#Designphilosophy"> Design philosophy </a>
+
+<a id="Whatis" />
+
 # What is Django
-Django is an open-source framework for Web development. And the underlying code was written in Python. In 2005 July, Django was published in the permission of _Berkeley Software Distribution_ (BSD).
+
+Django is an open-source framework for Web development. And the underlying code was written in Python. In 2005 July, Django was published in the permission of Berkly Software Distribution (BSD). Also, Django is aiming to develop a database-driven website in a simple, sharp, and agile way. What is important to Django is code-reuse. Many components can serve the whole frame with the form of plug. At the same time, Django has tons of powerful third-party plugs you can use.
+![](https://github.com/soysc/Wiki-Master/blob/master/dj.jpg)
+
+<a id="DesignDjango" />
+
 # Design of Django
-For now, Django has become the web developer's first choice. It obeys the MVC design model, which represents Model, View, and Controller.
-|   layer  |            function                         |
+
+For now, Django has become the web developer's first choice. It's universally acknowledged that the MVC model is a noble model in web design, and Django adopts the MTV design model, which is similar to the MVC model.
+
+## MVC model
+MVC represents the model, view, and controller which divided web application into 3 parts. And they connect to each other with the form of plug.
+|   layer  |            function                |
 |:---------:|:--------------------------------------------|
-|Model|Dealing with data. exp: How to access data...|
+|Model|Dealing with data. exp: How to access data|
 |view|Dealing with the appearance                  |
 |Controller|Dealing with logic between model and template|
+
+## MTV model
+MTV model is similar to the MVC model. However, there are some differences in the definition.
+|   layer  |            function                |
+|:---------:|:--------------------------------------------|
+|Model|Dealing with database and objecte|
+|Template|Showing the pages to user|
+|Controller|Dealing with logic between model and template|
+
+<a id="Designphilosophy" />
+
+# Design philosophy
+
+## Overall
+
+### loose coupling
+Django pursues low coupling and high cohesion of each subsystem (layer). Keep the code independent, function independent and no cross-linking between layers.
+For example, the template layer does not need to know the specific situation of the user's web request, the model layer does not need to know how the template layer displays the data, and the view layer does not care about which and how the programmer uses the template system.
+### Less code
+Django suggests that the code of each app should be as simple as possible and make full use of Python's dynamic capabilities, such as introspection.
+### Rapid development
+Django was born in a news editing agency. Its application environment requires rapid development and iteration, so at the beginning of the design, it pursues to achieve the processing of requirements at a faster speed. You only need to write some new code or modify some local code to achieve a new site.
+### Do not build the wheel repeatedly (dry)
+Unless there are special requirements, all the libraries, tools, plug-ins, and functions that have been provided by the official or ecosystem, please use them directly instead of developing them by yourself.
+### Explicit is better than implicit
+The basic meaning of this principle is: don't play tricks and show off skills, use more common, clear, and intuitive grammar as much as possible, and don't use obscure grammar. Write your code more verbose, more straightforward, more clear, more than two lines of fear, more comments better.
+### Consistency
+The framework should be consistent at all levels. Consistency applies to everything from low-level (Python's coding style) to high-level (using Django's "experience").
+This rule has both code specification requirements and development habits requirements and should maintain a unified style throughout the project.
+## Model layer correlation
+### Explicit is better than implicit
+Fields should not assume certain behavior based on the name of the field alone. This requires too much knowledge of the system and is prone to errors. Instead, its behavior should be based on key parameters and, in some cases, on the type of field.
+In other words, instead of specifying the function of a field by its name, you should design the field by selecting its type in detail and defining its parameters.
+### The model should contain all the information
+The model should encapsulate all aspects of an "object" and follow Martin Fowler's active record design pattern.
+That is to say, for a model, any meta information, method, function, attribute related to it, including its human-readable name, default sorting and other options, all the information needed to understand the model should be stored in the model, rather than being implemented in the view, URL or template.
+## ORM related
+### Improve SQL efficiency
+SQL statements should be executed as few as possible and should be optimized internally.
+Developers need to call save () explicitly instead of the framework silently saving the data behind the scenes.
+### API should be simple and powerful
+The ORM API should allow as few syntaxes as possible to express rich and meaningful statements. It should not depend on importing other modules or helper objects.
+Every object should be able to access all related objects and system scope, and this access should be bidirectional.
+### Support for native SQL statements
+The API of ORM is just a convenient method, but not all the final means. The framework must support the use of native SQL statements, which Django has achieved.
+## URL design-related
+### loose coupling
+URLs in Django applications should not be coupled with underlying Python code. Linking URLs to Python function names is a bad and ugly practice.
+### Unlimited flexibility
+URLs should be as flexible as possible. Any conceivable URL design should be allowed.
+### Encourage best practices
+Design beautiful URLs, not ugly ones.
+File suffixes should be avoided in URLs.
+Vignette like commas should not be used in URLs.
+### Definitive URLs
+Technically, 123.com/bar and 123.com/bar/ are two different URLs that search engine crawlers see as separate pages. But Django will turn it into a "standard" URL for search engine crawlers to recognize correctly.
+## Template system-related
+### Solution of logical separation
+We see the template system as a tool for controlling the logic associated with presentation and presentation. The template system should not support functions beyond this basic goal.
+### Avoid redundancy
+Most dynamic websites will use the general design of some websites, such as the general header, footer, navigation bar, and so on. The Django template system follows this, making it easy to store these elements in one place, thereby reducing duplicate code.
+### Decouple from HTML
+The template system should not be designed to output only HTML. It should also be good at generating other text-based formats, or just plain text.
+### XML should not be used for template languages
+Using the XML engine to parse the template will introduce many human errors in the process of editing the template, and lead to unacceptable overhead in template processing.
+### Don't expect the template system to take care of the world
+Django expects template writers to be able to edit HTML text directly.
+### Deal with spaces more directly
+Template systems should not do magic things with whitespace. If the template contains whitespace, the system should process the whitespace as it processes the text - just display it. Any whitespace that is not in the template label should be displayed.
+### Don't invent a programming language
+The goal of the template system is not to invent a programming language. Its goal is to provide enough programming style functions, such as branching and looping, which are essential for making performance-related decisions. The Django template language (DTL) is designed to avoid high-level logic.
+The Django template system believes that templates are usually written by designers, not programmers, so it should not be assumed that he understands python. Therefore, when we use Django's template system, we will find that this is only a rendering tool with general programming functions. Do not try to use it as a powerful and syntactically complete programming language.
+### Safety and security
+The out of the box template system is forbidden to contain malicious code, such as code for deleting database records.
+This is another reason the template system does not allow arbitrary Python code.
+### Extensibility
+The template system should recognize that high-level template authors may want to extend it.
+This is the concept behind custom template tags and filters.
+## View
+### Keep it as simple as possible
+Writing views should be as simple as writing Python functions. Developers should not instantiate a class at function execution time.
+### Use request object
+The view should have access to a request object - an object that stores metadata about the current request. Objects should be passed directly to the view function, rather than the view function that must access the requested data from a global variable. This makes it easy, clean, and easy to test the view by passing in a "fake" request object.
+### loose coupling
+The view should not care about which template the developer uses - not even the templating system at all.
+### The difference between the get method and post method
+Get and post are different; developers should explicitly use one or the other. The framework should make it easy to distinguish get and post data.
+## Caching framework
+### Less code
+Caching should be as fast as possible. Therefore, all framework code around the cache backend should be kept to an absolute minimum, especially for get () operations.
+### Consistency
+The cache API should provide a consistent interface for different cache back ends.
+### Extensibility
+The caching API should be scalable at the application level based on the needs of developers.
