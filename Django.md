@@ -1,12 +1,3 @@
-## Groups:
-1. Wiki Master
-2. right light team
-3. California
-4. The Beauties
-5. The Hateful Eight
-6. Seven Dwarves
-
-
 * <a href="#Whatis"> What is Django </a>
 * <a href="#DesignDjango"> Design of Django </a>
 * <a href="#Designphilosophy"> Design philosophy </a>
@@ -15,7 +6,7 @@
 
 # What is Django
 
-Django is an open-source framework for Web development. And the underlying code was written in Python. In 2005 July, Django was published in the permission of Berkly Software Distribution (BSD). Also, Django is aiming to develop a database-driven website in a simple, sharp, and agile way. What is important to Django is code-reuse. Many components can serve the whole frame with the form of plug. At the same time, Django has tons of powerful third-party plugs you can use.
+Django is an open-source framework for Web development. And the underlying code was written in Python. In 2005 July, Django was published in the permission of Berkley Software Distribution (BSD). Also, Django is aiming to develop a database-driven website in a simple, sharp, and agile way. What is important to Django is code-reuse. Many components can serve the whole frame with the form of plug. At the same time, Django has tons of powerful third-party plugs you can use.
 ![](https://github.com/soysc/Wiki-Master/blob/master/dj.jpg)
 
 <a id="DesignDjango" />
