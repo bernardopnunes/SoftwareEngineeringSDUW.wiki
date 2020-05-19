@@ -34,6 +34,25 @@ Tornado can be roughly divided into four major components:
 
 The Tornado web framework and HTTP server together offer a full-stack alternative to WSGI. While it is possible to use the Tornado HTTP server as a container for other WSGI frameworks (WSGIContainer), this combination has limitations and to take full advantage of Tornado you will need to use Tornado’s web framework and HTTP server together.
 
+<a id="More about Tornado" />
+
+## More about Tornado
+* Tornado is a framework for writing responses to HTTP requests.
+
+* Tornado itself provides a lightweight, fast and flexible template language in tornado.template Module.
+
+* Torndb used by tornado is a lightweight module based on MySQL DB encapsulation
+
+* Tornado web server has a lot of security considerations since its design, which makes it easier to prevent those common vulnerabilities. Secure cookies prevent users' local state from being secretly modified by malicious code in their browser.
+
+* Tornado is an open source version of the extensible non blocking web server and its related tools used by friendreed.            In order to make full use of non blocking server environment, this framework also includes some useful tools and optimizations.  
+
+* Tornado is quite different from the current mainstream web server framework (including most Python frameworks): it is a non blocking server, and it is quite fast.
+
+* Thanks to its non blocking and epoll application, tornado can handle thousands of connections per second, which means that tornado is an ideal web framework for real-time web services.
+
+
+
 <a id="advantages" />
 
 ## advantages
@@ -64,13 +83,6 @@ Tornado framework is a more robust and lightweight Python web framework than oth
 
 In general, tornado is a lightweight framework with high performance and high speed. Tornado is worth learning.
 
-Tornado is a framework for writing responses to HTTP requests.
-
-Tornado itself provides a lightweight, fast and flexible template language in tornado.template Module.
-
-Torndb used by tornado is a lightweight module based on MySQL DB encapsulation
-
-Tornado web server has a lot of security considerations since its design, which makes it easier to prevent those common vulnerabilities. Secure cookies prevent users' local state from being secretly modified by malicious code in their browser.
 
 <a id="reference" />
 
@@ -81,3 +93,4 @@ Tornado web server has a lot of security considerations since its design, which 
 1. The advantages and disadvantages of Tornado [online] Available at:
 <https://www.cnblogs.com/zhumengke/articles/11297303.html/>.
 1. On tornado framework [online] Available at: <https://www.jianshu.com/p/3756a422883a/>.
+1. Basic knowledge of tornado [online] Available at: <https://www.cnblogs.com/yangmingxianshen/p/8983561.html/>.
