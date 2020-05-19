@@ -1,11 +1,26 @@
 ## Groups: 
 1. dsNo1
 
+* <a href="#Over"> Overview </a>
+* <a href="#Desin"> Design of Angular </a>
+* <a href="#Why"> Why we choose Angular </a>
+
+<a id="Over" />
+
 ## Overview
 
 The AngularJS framework works by first reading the Hypertext Markup Language (HTML) page, which has an additional custom HTML attributes embedded into it. Angular interprets those attributes as directives to bind input or output parts of the page to a model that is represented by standard JavaScript variables. The values of those JavaScript variables can be manually set within the code, or retrieved from static or dynamic JSON resources.
 
 AngularJS is built on the belief that declarative programming should be used to create user interfaces and connect software components, while imperative programming is better suited to defining an application's business logic. The framework adapts and extends traditional HTML to present dynamic content through two-way data-binding that allows for the automatic synchronization of models and views. As a result, AngularJS de-emphasizes explicit Document Object Model (DOM) manipulation with the goal of improving testability and performance.
+
+### Brief description
+* Angularjs binds application data to HTML elements.
+* Angularjs can clone and duplicate HTML elements.
+* Angularjs can hide and display HTML elements.
+* Angularjs can add code "behind" HTML elements.
+* Angularjs supports input validation.
+
+<a id="Desin" />
 
 ## Design of Angular
 Angular is one of the most popular frameworks, and it has four features.
@@ -26,7 +41,17 @@ High cohesion low coupling rule high cohesion: functions within a module are all
 * Official templates:ng(core module), ngroute (route), nganimate (animation effect)
 * User defined module:angular.module ('module name ', {})
 
+
+
+<a id="Why" />
+
 ## Why we choose Angular
 
+### Connection with HTML
+Adding too much logic to HTML is not a good practice. Angularjs only places the binding, not the logic. 
+Angularjs is unique in that it embraces HTML / CSS, while other frameworks provide their own APIs, which deviate from HTML. Angularjs embodies the declarative programming paradigm in all frameworks. Declarative programming is very suitable for writing user interface, and writing logic is given to JavaScript.
+Angularjs allows you to extend HTML, so you're using Angular.js Any problems encountered in the process can be easily overcome.
+
+### Process
 Augular has become the most popular open source JavaScript framework in the world of web application development. Angular is undoubtedly a safe choice for developing new projects, Angular2.0  And One There is a big difference. in fact, Augular2.0  The evolutionary process is similar to that of Ember (known as SproutCore2.0 ）. Angular supports typescript language (provided by Microsoft, providing advanced functions such as type detection for JavaScript). In actual development, many developers are still using typescript. Many improvements of angular are expected to make angular the preferred framework for many enterprises Two It seems a bit risky at the moment, but I believe Angular2.0 The time is coming.
 
