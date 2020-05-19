@@ -1,6 +1,10 @@
 # 1.Quick Introductions
 ## Ember
 Ember.js is an open source JavaScript client framework for developing web applications and using the MVC (model view controller) architecture pattern. In Ember.js , the route is used as the model, the handlebar template as the view, and the controller processes the data in the model.
+
+| ：------------ |：-------------：| -------------：|
+| 左对齐| 居中| 右对齐|
+
 ![Ember](http://imgcdn.sdk.cn/article/R3A6OBKDC4Ug1os7Bm0G.jpg)
 ## Angular
 Angular.js is a JS framework created by Google, which can be used to extend HTML vocabulary in applications, so as to use HTML to declare dynamic content in web applications. Angular.js allows you to extend the syntax of HTML, so as to express the components in the application clearly and concisely, and allow standard HTML as your template language. Through bidirectional data binding, angular.js can automatically synchronize data from the UI (view) with JavaScript objects (models).
