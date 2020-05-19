@@ -3,11 +3,12 @@ right light team
 
 ## Guide
 Below are quick links for different part of this page:
-* <a href="#inrtoduction"> Introduction </a>
+* <a href="#introduction"> Introduction </a>
 * <a href="#components"> components </a>
+* <a href="#advantage"> components </a>
 * <a href="#reference"> reference </a>
 
-<a id="inrtoduction" />
+<a id="introduction" />
 
 ## Introduction
 
@@ -39,14 +40,21 @@ The Tornado web framework and HTTP server together offer a full-stack alternativ
 
 Tornado is suitable for highly customized websites with large number of visits and many asynchronous situations
 
-*Less and better (Lightweight Framework)            
-*Pay attention to superior performance and fast speed            
-*Solve high concurrency (request processing is a non blocking call based on callback)            
-*Asynchronous non blocking            
-*WebSockets long connection            
-*Embedded HTTP server
-*A single thread asynchronous network program, which runs multiple instances according to the number of CPUs when it is started by default (taking advantage of the multi-core CPU)
-*Modules can be customized
+* Less and better (Lightweight Framework)    
+        
+* Pay attention to superior performance and fast speed    
+        
+* Solve high concurrency (request processing is a non blocking call based on callback)      
+      
+* Asynchronous non blocking            
+
+* WebSockets long connection            
+
+* Embedded HTTP server
+
+* A single thread asynchronous network program, which runs multiple instances according to the number of CPUs when it is started by default (taking advantage of the multi-core CPU)
+
+* Modules can be customized
 
 
 <a id="reference" />
