@@ -50,7 +50,7 @@ High cohesion low coupling rule high cohesion: functions within a module are all
 ### Connection with HTML
 Adding too much logic to HTML is not a good practice. Angularjs only places the binding, not the logic. 
 Angularjs is unique in that it embraces HTML / CSS, while other frameworks provide their own APIs, which deviate from HTML. Angularjs embodies the declarative programming paradigm in all frameworks. Declarative programming is very suitable for writing user interface, and writing logic is given to JavaScript.
-Angularjs allows you to extend HTML, so you're using Angular.js Any problems encountered in the process can be easily overcome.
+Angularjs allows you to extend HTML, so any problems you encounter in using Angularjs can be easily overcome.
 
 ### Process
 Augular has become the most popular open source JavaScript framework in the world of web application development. Angular is undoubtedly a safe choice for developing new projects, Angular2.0  And One There is a big difference. in fact, Augular2.0  The evolutionary process is similar to that of Ember (known as SproutCore2.0 ）. Angular supports typescript language (provided by Microsoft, providing advanced functions such as type detection for JavaScript). In actual development, many developers are still using typescript. Many improvements of angular are expected to make angular the preferred framework for many enterprises Two It seems a bit risky at the moment, but I believe Angular2.0 The time is coming.
