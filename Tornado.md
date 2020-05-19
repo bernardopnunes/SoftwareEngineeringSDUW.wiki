@@ -9,13 +9,13 @@ Tornado is a Python web framework and asynchronous networking library, originall
 
 Tornado can be roughly divided into four major components:
 
-*A web framework (including RequestHandler which is subclassed to create web applications, and various supporting classes).
+* A web framework (including RequestHandler which is subclassed to create web applications, and various supporting classes).
 
-*Client- and server-side implementions of HTTP (HTTPServer and AsyncHTTPClient).
+* Client- and server-side implementions of HTTP (HTTPServer and AsyncHTTPClient).
+ 
+* An asynchronous networking library including the classes IOLoop and IOStream, which serve as the building blocks for the HTTP components and can also be used to implement other protocols.
 
-*An asynchronous networking library including the classes IOLoop and IOStream, which serve as the building blocks for the HTTP components and can also be used to implement other protocols.
-
-*A coroutine library (tornado.gen) which allows asynchronous code to be written in a more straightforward way than chaining callbacks. This is similar to the native coroutine feature introduced in Python 3.5 (async def). Native coroutines are recommended in place of the tornado.gen module when available.
+* A coroutine library (tornado.gen) which allows asynchronous code to be written in a more straightforward way than chaining callbacks. This is similar to the native coroutine feature introduced in Python 3.5 (async def). Native coroutines are recommended in place of the tornado.gen module when available.
 
 
 
