@@ -5,6 +5,7 @@ right light team
 * <a href="#Django"> Django </a>
 * <a href="#Tornado"> Tornado </a>
 * <a href="#Summary"> Summary </a>
+* <a href="#Reference"> Reference </a>
 
 <a id="Django" />
 
@@ -21,7 +22,7 @@ Ruby's rails has a similar problem; take twitter for example, Twitter has reache
 In my opinion, Django is suitable for small and medium-sized websites, or as a tool for large-scale websites to quickly implement product prototype.
 
 
-advantage:
+Advantages:
 
 * Big and full (heavyweight framework)
 
@@ -54,7 +55,7 @@ But it doesn't have ORM (only a super simple package of MySQL), or even session 
 Suppose it is a large-scale website, under the requirements of high performance, each part of the framework often needs customization, and there are very few modules that can be reused; for a website developed by Django, each part is continuously customized, and the rest of Django framework is likely to be the part that tornado can provide at the beginning.
 
 
-advantage:
+Advantages:
 
 * Less and better (Lightweight Framework)
 
@@ -87,4 +88,12 @@ In summary:
 * Django is suitable for the rapid development of beginners or small teams, and it is suitable for the management, blog or website with complex functions.
 * Tornado is suitable for highly customized websites with large number of visits and many asynchronous situations.
 
+<a id="Reference" />
 
+## Reference
+
+1.Django Tutorial [online] Available at: <https://www.jianshu.com/p/62833a0b651f>.
+1. The advantages and disadvantages of Tornado [online] Available at:
+<https://www.cnblogs.com/zhumengke/articles/11297303.html/>.
+1.Pros and cons of Django and Tornado [online] Available at: <https://blog.csdn.net/qq_42672770/article/details/82666487>
+1.Performance analysis of Django, Flask and Tornado [online] Available at: <https://blog.csdn.net/qq_42672770/article/details/82666487>
