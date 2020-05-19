@@ -22,7 +22,7 @@ In December 2011, the SproutCore 2.0 framework was renamed to Ember.js, to reduc
 
 ## OVERVIEW
 
-Ember.js is an open-source JavaScript web framework, based on the **Model–view–viewmodel (MVVM)** pattern. It allows developers to create scalable single-page web applications by incorporating common idioms and best practices into the framework.  
+Ember.js is an open source JavaScript client framework for developing web applications and using the **MVC (Model-View-Controller)** architecture pattern. The original name of Ember.js is the **Sproutcore MVC** framework.  
 Ember is used on many popular websites, including Apple Music, Square, Inc., Discourse, Groupon, LinkedIn, Vine, Live Nation, Nordstrom, Twitch, and Chipotle.Although primarily considered a framework for the web, it is also possible to build desktop and mobile applications in Ember. The most notable example of an Ember desktop application is Apple Music, a feature of the iTunes desktop application. The Ember trademark is owned by Tilde Inc.  
   
   
@@ -34,18 +34,15 @@ There are several key ideas:
 
 ### Focus on ambitious web applications
 
-Ember sets out to provide a wholesale solution to the client-side application problem. This is in contrast to many JavaScript frameworks that start by providing a solution to the V in **MVC (Model–View–Controller)**, and attempt to grow from there.
+Ember is committed to providing a comprehensive solution to client-side-application problems. This is in sharp contrast to many JavaScript frameworks that first provide a solution for **V** in **MVC(Model-View-Controller)** and then try to develop from it.
 
 ### More productive out of the box
 
-Ember is one component of a set of tools that work together to provide a complete development stack. The aim of these tools is to make the developer productive immediately. For example, Ember CLI, provides a standard application structure and build pipeline. It also has a pluggable architecture and over 3500 addons to enhance and extend it.
-Stability without stagnation
-This is the idea that backward compatibility is important and can be maintained while still innovating and evolving the framework.
+Ember is part of a set of tools that together provide a complete development stack. The purpose of these tools is for developers to improve their work efficiency immediately. For example, the Ember CLI provides a standard application architecture and build pipeline. It also has a pluggable architecture and more than 3500 plug-ins to enhance and extend it. This is the view that backward compatibility is very important, which can be maintained while continuously innovating and developing the framework.
 
-### Future web standards foresight
+### Future network standards
 
-Ember has been an early adopter and pioneer of many standards around JavaScript and the web including promises, web components and ES6 syntax. Yehuda Katz, one of Ember's cofounders, is a member on TC39, which is the committee responsible for future versions of the JavaScript language.
-Like Ruby on Rails, Ember follows _Convention over Configuration_ (CoC), and the _Don't Repeat Yourself_ (DRY) principle. It has been described as a highly opinionated framework built to be very flexible.
+Ember is an early adopter and pioneer of many standards around JavaScript and the web, including promises, web components, and ES6 syntax. Yehuda Katz is one of Ember’s cofounders and a member of TC39, the committee responsible for the future version of the JavaScript language. Like ruby on rails, Ember follows _Convention over Configuration_(CoC) and the _Don't Repeat Yourself_(DRY). It is described as a highly opinionated framework, which is very flexible to build.
   
   
 <a id="cc" />
@@ -68,47 +65,35 @@ app/templates/application.hbs
 ```
 <div class="messages">
   <aside>
-    <div class="avatar is-active" title="Tomster's avatar">T</div>
+    <div class="avatar is-active" title="Dssdad's avatar">dd</div>
   </aside>
   <section>
     <h4 class="username">
-      Tomster
-      <span class="local-time">their local time is 4:56pm</span>
+      Dssdad
+      <span class="local-time">their local time is 6:66pm</span>
     </h4>
 
     <p>
-      Hey Zoey, have you had a chance to look at the EmberConf brainstorming doc
+      Hey Ds, have you had a chance to look at the EmberConf brainstorming doc
       I sent you?
     </p>
   </section>
 
   <aside class="current-user">
-    <div class="avatar" title="Zoey's avatar">Z</div>
+    <div class="avatar" title="Ds's avatar">d</div>
   </aside>
   <section>
-    <h4 class="username">Zoey</h4>
+    <h4 class="username">Ds</h4>
 
     <p>Hey!</p>
 
     <p>
-      I love the ideas! I'm really excited about where this year's EmberConf is
-      going, I'm sure it's going to be the best one yet. Some quick notes:
+       I'm sure it's going to be the best one yet. Some quick notes:
     </p>
 
     <ul>
       <li>
-        Definitely agree that we should double the coffee budget this year (it
-        really is impressive how much we go through!)
-      </li>
-      <li>
-        A blimp would definitely make the venue very easy to find, but I think
-        it might be a bit out of our budget. Maybe we could rent some spotlights
-        instead?
-      </li>
-      <li>
-        We absolutely will need more hamster wheels, last year's line was
-        <em>way</em> too long. Will get on that now before rental season hits
-        its peak.
+        Definitely agree that we should double the coffee budget this year.
       </li>
     </ul>
 
