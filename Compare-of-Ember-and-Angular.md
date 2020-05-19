@@ -38,16 +38,19 @@ Angular.js is a JS framework created by Google, which can be used to extend HTML
 2.Having a rich third-party community can also be challenging. Since there are no UX components available for immediate use, this is likely to let you use third-party suites.You may find that while these suites are not comprehensive, you will need to build or look for other components. because Ember.js There are no extensions, so you'll find that you have inconsistent widgets on how to interact and manage the DOM, and you don't have an easy to manage interface.
 
 
-For example:The warehouse is the central warehouse where the application stores records. You can think of the warehouse as a cache of all the data of the application. Both application controllers and routers can access this shared warehouse; when they need to display or modify a record, they first need to access the warehouse.
+### Example:
+The warehouse is the central warehouse where the application stores records. You can think of the warehouse as a cache of all the data of the application. Both application controllers and routers can access this shared warehouse; when they need to display or modify a record, they first need to access the warehouse.
 
 DS.Store instance will be automatically created, and the instance is shared by all objects in the application.
 
 You can use this instance to get records, create new records, etc. For example, you need to find a record of type App.Person and ID 1 in the routing model hook:
-`App.IndexRoute = Ember.Route.extend({  
-  model: function() {  
-    return this.store.find('person', 1);  
-  }  
-});`
+```
+App.IndexRoute = Ember.Route.extend({
+  model: function() {
+    return this.store.find('person', 1);
+  }
+});
+```
 
 
 ## Angular
@@ -74,6 +77,23 @@ You can use this instance to get records, create new records, etc. For example, 
 5.Di dependency injection if code compression requires declaration.
 
 6. Angular.js need to traverse the entire DOM when the application starts. The larger the application, the slower the start-up speed.
+
+### Example
+When AngularJS is loaded, it will search the ng-app feature in the document. This label is usually set to the main module of the project. Once discovered, Angular will operate on the document.
+
+In this example, the ng-init feature initializes a msg variable "tianhao", and the ng-model feature bidirectionally binds it to the input control (note: curly brackets are binding tags). AngularJS will parse this tag and update the msg text value in real time as the input value changes.
+```
+<html>
+  <head>
+    <script src="http://code.angularjs.org/angular-1.0.1.js"></script>
+  </head>
+  <body ng-app ng-init="msg = 'tianhao'">
+    <input ng-model="msg" />
+    <p>{{msg}}</p>
+  </body>
+</html>
+```
+
 ## Ember VS Angular
 ### Ember.js is more community-based and more suitable for production environment
 
