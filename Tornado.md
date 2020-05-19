@@ -5,7 +5,7 @@ right light team
 Below are quick links for different part of this page:
 * <a href="#introduction"> Introduction </a>
 * <a href="#components"> components </a>
-* <a href="#advantage"> components </a>
+* <a href="#advantage"> advantage </a>
 * <a href="#reference"> reference </a>
 
 <a id="introduction" />
