@@ -57,7 +57,72 @@ Ember consists of five key concepts:
 
 ### Components
 
-A component is a custom HTML tag. Behavior is implemented using JavaScript and its appearance is defined using HTMLBars templates. Components "own" their data. They can also be nested and can communicate with their parent components through actions (events). Other component libraries such as Polymer can also be used with Ember.
+A component is a custom HTML tag. Behavior is implemented using JavaScript and its appearance is defined using HTMLBars templates. Components "own" their data. They can also be nested and can communicate with their parent components through actions (events). Other component libraries such as Polymer can also be used with Ember.  
+  
+A example:
+    
+The central template in an Ember application is the app/templates/application.hbs file.We can copy HTML into this file, and it will work without any changes. For instance, you can copy the following example HTML for a simple messaging app:  
+  
+app/templates/application.hbs
+
+```
+<div class="messages">
+  <aside>
+    <div class="avatar is-active" title="Tomster's avatar">T</div>
+  </aside>
+  <section>
+    <h4 class="username">
+      Tomster
+      <span class="local-time">their local time is 4:56pm</span>
+    </h4>
+
+    <p>
+      Hey Zoey, have you had a chance to look at the EmberConf brainstorming doc
+      I sent you?
+    </p>
+  </section>
+
+  <aside class="current-user">
+    <div class="avatar" title="Zoey's avatar">Z</div>
+  </aside>
+  <section>
+    <h4 class="username">Zoey</h4>
+
+    <p>Hey!</p>
+
+    <p>
+      I love the ideas! I'm really excited about where this year's EmberConf is
+      going, I'm sure it's going to be the best one yet. Some quick notes:
+    </p>
+
+    <ul>
+      <li>
+        Definitely agree that we should double the coffee budget this year (it
+        really is impressive how much we go through!)
+      </li>
+      <li>
+        A blimp would definitely make the venue very easy to find, but I think
+        it might be a bit out of our budget. Maybe we could rent some spotlights
+        instead?
+      </li>
+      <li>
+        We absolutely will need more hamster wheels, last year's line was
+        <em>way</em> too long. Will get on that now before rental season hits
+        its peak.
+      </li>
+    </ul>
+
+    <p>Let me know when you've nailed down the dates!</p>
+  </section>
+
+  <form>
+    <input />
+    <button type="submit">
+      Send
+    </button>
+  </form>
+</div>
+```
 
 ### Routing
 
@@ -66,6 +131,24 @@ Regardless of how the URL becomes set, the Ember router then maps the current UR
 * It can load a model that is then available to the template.
 * It can redirect to a new route, such as if the user isn't allowed to visit that part of the app.
 * It can handle actions that involve changing a model or transitioning to a new route.
+   
+To define a route, run  
+```
+ember generate route route-name
+```
+This creates a route file at app/routes/route-name.js, a template for the route at app/templates/route-name.hbs, and a unit test file at tests/unit/routes/route-name-test.js. It also adds the route to the router.
+  
+Basic Routes  
+  
+The map() method of your Ember application's router can be invoked to define URL mappings. When calling map(), you should pass a function that will be invoked with the value this set to an object which you can use to create routes.  
+  
+app/router.js  
+```
+Router.map(function() {
+  this.route('about', { path: '/about' });
+  this.route('favorites', { path: '/favs' });
+});
+```
 
 ### Services
 
@@ -78,7 +161,42 @@ Services are useful for features that require shared state or persistent connect
 * Server-backed API calls that may not fit Ember Data.
 * Third-party APIs.
 * Logging.
+  
+Defining Services  
+  
+* Services can be generated using Ember CLI's service generator. For example, the following command will create the ShoppingCart service:  
+```
+ember generate service shopping-cart
+```
+* Services must extend the Service base class:  
+app/services/shopping-cart.js  
+```
+import Service from '@ember/service';
+export default class ShoppingCartService extends Service {
+}
+```
+* Like any Ember object, a service is initialized and can have properties and methods of its own. Below, the shopping cart service manages an items array that represents the items currently in the shopping cart.  
+app/services/shopping-cart.js  
+```
+import { A } from '@ember/array';
+import Service from '@ember/service';
 
+export default class ShoppingCartService extends Service {
+  items = A([]);
+
+  add(item) {
+    this.items.pushObject(item);
+  }
+
+  remove(item) {
+    this.items.removeObject(item);
+  }
+
+  empty() {
+    this.items.clear();
+  }
+}
+```
 ### Ember Data
 
 Ember Data, a powerful set of tools for formatting requests, normalizing responses, and efficiently managing a local cache of data.
