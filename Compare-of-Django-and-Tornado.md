@@ -15,11 +15,15 @@ Overview of Django
 
 Django should be the most famous Python framework. Google App Engine and even Erlang have frameworks affected by it.
 Django is going in a big and all-around direction. Its most famous is its fully automatic management background: it can automatically generate database structure and full-featured management background by using ORM and making simple object definition.
+
 The convenience provided by Django also means that the ORM built in Django is highly coupled with other modules in the framework.
+
 The application program must use Django's built-in ORM, otherwise it can't enjoy all the conveniences based on its ORM provided by the framework; theoretically, it can switch off its ORM module, but this is equivalent to demolishing and redecorating the finished house, rather than going to the embryo house for a new decoration in the first place.
+
 The selling point of Django is its super high development efficiency and limited performance expansion. When the traffic of Django project reaches a certain scale, it needs to be reconstructed to meet the performance requirements.
 Ruby's rails has a similar problem; take twitter for example, Twitter has reached today's scale, not to mention rails, and even ruby needs to be abandoned.
-In my opinion, Django is suitable for small and medium-sized websites, or as a tool for large-scale websites to quickly implement product prototype.
+
+In our opinion, Django is suitable for small and medium-sized websites, or as a tool for large-scale websites to quickly implement product prototype.
 
 
 Advantages:
@@ -48,10 +52,15 @@ Disadvantages:
 Overview of tornado
 
 Tornado is an open-source framework of Facebook. Its philosophy is close to two extremes with Django. Tornado is an asynchronous framework. Tornado basically only has the C layer in MVC
+
 Tornado takes a small but precise direction, and it also provides template function; although it is not encouraged, the author can allow a small amount of coding in the template.
+
 If tornado is a bit similar to asp.net, it only implements asynchttphandler; in addition, it needs to be implemented by itself.
+
 Well, in fact, it has templates, internationalization support, and even built-in OAuth / openid module to facilitate third-party login. In fact, it also directly implements HTTP server.
+
 But it doesn't have ORM (only a super simple package of MySQL), or even session support, let alone Django's automated background.
+
 Suppose it is a large-scale website, under the requirements of high performance, each part of the framework often needs customization, and there are very few modules that can be reused; for a website developed by Django, each part is continuously customized, and the rest of Django framework is likely to be the part that tornado can provide at the beginning.
 
 
