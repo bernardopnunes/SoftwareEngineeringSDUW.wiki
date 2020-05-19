@@ -49,7 +49,7 @@ Group Members:
 3. Kangdao Liu (@JackLiu-Zbc)
 4. Shihao Wang (@pppfl-y)
 5. Ruibo Cheng(@skrkacha)
-6. YU Han (@hy-1019)
+6. YU Han (@hY-1019)
 7. Ao Gao (@LeuE)
 8. Guangyu DU(@Du-guangyu)
 ```
