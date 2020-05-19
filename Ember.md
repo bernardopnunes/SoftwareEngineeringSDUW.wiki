@@ -95,6 +95,9 @@ app/templates/application.hbs
       <li>
         Definitely agree that we should double the coffee budget this year.
       </li>
+      <li>
+        Although I am your dad. Ds, you are No1.
+      </li>
     </ul>
 
     <p>Let me know when you've nailed down the dates!</p>
