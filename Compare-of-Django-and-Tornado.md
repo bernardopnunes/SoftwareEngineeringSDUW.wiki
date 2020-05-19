@@ -10,6 +10,7 @@ Right Light Team
 <a id="Django" />
 
 ## Django
+![Django](http://n.sinaimg.cn/translate/w1280h720/20171204/qa_i-fypikwt6342432.jpg)
 
 Overview of Django
 
@@ -48,6 +49,7 @@ Disadvantages:
 <a id="Tornado" />
 
 ## Tornado
+![Tornado](https://ss0.bdstatic.com/70cFvHSh_Q1YnxGkpoWK1HF6hhy/it/u=3424798942,2895330006&fm=15&gp=0.jpg)
 
 Overview of tornado
 
