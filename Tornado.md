@@ -1,6 +1,8 @@
 ## Groups:
-1. right light team
+right light team
 
+## Guide
+Below are quick links for different part of this tutorial:
 * <a href="#inrtoduction"> Introduction </a>
 * <a href="#components"> components </a>
 
