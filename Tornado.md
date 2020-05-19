@@ -35,5 +35,5 @@ The Tornado web framework and HTTP server together offer a full-stack alternativ
 
 ## Reference
 
-1.Tornado -JunChow520 [online] Available at <https://www.jianshu.com/p/3a928ade93dc/> 
-1.Tornado Web Server. [online] Available at: <https://www.tornadoweb.org/en/latest/> 
+1.Tornado -JunChow520 [online] Available at <https://www.jianshu.com/p/3a928ade93dc/>.
+1.Tornado Web Server. [online] Available at: <https://www.tornadoweb.org/en/latest/>.
