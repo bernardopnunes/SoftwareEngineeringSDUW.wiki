@@ -43,7 +43,7 @@ The Tornado web framework and HTTP server together offer a full-stack alternativ
 
 * Tornado itself provides a lightweight, fast and flexible template language in tornado.template Module.
 
-* Torndb used by tornado is a lightweight module based on MySQL DB encapsulation
+* Torndb used by tornado is a lightweight module based on MySQL DB encapsulation[4]
 
 * Tornado web server has a lot of security considerations since its design, which makes it easier to prevent those common vulnerabilities. Secure cookies prevent users' local state from being secretly modified by malicious code in their browser.
 
@@ -75,7 +75,7 @@ Tornado is suitable for highly customized websites with large number of visits a
 
 * A single thread asynchronous network program, which runs multiple instances according to the number of CPUs when it is started by default (taking advantage of the multi-core CPU)
 
-* Modules can be customized
+* Modules can be customized[3]
 
 <a id="Conclusion" />
 
