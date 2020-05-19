@@ -2,7 +2,7 @@
 * <a href="#DesignDjango"> Design of Django </a>
 * <a href="#Designphilosophy"> Design philosophy </a>
 * <a href="#AdvantagesDjango"> Advantages of Django </a>
-* <a href="#TrendDjango"> The development trend of Django in the next few years </a>
+* <a href="#TrendDjango"> The development trend of Django </a>
 
 <a id="Whatis" />
 
