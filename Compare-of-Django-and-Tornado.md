@@ -1,3 +1,5 @@
+# Compare of Django and Tornado
+
 ## Group:
 Right Light Team
 
@@ -98,6 +100,13 @@ In summary:
 
 * Django is suitable for the rapid development of beginners or small teams, and it is suitable for the management, blog or website with complex functions.
 * Tornado is suitable for highly customized websites with large number of visits and many asynchronous situations.
+
+|   characteristic   | Django     |    Tornado |
+| :------------: |:-------------:| :-------------:|
+| the size  | heavyweight      | Lightweight |
+| the community  | huge | small and getting larger  |
+| Development speed  | faster  | slower  |
+| uploaded file  | in /tmp directory  | in memory |
 
 <a id="Reference" />
 
