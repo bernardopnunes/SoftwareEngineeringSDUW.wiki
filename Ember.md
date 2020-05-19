@@ -59,7 +59,7 @@ Ember consists of five key concepts:
 
 A component is a custom HTML tag. Behavior is implemented using JavaScript and its appearance is defined using HTMLBars templates. Components "own" their data. They can also be nested and can communicate with their parent components through actions (events). Other component libraries such as Polymer can also be used with Ember.  
   
-A example:
+* A example:
     
 The central template in an Ember application is the app/templates/application.hbs file.We can copy HTML into this file, and it will work without any changes. For instance, you can copy the following example HTML for a simple messaging app:  
   
@@ -138,7 +138,7 @@ ember generate route route-name
 ```
 This creates a route file at app/routes/route-name.js, a template for the route at app/templates/route-name.hbs, and a unit test file at tests/unit/routes/route-name-test.js. It also adds the route to the router.
   
-Basic Routes  
+* Basic Routes  
   
 The map() method of your Ember application's router can be invoked to define URL mappings. When calling map(), you should pass a function that will be invoked with the value this set to an object which you can use to create routes.  
   
