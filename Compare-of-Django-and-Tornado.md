@@ -92,8 +92,8 @@ In summary:
 
 ## Reference
 
-1.Django Tutorial [online] Available at: <https://www.jianshu.com/p/62833a0b651f>.
+1. Django Tutorial [online] Available at: <https://www.jianshu.com/p/62833a0b651f>.
 1. The advantages and disadvantages of Tornado [online] Available at:
 <https://www.cnblogs.com/zhumengke/articles/11297303.html/>.
-1.Pros and cons of Django and Tornado [online] Available at: <https://blog.csdn.net/qq_42672770/article/details/82666487>.
-1.Performance analysis of Django, Flask and Tornado [online] Available at: <https://blog.csdn.net/qq_42672770/article/details/82666487>.
+1. Pros and cons of Django and Tornado [online] Available at: <https://blog.csdn.net/qq_42672770/article/details/82666487>.
+1. Performance analysis of Django, Flask and Tornado [online] Available at: <https://blog.csdn.net/qq_42672770/article/details/82666487>.
