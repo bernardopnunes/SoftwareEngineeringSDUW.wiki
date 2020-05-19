@@ -64,7 +64,7 @@ Group Members:
 5. Kaixun Jiang (@deep-kaixun)
 6. Weize Kong(@kongkk233)
 7. Lihao Sun(@sunlihao2018)
-8. Xiaonan Zhao
+8. Xiaonan Zhao(@voidzx123)
 9. Yangbohan Miao(@S1mp13)
 10. Tianhao Sun (@stickice)
 ```
