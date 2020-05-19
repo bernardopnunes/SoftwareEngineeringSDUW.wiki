@@ -119,7 +119,7 @@ The cache API should provide a consistent interface for different cache back end
 ### Extensibility
 The caching API should be scalable at the application level based on the needs of developers.
 
-</a id="AdvantagesDjango" />
+<a id="AdvantagesDjango" />
 
 # Advantages of Django
 
@@ -140,7 +140,7 @@ Some of the busiest sites on the planet use Django’s ability to quickly and fl
 ## Incredibly versatile
 Companies, organizations and governments have used Django to build all sorts of things — from content management systems to social networks to scientific computing platforms.
 
-</a id="TrendDjango" />
+<a id="TrendDjango" />
 
 # Web development trends
 Django is mainly for Web development services, so the future of Django is closely related to the future development trend of Web development. Django, a traditional framework based on the MVC development model, is very suitable for the development of traditional PC-based websites, because it includes both back-end development (logic layer, database layer) and front-end development (such as template language, style). PC-based websites and responsive mobile websites will not disappear, but their importance will gradually decrease with the popularity of mobile apps and applets. Even for the development of traditional websites, Django only has some advantages in the background development. At the front end, you still need to rely on popular JS frameworks such as Vue.js to develop excellent interactive websites that meet future aesthetic trends.
