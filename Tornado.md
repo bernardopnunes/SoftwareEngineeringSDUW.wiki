@@ -36,6 +36,25 @@ Tornado can be roughly divided into four major components:
 
 The Tornado web framework and HTTP server together offer a full-stack alternative to WSGI. While it is possible to use the Tornado HTTP server as a container for other WSGI frameworks (WSGIContainer), this combination has limitations and to take full advantage of Tornado you will need to use Tornado’s web framework and HTTP server together.
 
+<a id="The design model of Tornado" />
+
+## The design model of Tornado
+
+Tornado is not only a web framework, but also a complete implementation of HTTP server and client. On this basis, it provides Web services, which can be divided into four layers:
+1. Web framework: the top layer, including the functions required by the web framework such as processor, template, database connection, authentication, localization, etc.
+1. Http / HTTPS layer: implement HTTP server and client based on HTTP protocol
+1. TCP layer: implement TCP server responsible for data transmission
+1. Event layer: bottom layer, handling IO events
+![Alt text](https://upload-images.jianshu.io/upload_images/4933701-3a059628cf8079cb.png)
+
+<a id="The network model of Tornado" />
+
+## The network model of Tornado
+
+Tornado adopts the mode of "multi process + non blocking + epoll"
+![Alt text](https://upload-images.jianshu.io/upload_images/4933701-8ff98bf8d7bda560.png)
+
+
 <a id="More about Tornado" />
 
 ## More about Tornado
