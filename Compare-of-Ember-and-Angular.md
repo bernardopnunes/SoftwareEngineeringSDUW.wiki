@@ -1,0 +1,63 @@
+# 1.Quick Introductions
+## Ember
+Ember.js is an open source JavaScript client framework for developing web applications and using the MVC (model view controller) architecture pattern. In Ember.js , the route is used as the model, the handlebar template as the view, and the controller processes the data in the model.
+![Ember](http://imgcdn.sdk.cn/article/R3A6OBKDC4Ug1os7Bm0G.jpg)
+## Angular
+Angular.js is a JS framework created by Google, which can be used to extend HTML vocabulary in applications, so as to use HTML to declare dynamic content in web applications. Angular.js allows you to extend the syntax of HTML, so as to express the components in the application clearly and concisely, and allow standard HTML as your template language. Through bidirectional data binding, angular.js can automatically synchronize data from the UI (view) with JavaScript objects (models).
+
+![Angular](http://static.open-open.com/news/uploadImg/20151209/20151209141235_284.jpg)
+# 2.Comparison
+## Ember
+### Advantage
+1.Ember.js perhaps is the most opinionated mainstream framework, which is also its biggest advantage. It has the right way to create an creation Ember.js application and it is usually only one way. Ember.js more like a product or platform, where you will go to a supplier for long-term support and maintenance. Ember.js  provides a comprehensive version management of its platform, upgrade tools and powerful guidance and tools for API upgrade. Maturity is a good summary of it.
+
+2.Ember.js has been proven over the years that it can keep its framework in line with modern standards without forgetting traditional browsers too early.
+
+3.Ember.js  is a clear and reasonable architecture to build web applications comprehensively.
+
+4.Ember.js smaller than other frames
+
+### Disadvantage
+1.Ember.js is probably the most opinionated mainstream framework, which is also its biggest weakness. While communities are open and invested, it can be challenging to find the right way out of the downturn.
+
+2.Having a rich third-party community can also be challenging. Since there are no UX components available for immediate use, this is likely to let you use third-party suites.You may find that while these suites are not comprehensive, you will need to build or look for other components. because Ember.js There are no extensions, so you'll find that you have inconsistent widgets on how to interact and manage the DOM, and you don't have an easy to manage interface.
+
+## Angular
+### Advantage  
+1.The template has powerful and rich functions, and brings with it extremely rich angular instructions.
+
+2.It is a relatively complete front-end framework, including services, templates, data bidirectional binding, modularization, routing, filters, dependency injection and other functions;
+
+3.Custom instructions, which can be used multiple times in the project.
+
+4.NG modularity boldly introduces some Java things (dependency injection), which can easily write reusable code, which is very helpful for the agile development team.
+
+5.Angular.js is developed by Internet giant Google, which also means that it has a solid foundation and community support.
+
+### Disadvantage
+1.It's easy to get started with angular, but it's difficult to understand it.
+
+2.There are very few examples of documents. The official documents basically only write the API, but none of them.
+
+3.It is not very good for IE6 / 7 compatibility, but it can be solved with jQuery.
+
+4.There are few best practice tutorials for instruction application. Angular is actually very flexible. It is easy to write strange code without looking at some author's use principles. 
+
+5.Di dependency injection if code compression requires declaration.
+
+6. Angular.js need to traverse the entire DOM when the application starts. The larger the application, the slower the start-up speed.
+## Ember VS Angular
+### Ember.js is more community-based and more suitable for production environment
+
+Compared with ember.js, angular.js is more like a research project. For example, in a learning document, Ember.js It focuses on models, views, and controllers, while the angular.js guide requires you to learn something like scope, indicator, and translation.
+Some big companies are already Ember.js I put a lot of time and energy into it. After the disappointment, the whole web layer of square is also based on Ember.js Yes, Groupon's mobile web app also uses Ember.js Developed. In addition, there are many startups through Ember.js Success and start giving back Ember.js community.
+At present, most of the applications developed with angular.js are just demonstration projects or internal projects of Google.
+
+### Angular.js conforms to the future of the web
+
+Angular.js makes me feel like writing a web application that really supports all web concepts and extends HTML in a very fluid way.
+In fact, angular.js does not use its own objects or rewrite JS methods. When you use angular.js, you use pure JS, and many of the concepts implemented by angular.js will directly enter the next version of JavaScript.
+Learning angular.js means learning future JavaScript and learning Ember.js , you just learned the unique concept of Ember.
+
+# Conclusion
+In general, Ember has a perfect system. You can quickly build projects and greatly improve development efficiency. However, it has many constraints, can't be transformed freely and has poor expansibility. Angular is very free and can be expanded at will, but its use is complex and requires developers' own excellent level. Although it is supported by Google, its formality is not as good as that of Ember.
