@@ -1,4 +1,4 @@
-## Groups:
+## Group:
 right light team
 
 ## Guide
