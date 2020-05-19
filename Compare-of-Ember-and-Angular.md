@@ -1,12 +1,24 @@
 # 1.Quick Introductions
 ## Ember
 Ember.js is an open source JavaScript client framework for developing web applications and using the MVC (model view controller) architecture pattern. In Ember.js , the route is used as the model, the handlebar template as the view, and the controller processes the data in the model.
-
-
+|Feature|Explanation| 
+|:--------|:--------|
+|Open Source|Ember.js is an open source JavaScript framework (MIT license) | 
+|Flexible|It is a flexible framework, including the concept of fast web pages. It allows you to speed up the performance of your application without reloading the entire page|
+|Core with HTML|It has a handlebars template library like HTML, and embeds expressions that change display|
+|Smaller|Compared to other Javascript libraries, the size of the Ember.js application is smaller|
+|Relevance|Data binding is fully supported. It creates a link between two properties. When one property changes, the other property updates to the new value|
 
 ![Ember](http://imgcdn.sdk.cn/article/R3A6OBKDC4Ug1os7Bm0G.jpg)
 ## Angular
 Angular.js is a JS framework created by Google, which can be used to extend HTML vocabulary in applications, so as to use HTML to declare dynamic content in web applications. Angular.js allows you to extend the syntax of HTML, so as to express the components in the application clearly and concisely, and allow standard HTML as your template language. Through bidirectional data binding, angular.js can automatically synchronize data from the UI (view) with JavaScript objects (models).
+|Feature|Explanation| 
+|:--------|:--------|
+|Two-way data binding|The model and the view are completely bound together, the model changes, and the view also changes, and vice versa|
+|Template|In AngularJS, the template is equivalent to the HTML file is parsed into the DOM by the browser, AngularJS traverses these DOM, which means AngularJS uses the template as a DOM to operate, to generate some instructions to complete the data binding to the view.|
+|Declarative dependency injection|The design pattern of the back-end language is given to the front-end code, which means that the front-end code can improve the reusability and flexibility. In the future, the pattern may put a lot of operations on the client, and the server only provides data sources and other operations that the client cannot complete|
+|Perfect page instructions|It can be used to create custom tags, decorate elements, or manipulate DOM attributes|
+|Test Driven Development|Angularjs has taken this as the goal from the beginning. Applications developed using Angular can easily perform unit testing and end-to-end testing, which solves the defect that traditional js code is difficult to test and maintain|
 
 ![Angular](http://static.open-open.com/news/uploadImg/20151209/20151209141235_284.jpg)
 # 2.Comparison
