@@ -10,7 +10,7 @@
 
 Django is an open-source framework for Web development. And the underlying code was written in Python. In 2005 July, Django was published in the permission of Berkley Software Distribution (BSD). Also, Django is aiming to develop a database-driven website in a simple, sharp, and agile way. What is important to Django is code-reuse. Many components can serve the whole frame with the form of plug. At the same time, Django has tons of powerful third-party plugs you can use.
 ![](https://github.com/soysc/Wiki-Master/blob/master/dj.jpg)
-
+* * 1. * ````
 <a id="DesignDjango" />
 
 # Design of Django
@@ -121,36 +121,36 @@ The caching API should be scalable at the application level based on the needs o
 
 </a id="AdvantagesDjango" />
 
-#Advantages of Django
+# Advantages of Django
 
 With Django, you can take Web applications from concept to launch in a matter of hours. Django takes care of much of the hassle of Web development, so you can focus on writing your app without needing to reinvent the wheel. It’s free and open source.
 
-##Ridiculously fast
+## Ridiculously fast
 Django was designed to help developers take applications from concept to completion as quickly as possible.
 
-##Fully loaded
+## Fully loaded
 Django includes dozens of extras you can use to handle common Web development tasks. Django takes care of user authentication, content administration, site maps, RSS feeds, and many more tasks — right out of the box.
 
-##Reassuringly secure
+## Reassuringly secure
 Django takes security seriously and helps developers avoid many common security mistakes, such as SQL injection, cross-site scripting, cross-site request forgery and clickjacking. Its user authentication system provides a secure way to manage user accounts and passwords.
 
-##Exceedingly scalable
+## Exceedingly scalable
 Some of the busiest sites on the planet use Django’s ability to quickly and flexibly scale to meet the heaviest traffic demands.
 
-##Incredibly versatile
+## Incredibly versatile
 Companies, organizations and governments have used Django to build all sorts of things — from content management systems to social networks to scientific computing platforms.
 
 </a id="TrendDjango" />
 
-#Web development trends
+# Web development trends
 Django is mainly for Web development services, so the future of Django is closely related to the future development trend of Web development. Django, a traditional framework based on the MVC development model, is very suitable for the development of traditional PC-based websites, because it includes both back-end development (logic layer, database layer) and front-end development (such as template language, style). PC-based websites and responsive mobile websites will not disappear, but their importance will gradually decrease with the popularity of mobile apps and applets. Even for the development of traditional websites, Django only has some advantages in the background development. At the front end, you still need to rely on popular JS frameworks such as Vue.js to develop excellent interactive websites that meet future aesthetic trends.
 The more popular development model in recent years and the next few years is definitely the separation of front and back ends. The modern web application Web APP or large website is generally a background, and then corresponds to various clients (iOS, android, browser). Since the development language of the client is often different from the development language of the background, it is necessary that the background can provide a standard resource or data (such as Json format) that can cross-platform and cross-language for front-end and back-end communication. The program ends). Django itself cannot develop a Web API that conforms to the REST specification, but with the help of django-rest-framework (DRF), a well-specified Web API can be quickly developed. So we would like to thank DRF here, because of it, Django has a wider application prospect and reduces the risk of being eliminated.
 
-#Python trends
+# Python trends
 Python is the soil on which Django lives. Python rises, Django rises, Python declines, Django declines. At present, Python is still very hot in various fields such as Web development, scientific computing, and artificial intelligence. From this point of view, Django should not have any crisis in the next few years.
 
-#The development trend of Django
+# The development trend of Django
 Blacksmith need its own hardware. The development of Django cannot be driven purely by web and python. It has powerful functions and high development efficiency and security to win users' love. The Django English documentation is still very good, and the original team is also actively maintaining and constantly updating the version. At present, the user community of Django is growing.
 
-#Summary
+# Summary
 Django's development should still be on the rise in the next few years.
