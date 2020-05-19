@@ -1,5 +1,5 @@
 ## Group:
-right light team
+Right Light Team
 
 ## Guide
 * <a href="#Django"> Django </a>
