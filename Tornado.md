@@ -33,7 +33,9 @@ Tornado can be roughly divided into four major components:
 
 The Tornado web framework and HTTP server together offer a full-stack alternative to WSGI. While it is possible to use the Tornado HTTP server as a container for other WSGI frameworks (WSGIContainer), this combination has limitations and to take full advantage of Tornado you will need to use Tornado’s web framework and HTTP server together.
 
-##advantage
+<a id="advantage" />
+
+## advantage
 
 Tornado is suitable for highly customized websites with large number of visits and many asynchronous situations
 
