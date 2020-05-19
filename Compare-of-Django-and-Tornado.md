@@ -47,6 +47,7 @@ Disadvantages:
 
 * If there are not many functions, it is easy to be overstaffed
 
+* Tornado stores full uploaded file in memory as opposed to using temporary file.
 
 <a id="Tornado" />
 
@@ -69,6 +70,7 @@ Suppose it is a large-scale website, under the requirements of high performance,
 
 
 Advantages:
+* Its smallness makes it great for building HTTP+JSON service.
 
 * Less and better (Lightweight Framework)
 
