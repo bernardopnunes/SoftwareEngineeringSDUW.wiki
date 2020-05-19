@@ -5,6 +5,8 @@ right light team
 Below are quick links for different part of this page:
 * <a href="#Introduction"> Introduction </a>
 * <a href="#Components"> Components </a>
+* <a href="#The design model of Tornado"> The design model of Tornado </a>
+* <a href="#The network model of Tornado"> The network model of Tornado </a>
 * <a href="#More about Tornado"> More about Tornado </a>
 * <a href="#Advantages"> Advantages </a>
 * <a href="#Conclusion"> Conclusion </a>
