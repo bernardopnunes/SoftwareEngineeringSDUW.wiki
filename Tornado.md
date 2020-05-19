@@ -56,11 +56,28 @@ Tornado is suitable for highly customized websites with large number of visits a
 
 * Modules can be customized
 
+<a id="conclusion" />
+
+## conclusion
+
+Tornado framework is a more robust and lightweight Python web framework than other web frameworks in dealing with server performance problems. Tornado is a customizable non blocking asynchronous loading framework, which is quite fast.
+
+In general, tornado is a lightweight framework with high performance and high speed. Tornado is worth learning.
+
+Tornado is a framework for writing responses to HTTP requests.
+
+Tornado itself provides a lightweight, fast and flexible template language in tornado.template Module.
+
+Torndb used by tornado is a lightweight module based on MySQL DB encapsulation
+
+Tornado web server has a lot of security considerations since its design, which makes it easier to prevent those common vulnerabilities. Secure cookies prevent users' local state from being secretly modified by malicious code in their browser.
 
 <a id="reference" />
 
 ## Reference
 
-1. Tornado -JunChow520 [online] Available at <https://www.jianshu.com/p/3a928ade93dc/>.
+1. Tornado -JunChow520 [online] Available at: <https://www.jianshu.com/p/3a928ade93dc/>.
 1. Tornado Web Server. [online] Available at: <https://www.tornadoweb.org/en/latest/>.
-1. The advantages and disadvantages of Tornado [online] Available at:https://www.cnblogs.com/zhumengke/articles/11297303.html
+1. The advantages and disadvantages of Tornado [online] Available at:
+<https://www.cnblogs.com/zhumengke/articles/11297303.html/>.
+1. On tornado framework [online] Available at: <https://www.jianshu.com/p/3756a422883a/>.
