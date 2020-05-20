@@ -5,7 +5,7 @@
 
 # Catalog
 * <a href="#Over"> Overview </a>
-* <a href="#Desigh"> The design decision in Flask </a>
+* <a href="#Design"> The design decision in Flask </a>
 * <a href="#Package"> Package referenced by Flask </a>
 * <a href="#Sources"> Sources </a>
 
@@ -29,6 +29,7 @@ Flask has become popular among Python enthusiasts. As of January 2020, it has mo
 2. Flask consists of two core libraries, Werkzeug and Jinja2, which are responsible for business processing and security functions respectively. These basic functions provide a rich basic components for the web project development process.
 3. Flask does not support database access, authentication of Web forms, and user authentication. These functions are implemented as an extension component and then integrated with the Flask framework. Compared to other large or lightweight frameworks, Flask is highly extensible, which is irreplaceable by other Web frameworks.
 
+<a id="Design" />
 
 # The design decision in Flask
 
@@ -84,6 +85,7 @@ People have different preferences and requirements and Flask could not meet thos
 
 Flask just build a good foundation for applications and everything else is up to users and extensions.
   
+<a id="Package" />
   
 # Package referenced by Flask
 As a lightweight Python web framework, flask have a simple core. Flask only relies on two core function libraries, **Werkzeug** WSGI toolbox and **jinja2** template engine, and they are respectively responsible for business processing and security functions. These basic functions provide lots of basic components for the web project development process.
