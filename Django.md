@@ -3,6 +3,7 @@
 * <a href="#History"> History </a>
 * <a href="#Designphilosophy"> Design philosophy </a>
 * <a href="#AdvantagesDjango"> Advantages of Django </a>
+* <a href="#DisadvantagesDjango"> Disadvantages of Django </a>
 * <a href="#TrendDjango"> The development trend of Django </a>
 
 <a id="Whatis" />
@@ -156,6 +157,21 @@ Some of the busiest sites on the planet use Django’s ability to quickly and fl
 
 ## Incredibly versatile
 Companies, organizations and governments have used Django to build all sorts of things — from content management systems to social networks to scientific computing platforms.
+
+<a id="DisadvantagesDjango" />
+
+# Disadvantages of Django
+Django also has many disadvantages. Not all situations are suitable for Django.
+
+##High integration 
+Django also includes some functional modules that are not needed for lightweight applications. For lightweight development process, it is not as light as flask.            
+##Over encapsulation
+Django encapsulates many classes and methods. It can't see the internal code directly. It's easy to use directly, but it's difficult to change.            
+##Performance disadvantage
+Compared with the performance of C and C + +, Django has low performance. Of course, this is the impact of Python language. Other Python frameworks will have the same problem when the traffic increases to a large enough size.            
+##Template problem
+Django's template realizes complete separation of code and style, and does not allow Python code in the template, which reduces the modifiability of the template. For some programmers, flexibility may not be enough.            
+
 
 <a id="TrendDjango" />
 
