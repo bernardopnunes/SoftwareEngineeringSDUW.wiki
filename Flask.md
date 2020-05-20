@@ -5,10 +5,8 @@
 
 # Catalog
 * <a href="#Over"> Overview </a>
-* <a href="##Whatis"> What is Flask </a>
-* <a href="#Over"> Overview </a>
-* <a href="#The"> The design decision in Flask </a>
-* <a href="#Package"> Package referenced by flask </a>
+* <a href="#design"> The design decision in Flask </a>
+* <a href="#referenced"> Package referenced by flask </a>
 
 <a id="Over" />
 
