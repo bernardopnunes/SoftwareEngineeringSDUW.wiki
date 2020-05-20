@@ -10,7 +10,8 @@
 * <a href="#advan"> Advantage of vue.js </a>
 * <a href="#reasons"> 3 reasons to use Vue.js </a>
 * <a href="#code"> Helloworld in vue.js </a>
-
+* <a href="#using"> Who is using Vue.js </a>
+* <a href="#integrated"> Vue.js Frontend with a Spring Boot Backend </a>
 
 <a id="Over" />
 
@@ -94,3 +95,40 @@ A minimal footprint offers short load time, meaning higher speed for users and b
    })
 
 ```
+
+<a id="using" />
+
+## Who is using Vue.js
+
+More than 700 companies are using Vue.js. Some of the most important are: Xiaomi, Alibaba, and Gitlab.
+
+![using](https://www.avantica.net/hs-fs/hubfs/Screen%20Shot%202019-11-14%20at%204.05.52%20PM.png?width=731&name=Screen%20Shot%202019-11-14%20at%204.05.52%20PM.png)
+
+<a id="integrated" />
+
+## Vue.js Frontend with a Spring Boot Backend
+
+![overall](https://blog.codecentric.de/files/2018/04/spring-boot-vuejs-projectstructure.png)
+
+### Spring Boot Vue.js Architecture
+
+![structure](https://bezkoder.com/wp-content/uploads/2019/12/spring-boot-vue-js-crud-example-architecture.png)
+
+*  Spring Boot exports REST Apis using Spring Web MVC & interacts with Database using Spring JPA
+*  Vue Client sends HTTP Requests and retrieve HTTP Responses using axios, shows data on the components. We also use Vue Router for navigating to pages.
+*  Database could be MySQL or PostgreSQL.
+
+### Vue.js Front-end
+![vue-end](https://bezkoder.com/wp-content/uploads/2019/12/spring-boot-vue-js-crud-example-vue-client-overview.png)
+
+*  The App component is a container with router-view. It has navbar that links to routes paths.
+*  TutorialsList component gets and displays Tutorials.
+*  Tutorial component has form for editing Tutorial’s details based on :id.
+*  AddTutorial component has form for submission new Tutorial.
+*  These Components call TutorialDataService methods which use axios to make HTTP requests and receive responses.
+
+### Spring Boot Back-end
+* The easiest way to create a new Spring Boot app is – start dot spring dot io!
+* Just initialize a Spring Boot app with the Web dependency and place the generated zip´s contents into the backend folder.
+* We make CRUD operations & finder methods with Spring Data JPA’s JpaRepository.
+*  The database could be PostgreSQL or MySQL depending on the way we configure project dependency & datasource.
