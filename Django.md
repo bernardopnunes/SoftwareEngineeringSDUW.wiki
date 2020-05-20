@@ -1,5 +1,6 @@
 * <a href="#Whatis"> What is Django </a>
 * <a href="#DesignDjango"> Design of Django </a>
+* <a href="#History"> History </a>
 * <a href="#Designphilosophy"> Design philosophy </a>
 * <a href="#AdvantagesDjango"> Advantages of Django </a>
 * <a href="#TrendDjango"> The development trend of Django </a>
@@ -35,7 +36,10 @@ MTV model is similar to the MVC model. However, there are some differences in th
 
 <a id="History" />
 
-#History
+# History
+Django was created in the fall of 2003, when the web programmers at the Lawrence Journal-World newspaper, Adrian Holovaty and Simon Willison, began using Python to build applications.It was released publicly under a BSD license in July 2005. The framework was named after guitarist Django Reinhardt.
+In June 2008, it was announced that a newly formed Django Software Foundation (DSF) would maintain Django in the future.
+Django was released on 21, July 2005. Its current stable version is 2.2.5 which was released April 1, 2019.
 
 <a id="Designphilosophy" />
 
