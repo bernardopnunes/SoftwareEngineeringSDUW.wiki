@@ -1,10 +1,10 @@
 * <a href="#Whatis"> What is Django </a>
 * <a href="#DesignDjango"> Design of Django </a>
-* <a href="#History"> History </a>
 * <a href="#Designphilosophy"> Design philosophy </a>
 * <a href="#AdvantagesDjango"> Advantages of Django </a>
-* <a href="#DisadvantagesDjango"> Disadvantages of Django </a>
 * <a href="#TrendDjango"> The development trend of Django </a>
+* <a href="#History"> History </a>
+* <a href="#DisadvantagesDjango"> Disadvantages of Django </a>
 * <a href="#Version_better"> Which Django version is better? </a>
 * <a href="#Hello"> "Hello World" in Django </a>
 
@@ -55,22 +55,6 @@ MTV model is similar to the MVC model. However, there are some differences in th
 |Model|Dealing with database and objecte|
 |Template|Showing the pages to user|
 |Controller|Dealing with logic between model and template|
-
-<a id="History" />
-
-# History
-Django was created in the fall of 2003, when the web programmers at the Lawrence Journal-World newspaper, Adrian Holovaty and Simon Willison, began using Python to build applications.It was released publicly under a BSD license in July 2005. The framework was named after guitarist Django Reinhardt.
-In June 2008, it was announced that a newly formed Django Software Foundation (DSF) would maintain Django in the future.
-Django was released on 21, July 2005. Its current stable version is 2.2.5 which was released April 1, 2019.
-
-This app supports the following combinations of Django and Python：
-|   Django  |            Python                |
-|:---------:|:--------------------------------------------|
-|1.11|2.7,3.4,3.5,3.6,3.7|
-|2.0|3.4,3.5,3.6,3.7|
-|2.1|3.5,3.6,3.7|
-|2.2|3.5,3.6,3.7|
-|3.0|3.6,3.7,3.8|
 
 <a id="Designphilosophy" />
 
@@ -188,20 +172,6 @@ Some of the busiest sites on the planet use Django’s ability to quickly and fl
 ## Incredibly versatile
 Companies, organizations and governments have used Django to build all sorts of things — from content management systems to social networks to scientific computing platforms.
 
-<a id="DisadvantagesDjango" />
-
-# Disadvantages of Django
-Django also has many disadvantages. Not all situations are suitable for Django.
-
-## High integration 
-Django also includes some functional modules that are not needed for lightweight applications. For lightweight development process, it is not as light as flask.            
-## Over encapsulation
-Django encapsulates many classes and methods. It can't see the internal code directly. It's easy to use directly, but it's difficult to change.            
-## Performance disadvantage
-Compared with the performance of C and C + +, Django has low performance. Of course, this is the impact of Python language. Other Python frameworks will have the same problem when the traffic increases to a large enough size.            
-## Template problem
-Django's template realizes complete separation of code and style, and does not allow Python code in the template, which reduces the modifiability of the template. For some programmers, flexibility may not be enough.            
-
 
 <a id="TrendDjango" />
 
@@ -221,6 +191,36 @@ Blacksmith need its own hardware. The development of Django cannot be driven pur
 
 
 
+<a id="History" />
+
+# History
+Django was created in the fall of 2003, when the web programmers at the Lawrence Journal-World newspaper, Adrian Holovaty and Simon Willison, began using Python to build applications.It was released publicly under a BSD license in July 2005. The framework was named after guitarist Django Reinhardt.
+In June 2008, it was announced that a newly formed Django Software Foundation (DSF) would maintain Django in the future.
+Django was released on 21, July 2005. Its current stable version is 2.2.5 which was released April 1, 2019.
+
+This app supports the following combinations of Django and Python：
+|   Django  |            Python                |
+|:---------:|:--------------------------------------------|
+|1.11|2.7,3.4,3.5,3.6,3.7|
+|2.0|3.4,3.5,3.6,3.7|
+|2.1|3.5,3.6,3.7|
+|2.2|3.5,3.6,3.7|
+|3.0|3.6,3.7,3.8|
+
+
+<a id="DisadvantagesDjango" />
+
+# Disadvantages of Django
+Django also has many disadvantages. Not all situations are suitable for Django.
+
+## High integration 
+Django also includes some functional modules that are not needed for lightweight applications. For lightweight development process, it is not as light as flask.            
+## Over encapsulation
+Django encapsulates many classes and methods. It can't see the internal code directly. It's easy to use directly, but it's difficult to change.            
+## Performance disadvantage
+Compared with the performance of C and C + +, Django has low performance. Of course, this is the impact of Python language. Other Python frameworks will have the same problem when the traffic increases to a large enough size.            
+## Template problem
+Django's template realizes complete separation of code and style, and does not allow Python code in the template, which reduces the modifiability of the template. For some programmers, flexibility may not be enough.            
 
 
 <a id="Version_better" />
