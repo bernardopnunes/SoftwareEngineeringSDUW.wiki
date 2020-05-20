@@ -1,6 +1,6 @@
 # Compare of Django and Tornado
 Django       vs         Tornado
-![Compare of Django and Tornado](https://ss0.bdstatic.com/70cFvHSh_Q1YnxGkpoWK1HF6hhy/it/u=859549411,1741855751&fm=26&gp=0.jpg)
+!(https://ss0.bdstatic.com/70cFvHSh_Q1YnxGkpoWK1HF6hhy/it/u=859549411,1741855751&fm=26&gp=0.jpg)
 ## Group:
 Right Light Team
 
