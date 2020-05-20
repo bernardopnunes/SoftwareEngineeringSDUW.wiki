@@ -7,7 +7,7 @@
 Bottle is a fast, simple and lightweight WSGI micro web-framework for Python. It is distributed as a single file module and has no dependencies other than the Python Standard Library.<p>
 The Bottle framework can be roughly divided into the following parts:<br>
 ### 1、Routing: <br>
-* handle different requests wiith some designated functions;<br>
+* handle different requests with some designated functions;<br>
 * support for clean and dynamic URLs;<br>
 * make requests to function-call mapping;<br>
 
@@ -32,3 +32,8 @@ def index(name='World'):
     return '<b>Hello %s!</b>' % name
 run(host='localhost', port=8080)
 `
+
+
+# Routing
+### 3、Routing Rules
+### 2、get and post
