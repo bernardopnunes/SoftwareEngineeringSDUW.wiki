@@ -33,6 +33,24 @@ It is very convenient to write asynchronous operation chains with Node.js and Co
 ## Interview
 ## Instance
 ## Advantages and Disadvantages
+### Advantages of vue 
+1.simple to use 
+2.flexible,
+3.lightweight and high performance:20kb After the compressed size;
+                             virtual DOM
+4.MVVM: Data - Driven views;
+       General mode of operation is DOM;
+       Common Javascript Data
+5.modularization：Improving the development efficiency ；
+convenient for the reuse ;
+simplify debugging steps ; 
+improve the maintainability of the whole project ;
+for collaborative development
+### Disadvantages of vue 
+1. vue  has no shortage of getting started,but lacks of Higher - Order tutorial;
+2.Vue does not support ie8;
+3.little community
+
 ***
 # Compare
 ## 1. Different service environment
