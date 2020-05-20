@@ -28,7 +28,7 @@ AngularJS is built on the belief that declarative programming should be used to 
 
 ## Development History of Angular
 
-![Angular](https://image.baidu.com/search/detail?ct=503316480&z=0&ipn=d&word=angular&step_word=&hs=0&pn=6&spn=0&di=84150&pi=0&rn=1&tn=baiduimagedetail&is=0%2C0&istype=0&ie=utf-8&oe=utf-8&in=&cl=2&lm=-1&st=undefined&cs=2449194834%2C3384330035&os=3406543829%2C839003719&simid=3491643509%2C261824992&adpicid=0&lpn=0&ln=1734&fr=&fmq=1589979218066_R&fm=&ic=undefined&s=undefined&hd=undefined&latest=undefined&copyright=undefined&se=&sme=&tab=0&width=undefined&height=undefined&face=undefined&ist=&jit=&cg=&bdtype=0&oriquery=&objurl=http%3A%2F%2Fi.serengeseba.com%2Fuploads%2Fi_1_2449194834x3384330035_26.jpg&fromurl=ippr_z2C%24qAzdH3FAzdH3Fooo_z%26e3Bfj6jg2jfjkw_z%26e3Bv54AzdH3FoAzdH3Fwg27sw63f%25E9%25Bb%25AD%25Em%25lm%25b0%25E0%25BD%25l8AzdH3F&gsm=1&rpstart=0&rpnum=0&islist=&querylist=&force=undefined)
+![Angular](https://ss1.bdstatic.com/70cFvXSh_Q1YnxGkpoWK1HF6hhy/it/u=2449194834,3384330035&fm=26&gp=0.jpg)
 
 <a id="Desin" />
 
