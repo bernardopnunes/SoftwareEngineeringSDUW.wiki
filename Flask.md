@@ -24,9 +24,9 @@ Flask has become popular among Python enthusiasts. As of January 2020, it has mo
 
 ## Features
 
-1.Flask framework is characterized by its simple core composition but is highly extensible and compatible, allowing programmers to quickly implement a Web site or Web service in the Python language
-2.Flask consists of two core libraries, Werkzeug and Jinja2, which are responsible for business processing and security functions respectively. These basic functions provide a rich basic components for the web project development process.
-3.Flask does not support database access, authentication of Web forms, and user authentication. These functions are implemented as an extension component and then integrated with the Flask framework. Compared to other large or lightweight frameworks, Flask is highly extensible, which is irreplaceable by other Web frameworks.
+1. Flask framework is characterized by its simple core composition but is highly extensible and compatible, allowing programmers to quickly implement a Web site or Web service in the Python language
+2. Flask consists of two core libraries, Werkzeug and Jinja2, which are responsible for business processing and security functions respectively. These basic functions provide a rich basic components for the web project development process.
+3. Flask does not support database access, authentication of Web forms, and user authentication. These functions are implemented as an extension component and then integrated with the Flask framework. Compared to other large or lightweight frameworks, Flask is highly extensible, which is irreplaceable by other Web frameworks.
 
 
 # The design decision in Flask
