@@ -269,7 +269,62 @@ After the project starts successfully, enter the following in the browser,we can
 http://localhost:8000/hello/
 ~~~
 
+<a id="Forms" />
 
+# Django forms
+HTML forms are a classic way of website interactivity. I will introduce how to use Django to process the form data submitted by users.
+ 
+## HTTP request
+The HTTP protocol works in a "request-reply" way. When a customer sends a request, they can attach data to the request. By parsing the request, the server can obtain the data from the client and provide specific services based on the URL.
+
+## GET method
+We created a search.py file in the previous project to receive user requests:
+/HelloWorld/HelloWorld/search.py：
+~~~
+# -*- coding: utf-8 -*- 
+from django.http import HttpResponse 
+from django.shortcuts import render_to_response 
+# form
+def search_form(request): 
+return render_to_response('search_form.html') 
+# Receive request data
+def search(request): 
+request.encoding='utf-8' 
+if 'q' in request.GET and request.GET['q']: 
+message = ' search_info: ' + request.GET['q'] 
+else: 
+message = 'Empty form' 
+return HttpResponse(message)
+~~~
+Add the search_form.html form in the template directory templates:
+/HelloWorld/templates/search_form.html：
+~~~
+<!DOCTYPE html> 
+<html>
+<head> 
+<meta charset="utf-8">
+<title> </title> 
+</head> 
+<body> 
+<form action="/search" method="get"> 
+<input type="text" name="q"> 
+<input type="submit" value="搜索"> 
+</form> 
+</body> 
+</html>
+~~~
+The urls.py rule is modified to the following form: 
+/HelloWorld/HelloWorld/urls.py：
+~~~
+from django.conf.urls 
+import url from . import view,testdb,search 
+urlpatterns = [ 
+url(r'^hello$', view.hello), 
+url(r'^testdb$', testdb.testdb), 
+url(r'^search-form$', search.search_form), 
+url(r'^search$', search.search), 
+]
+~~~
 
 
 
