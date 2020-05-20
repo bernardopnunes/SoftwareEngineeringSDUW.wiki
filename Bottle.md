@@ -32,5 +32,6 @@ def index(name='World'):
     return '<b>Hello %s!</b>' % name
 run(host='localhost', port=8080)
 ```
+Run this script, visit http://localhost:8080/hello and you will see “Hello World!” 
 
 
