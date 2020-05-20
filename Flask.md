@@ -2,7 +2,24 @@
 1. Wiki Master
 
 
-# Flask
+# Overview
+
+## What is Flask
+
+Flask is a micro web framework written in Python. It is classified as a microframework because it does not require particular tools or libraries. It has no database abstraction layer, form validation, or any other components where pre-existing third-party libraries provide common functions. However, Flask supports extensions that can add application features as if they were implemented in Flask itself. Extensions exist for object-relational mappers, form validation, upload handling, various open authentication technologies and several common framework related tools. Extensions are updated far more frequently than the core Flask program.
+
+## Development history
+
+Flask was created by Armin Ronacher of Pocoo, an international group of Python enthusiasts formed in 2004. According to Ronacher, the idea was originally an April Fool's joke that was popular enough to make into a serious application.
+When Ronacher and Georg Brandl created a bulletin board system written in Python, the Pocoo projects Werkzeug and Jinja were developed.
+Flask has become popular among Python enthusiasts. As of January 2020, it has more stars on GitHub than any other Python web-development framework, and was voted the most popular web framework in the Python Developers Survey 2018.[1]
+
+## Features
+
+1.Flask framework is characterized by its simple core composition but is highly extensible and compatible, allowing programmers to quickly implement a Web site or Web service in the Python language
+2.Flask consists of two core libraries, Werkzeug and Jinja2, which are responsible for business processing and security functions respectively. These basic functions provide a rich basic components for the web project development process.
+3.Flask does not support database access, authentication of Web forms, and user authentication. These functions are implemented as an extension component and then integrated with the Flask framework. Compared to other large or lightweight frameworks, Flask is highly extensible, which is irreplaceable by other Web frameworks.
+
 
 # The design decision in Flask
 
@@ -63,18 +80,18 @@ Flask just build a good foundation for applications and everything else is up to
 As a lightweight Python web framework, flask have a simple core. Flask only relies on two core function libraries, **Werkzeug** WSGI toolbox and **jinja2** template engine, and they are respectively responsible for business processing and security functions. These basic functions provide lots of basic components for the web project development process.
 
 ## Werkzeug
-Werkzeug is a comprehensive **WSGI** web application library. It began as a simple collection of various utilities for WSGI applications and has become one of the most advanced WSGI utility libraries.[1]
+Werkzeug is a comprehensive **WSGI** web application library. It began as a simple collection of various utilities for WSGI applications and has become one of the most advanced WSGI utility libraries.[2]
 
 > ### **So what is WSGI?** 
 > The full name of WSGI is **Python web server gateway interface**, which is a simple and universal interface between web server and web application (or web framework).
-> We know that communication between the client and the server follows the HTTP protocol. But many of the web programs we write in Python don't directly handle HTTP requests, because it's too complex. So WSGI was born, and there is an additional conversion process between HTTP request and web program - from HTTP message to WSGI data format. At this time, our web program can be built on top of WSGI to directly handle the requests that WSGI parses to us, and we can focus on the writing of web program itself.[2]  
+> We know that communication between the client and the server follows the HTTP protocol. But many of the web programs we write in Python don't directly handle HTTP requests, because it's too complex. So WSGI was born, and there is an additional conversion process between HTTP request and web program - from HTTP message to WSGI data format. At this time, our web program can be built on top of WSGI to directly handle the requests that WSGI parses to us, and we can focus on the writing of web program itself.[3]  
 > 
 > ![Call flow between web server and WSGI server and web browser](https://upload-images.jianshu.io/upload_images/1674772-9ccd3b16e00ed258.png)
 
 Werkzeug is Unicode aware and doesn’t enforce any dependencies. It is up to the developer to choose a template engine, database adapter, and even how to handle requests.
 Werkzeug is not a framework, it’s a library with utilities to create your own framework or application and as such is very flexible.[1]
 
-Werkzeug provides functions related to Python web WSGI development:[3]
+Werkzeug provides functions related to Python web WSGI development:[4]
 * Routing: how to find the corresponding view function according to the request URL
 * Request and response encapsulation: provides a better way to handle request and generate response objects
 * WSGI server: test environment running WSGI application
@@ -85,7 +102,7 @@ Jinja2 is one of the most used template engines for Python. It is inspired by Dj
 
 ![jinja-logo](https://jinja.palletsprojects.com/en/2.11.x/_images/jinja-logo.png) 
 
-It includes:[4]
+It includes:[5]
 * Template inheritance and inclusion.
 * Define and import macros within templates.
 * HTML templates can use autoescaping to prevent XSS from untrusted user input.
@@ -96,7 +113,7 @@ It includes:[4]
 * Exceptions point to the correct line in templates to make debugging easier.
 * Extensible filters, tests, functions, and even syntax.
 
-Characteristics of Jinja2:[5]
+Characteristics of Jinja2:[6]
 * Execution in sandbox
 * Powerful HTML auto escape system protects the system from XSS
 * Template inheritance
@@ -112,6 +129,7 @@ Characteristics of Jinja2:[5]
 Jinja2 is a typical text-based template language, very similar to Smarty or Django. It adheres to Python principles to ensure that it is friendly to designers and developers, and adds helpful functions to the template environment.
 
 # Sources
+1. [wikipedia](https://en.wikipedia.org/wiki/Flask_(web_framework))
 1. [werkzeug.palletsprojects.com](https://werkzeug.palletsprojects.com/en/1.0.x/)
 1. [What is WSGI](https://www.cnblogs.com/tcctw/p/10662934.html)
 1. [Werkzeug and WSGI](https://www.jianshu.com/p/db3f994c3d90)
