@@ -5,7 +5,7 @@
 * <a href="#AdvantagesDjango"> Advantages of Django </a>
 * <a href="#DisadvantagesDjango"> Disadvantages of Django </a>
 * <a href="#TrendDjango"> The development trend of Django </a>
-* <a href="#Hello"> # "Hello World" in Django </a>
+* <a href="#Hello"> "Hello World" in Django </a>
 
 <a id="Whatis" />
 
@@ -228,14 +228,12 @@ Blacksmith need its own hardware. The development of Django cannot be driven pur
 
 After the view layer is written, it will eventually respond to 'Hello World' through HttpResponse. As mentioned earlier, urls are used to declare the mapping relationship of the requested url. That is, the program finds the view we wrote through the configuration in urls.
 
-`
-from django.conf.urls import url
+`from django.conf.urls import url
 
 urlpatterns = [
     path('admin/', admin.site.urls),
     url(r'^hello/$', views.hello)
 ]
-
 `
 
 Start the project by executing the following command：
