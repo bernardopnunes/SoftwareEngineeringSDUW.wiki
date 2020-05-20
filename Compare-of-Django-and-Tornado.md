@@ -105,10 +105,10 @@ In summary:
 
 |   characteristic   | Django     |    Tornado |
 | :------------: |:-------------:| :-------------:|
-| the size  | heavyweight      | Lightweight |
-| the community  | huge | small and getting larger  |
+|  Size  | heavyweight      | Lightweight |
+| The community  | huge | small and getting larger  |
 | Development speed  | faster  | slower  |
-| uploaded file  | in /tmp directory  | in memory |
+| Uploaded file  | in /tmp directory  | in memory |
 
 <a id="Reference" />
 
