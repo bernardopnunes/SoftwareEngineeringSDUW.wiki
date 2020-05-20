@@ -315,7 +315,6 @@ Add the search_form.html form in the template directory templates:
 </html>
 ~~~
 The urls.py rule is modified to the following form: 
-
 /HelloWorld/HelloWorld/urls.py：
 ~~~
 from django.conf.urls 
@@ -332,7 +331,6 @@ url(r'^search$', search.search),
 Above we used the GET method. View display and request processing are divided into two function processing.
 The POST method is more commonly used when submitting data. We use this method below, and use a URL and processing function to display the view and process the request at the same time.
 We create post.html in templates:
-
 /HelloWorld/templates/post.html：
 ~~~
 <!DOCTYPE html> 
@@ -354,7 +352,6 @@ We create post.html in templates:
 At the end of the template, we add a ‘r’ mark to reserve a place for the table processing results.
 There is also a {% c %} label behind the table (Cross Site Request Forgery). This is a feature provided by Django to prevent submission requests from being disguised. Forms submitted by the POST method must have this label.
 Create a new search2.py file in the HelloWorld directory and use the search_post function to process POST requests:
-
 /HelloWorld/HelloWorld/search2.py：
 ~~~
 # -*- coding: utf-8 -*- 
@@ -368,7 +365,6 @@ ctx['r'] = request.POST['q']
 return render(request, "post.html", ctx)
 ~~~
 The urls.py rule is modified to the following form:
-
 /HelloWorld/HelloWorld/urls.py：
 ~~~
 from django.conf.urls import url 
