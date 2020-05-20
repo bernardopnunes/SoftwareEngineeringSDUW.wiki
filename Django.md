@@ -5,6 +5,7 @@
 * <a href="#AdvantagesDjango"> Advantages of Django </a>
 * <a href="#DisadvantagesDjango"> Disadvantages of Django </a>
 * <a href="#TrendDjango"> The development trend of Django </a>
+* <a href="#Hello"> # "Hello World" in Django </a>
 
 <a id="Whatis" />
 
@@ -217,7 +218,8 @@ Python is the soil on which Django lives. Python rises, Django rises, Python dec
 ## Django in Community
 Blacksmith need its own hardware. The development of Django cannot be driven purely by web and python. It has powerful functions and high development efficiency and security to win users' love. The Django English documentation is still very good, and the original team is also actively maintaining and constantly updating the version. At present, the user community of Django is growing.
 
-## "Hello World" in Django
+<a id="Hello" />
+# "Hello World" in Django
 "Hello World" is the beginning of any language, so our learning of Django also starts here. As mentioned earlier in another group, Django is MVT structure, because no data and templates are used here, only coding in V (view layer) is needed.Open view.py and start coding:
 
 `def hello(request):
@@ -226,12 +228,14 @@ Blacksmith need its own hardware. The development of Django cannot be driven pur
 
 After the view layer is written, it will eventually respond to 'Hello World' through HttpResponse. As mentioned earlier, urls are used to declare the mapping relationship of the requested url. That is, the program finds the view we wrote through the configuration in urls.
 
-`from django.conf.urls import url
+`
+from django.conf.urls import url
 
 urlpatterns = [
     path('admin/', admin.site.urls),
     url(r'^hello/$', views.hello)
 ]
+
 `
 
 Start the project by executing the following command：
