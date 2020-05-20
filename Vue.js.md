@@ -32,24 +32,44 @@ Vue.js uses components to split the various modules in a single-page application
 
 Vue.js provides efficient data binding and flexible component system through a concise API
 #### Helloworld in vue.js
-<!DOCTYPE html>
+`<!DOCTYPE html>
+
 <html lang="en">
-<head>    
+
+  <head>    
+
   <meta charset="UTF-8">    
-  <title>Title</title>    
-  <script src="../vue.js"></script>
-</head>
-<body>    
-  <div id="vueFirst">        
-    <p>{{message}}</p>    
-  </div>
-</body>
-<script>    
-  new Vue({        
-    el: '#vueFirst',        
-    data: {            
-      message: 'Hello World Vue.js'        
-    }    
-  })
-</script>
-</html>
+
+  <title>Title</title>   
+ 
+   <script src="../vue.js"></script>
+
+ </head>
+
+ <body>    
+
+   <div id="vueFirst">        
+
+     <p>{{message}}</p>    
+
+   </div>
+
+ </body>
+
+
+ <script>    
+
+   new Vue({        
+
+     el: '#vueFirst',        
+
+     data: {            
+
+       message: 'Hello World Vue.js'        
+
+     }    
+
+   })
+
+ </script>
+ </html>`
