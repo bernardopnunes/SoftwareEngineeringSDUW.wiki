@@ -28,7 +28,7 @@ AngularJS is built on the belief that declarative programming should be used to 
 
 ## Development History of Angular
 
-![Angular](http://www.posicionarnos.com/blog/wp-content/uploads/2019/07/the-seo-guide-to-angular.png)
+![Angularicon](http://www.posicionarnos.com/blog/wp-content/uploads/2019/07/the-seo-guide-to-angular.png)
 AngularJS used to be the “golden child” among JavaScript frameworks, as it was initially introduced by Google corporation in 2012. It was built with the Model-View-Controller concept in mind, though authors of the framework often called it “Model-View-*” or even “Model-View-Whatever”.
 
 AngularJS became popular very quickly and received a lot of traction. Still, its maintainers decided to take another step further and proceeded to develop a new version which was initially named Angular 2 (later, simply Angular without the “JS” part). It’s no coincidence the framework received a new name: actually, it was fully re-written and redesigned, while many concepts were reconsidered.
