@@ -26,6 +26,16 @@ MVC represents the model, view, and controller which divided web application int
 |Model|Dealing with data. exp: How to access data|
 |view|Dealing with the appearance                  |
 |Controller|Dealing with logic between model and template|
+Django's MVC based design is beautiful:
+1.ORM (object relational mapping): define your data model in the form of Python class. ORM connects the model and relational database, and you will get a very easy to use database API. At the same time, you can also use the original SQL sentences in Django.
+2.URL dispatch: using regular expressions to match URLs, you can design arbitrary URLs without framework specific restrictions. As flexible as you like.
+3.Template system: using Django's powerful and extensible template language, you can separate design, content and Python code. And it is inheritable.
+4.Form processing: you can easily generate a variety of form models to achieve the validity of forms. You can easily generate the corresponding form from the model instance you defined.
+5.Cache system: can be hung in memory buffer or other framework to achieve super buffer - to achieve the granularity you need.
+6.Session, user login and permission check, rapid development of user session function.
+7.Internationalization: built in internationalization system, convenient to develop websites in multiple languages.
+8.Automated management interface: you don't need to spend a lot of work creating people to manage and update content. Django comes with an admin site, similar to the content management system.
+
 
 ## MTV model
 MTV model is similar to the MVC model. However, there are some differences in the definition.
