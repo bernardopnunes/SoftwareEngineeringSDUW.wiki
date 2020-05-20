@@ -5,8 +5,9 @@
 * <a href="#TrendDjango"> The development trend of Django </a>
 * <a href="#History"> History </a>
 * <a href="#DisadvantagesDjango"> Disadvantages of Django </a>
-* <a href="#Version_better"> Which Django version is better? </a>
+* <a href="#Version_better"> Which Django version is better </a>
 * <a href="#Hello"> "Hello World" in Django </a>
+* <a href="#Forms"> Django forms </a>
 
 <a id="Whatis" />
 
@@ -277,7 +278,7 @@ HTML forms are a classic way of website interactivity. I will introduce how to u
 ## HTTP request
 The HTTP protocol works in a "request-reply" way. When a customer sends a request, they can attach data to the request. By parsing the request, the server can obtain the data from the client and provide specific services based on the URL.
 
-## GET method
+### GET method
 We created a search.py file in the previous project to receive user requests:
 /HelloWorld/HelloWorld/search.py：
 ~~~
@@ -314,6 +315,7 @@ Add the search_form.html form in the template directory templates:
 </html>
 ~~~
 The urls.py rule is modified to the following form: 
+
 /HelloWorld/HelloWorld/urls.py：
 ~~~
 from django.conf.urls 
@@ -325,6 +327,60 @@ url(r'^search-form$', search.search_form),
 url(r'^search$', search.search), 
 ]
 ~~~
+
+### POST Method
+Above we used the GET method. View display and request processing are divided into two function processing.
+The POST method is more commonly used when submitting data. We use this method below, and use a URL and processing function to display the view and process the request at the same time.
+We create post.html in templates:
+
+/HelloWorld/templates/post.html：
+~~~
+<!DOCTYPE html> 
+<html> 
+<head> 
+<meta charset="utf-8"> 
+<title> </title> 
+</head> 
+<body> 
+<form action="/search-post" method="post"> 
+{% c %}
+<input type="text" name="q"> 
+<input type="submit" value="Submit"> 
+</form> 
+<p>{{ r }}</p> 
+</body> 
+</html>
+~~~
+At the end of the template, we add a ‘r’ mark to reserve a place for the table processing results.
+There is also a {% c %} label behind the table (Cross Site Request Forgery). This is a feature provided by Django to prevent submission requests from being disguised. Forms submitted by the POST method must have this label.
+Create a new search2.py file in the HelloWorld directory and use the search_post function to process POST requests:
+/HelloWorld/HelloWorld/search2.py：
+~~~
+# -*- coding: utf-8 -*- 
+from django.shortcuts import render 
+from django.views.decorators import csrf 
+# Receive POST request data
+def search_post(request): 
+ctx ={} 
+if request.POST: 
+ctx['r'] = request.POST['q'] 
+return render(request, "post.html", ctx)
+~~~
+The urls.py rule is modified to the following form:
+
+/HelloWorld/HelloWorld/urls.py：
+~~~
+from django.conf.urls import url 
+from . import view,testdb,search,search2 
+urlpatterns = [ 
+url(r'^hello$', view.hello), 
+url(r'^testdb$', testdb.testdb), 
+url(r'^search-form$', search.search_form), 
+url(r'^search$', search.search), 
+url(r'^search-post$', search2.search_post), 
+]
+~~~
+
 
 
 
