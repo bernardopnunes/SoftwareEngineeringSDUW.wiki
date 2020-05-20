@@ -34,6 +34,3 @@ run(host='localhost', port=8080)
 ```
 
 
-# Routing
-### 1、Routing Rules
-### 2、get and post
