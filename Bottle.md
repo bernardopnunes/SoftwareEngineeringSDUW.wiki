@@ -15,8 +15,9 @@ The Bottle framework can be roughly divided into the following parts:<br>
 * have a fast and pythonic built-in template engine, and importantly the template engine of Bottle can be arbitrarily specified, including mako, jinja2, cheetah;
 
 ### 3、Utilities:
-* have some components to provide information related to processing requests, which help to access data conveniently
- 
-<br>
-### 4、Server
+* have some components to provide information related to processing requests, which could help to access data conveniently
+* files, cookies, headers and other HTTP-related metadata
+
+### 4、Server:
+* support multiple WSGI-based default services by a built-in HTTP development server
 <br>
