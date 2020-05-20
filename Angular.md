@@ -42,11 +42,11 @@ The first stable release of Angular 2 was published in 2016, and since then Angu
 Then, to make things even more complex, by the end of 2016, Angular 4 was released. And Angular 5 was released in November 2017. It is also backwards compatible with prior Angular versions. Angular 6 should be released quite soon, hopefully giving us even more cool features and enhancements.
 |Version|Published Time| 
 |:--------|:--------|
-|AngularJS|2012|
-|Angular 2|2016|
+|AngularJS|   2012|
+|Angular 2|   2016|
 |Angular 3|Never Published!|
-|Angular 4|2016|
-|Angular 5|2017|
+|Angular 4|   2016|
+|Angular 5|   2017|
 
 <a id="Desin" />
 
