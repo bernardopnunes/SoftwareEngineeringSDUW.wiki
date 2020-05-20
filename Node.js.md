@@ -20,3 +20,12 @@ Node.js is a JavaScript running environment based on Chrome V8 engine. Node.js u
 * });
 * server.listen(8000);
 * console.log("httpd start @8000");
+##### 5.Advantages of node.js
+1. Nodejs syntax is completely js syntax
+You can learn Nodejs backend development if you know the basics of js. Node breaks the situation that JavaScript can only run in browsers. Unified front-end and back-end programming environments can greatly reduce development costs
+2. NodeJs super high concurrency ability
+The primary goal of NodeJs is to provide a simple development tool for creating high-performance servers and various applications that can run on the server. NodeJs does not create a new thread for each client connection, but only uses one Thread. When a user is connected, an internal event is triggered, and through non-blocking I / O and event-driven mechanisms, the Node.js program is also macroscopically parallel. Using Node.js, a server with 8GB memory, can handle more than 40,000 user connections at the same time
+3. Realize high-performance servers
+Node.js is a development tool for developing various web servers. In the Node.js server, it runs the high-performance V8 JavaScript scripting language, which is a scripting language that can run on the server side.
+4. Short development cycle, low development cost and low learning cost
+Node.js itself spends minimal hardware costs, pursuing higher concurrency and higher processing performance.
