@@ -102,7 +102,7 @@ Group Members:
 ```
 ```html
 Group: Beauty and the Beast
-Frameworks: Vue.js and SpringMVC
+Frameworks: Vue.js and Angular
 Group Members:
 1.Xinwei Wei(@vipbuddy)
 2.Nuan Song(@songnuan007)
