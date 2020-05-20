@@ -4,7 +4,23 @@
 3. goodgood
 4. Petty and Low Group
 5. Team Wang
-# what is Vue.js
+## Catalog
+* <a href="#Over"> Overview </a>
+* <a href="#whatis"> what is Vue.js </a>
+* <a href="#advan"> Advantage of vue.js </a>
+* <a href="#code"> Helloworld in vue.js </a>
+
+
+<a id="Over" />
+
+## Overview
+Vue is a javascript framework for building user interfaces. It is capable of powering sophisticated Single -Page Applications (SPAs). It is one of the three most popular modern JavaScript frameworks, with the other two frameworks being Angular and React.
+
+Vue has a reputation of being fairly easy to grasp and as straightforward as it gets when it comes to writing code. It can also be used to target Native when used with a combination of other libraries and tools.
+
+<a id="whatis" />
+
+## what is Vue.js
 * Vue.js is a lightweight, high-performance, componentizable MVVM library, and has a very easy-to-use API;
 
 * Vue.js is a library for building data-driven web interfaces.
@@ -18,10 +34,12 @@ MVVM: MVVM is to change the Controller in MVC and Presenter in MVP to ViewModel.
 View is a js template for HTML text
 ViewModel is the business logic layer (all js visual business logic, such as form button submission, custom event registration and processing logic are responsible for monitoring the data on both sides in the viewmodel)
 Model data layer Processing of data (such as addition, deletion, and modification)
-### Advantage of vue.js
+<a id="advan" />
+## Advantage of vue.js
 1. Two-way data binding
 
 This is the so-called responsive data binding. Responsive here is not a responsive layout in @media Query, but it means that vue.js will automatically respond to changes in certain data on the page. This is the biggest advantage of vue.js. The two-way binding of data is realized through the idea of MVVM, so that developers no longer need to manipulate dom objects and have more time to think about business logic.
+
 2. Component development
 
 In front-end applications, can we also encapsulate modules like programming? This introduces the idea of component development.
@@ -31,34 +49,20 @@ Vue.js uses components to split the various modules in a single-page application
 3. Lightweight and efficient
 
 Vue.js provides efficient data binding and flexible component system through a concise API
-#### Helloworld in vue.js
-`<!DOCTYPE html>
 
-<html lang="en">
+<a id="code" />
 
-  <head>    
+## Helloworld in vue.js
 
-  <meta charset="UTF-8">    
-
-  <title>Title</title>   
- 
-   <script src="../vue.js"></script>
-
- </head>
-
- <body>    
-
+```
    <div id="vueFirst">        
 
      <p>{{message}}</p>    
 
    </div>
+```
 
- </body>
-
-
- <script>    
-
+```
    new Vue({        
 
      el: '#vueFirst',        
@@ -71,5 +75,4 @@ Vue.js provides efficient data binding and flexible component system through a c
 
    })
 
- </script>
- </html>`
+```
