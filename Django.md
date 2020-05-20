@@ -139,6 +139,15 @@ This is another reason the template system does not allow arbitrary Python code.
 ### Extensibility
 The template system should recognize that high-level template authors may want to extend it.
 This is the concept behind custom template tags and filters.
+##Working mechanism
+1. When starting Django server with manage. Py runserver, settings. Py in the same directory will be loaded. This file contains configuration information in the project, such as urlconf, etc. the most important configuration is root_ Urlconf, which tells Django which Python module should be used as the urlconf of the site. The default is URLs. PY
+
+2. When accessing the URL, Django will follow the root_ The setting of urlconf to load urlconf.
+
+3. Then match the urlpatterns in urlconf one by one. If found, the associated view function is called with the httprequest object as the first parameter (usually request)
+
+4. Finally, the view function returns an httpresponse object
+
 ## View
 ### Keep it as simple as possible
 Writing views should be as simple as writing Python functions. Developers should not instantiate a class at function execution time.
