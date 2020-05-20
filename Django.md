@@ -40,6 +40,8 @@ MTV model is similar to the MVC model. However, there are some differences in th
 Django was created in the fall of 2003, when the web programmers at the Lawrence Journal-World newspaper, Adrian Holovaty and Simon Willison, began using Python to build applications.It was released publicly under a BSD license in July 2005. The framework was named after guitarist Django Reinhardt.
 In June 2008, it was announced that a newly formed Django Software Foundation (DSF) would maintain Django in the future.
 Django was released on 21, July 2005. Its current stable version is 2.2.5 which was released April 1, 2019.
+
+This app supports the following combinations of Django and Python：
 |   Django  |            Python                |
 |:---------:|:--------------------------------------------|
 |1.11|2.7,3.4,3.5,3.6,3.7|
