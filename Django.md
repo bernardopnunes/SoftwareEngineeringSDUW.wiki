@@ -190,12 +190,12 @@ Python is the soil on which Django lives. Python rises, Django rises, Python dec
 Blacksmith need its own hardware. The development of Django cannot be driven purely by web and python. It has powerful functions and high development efficiency and security to win users' love. The Django English documentation is still very good, and the original team is also actively maintaining and constantly updating the version. At present, the user community of Django is growing.
 
 ## "Hello World" in Django
-"Hello World" is the beginning of any language, so our learning of Django also starts here. As mentioned earlier in another group, Django is MVT structure, because no data and templates are used here, only coding in V (view layer) is needed.
-Open view.py and start coding:
+"Hello World" is the beginning of any language, so our learning of Django also starts here. As mentioned earlier in another group, Django is MVT structure, because no data and templates are used here, only coding in V (view layer) is needed.Open view.py and start coding:
 
 `def hello(request):
     return HttpResponse('Hello World')
 `
+
 After the view layer is written, it will eventually respond to 'Hello World' through HttpResponse. As mentioned earlier, urls are used to declare the mapping relationship of the requested url. That is, the program finds the view we wrote through the configuration in urls.
 
 `from django.conf.urls import url
@@ -205,13 +205,17 @@ urlpatterns = [
     url(r'^hello/$', views.hello)
 ]
 `
+
 Start the project by executing the following command：
 
 `python3 manage.py runserver 
 `
+
 The default port number is: 8000, when the 8000 port is occupied, we can also manually replace the port, such as 8080.
+
 `python3 manage.py runserver 8080
 `
+
 After the project starts successfully, enter the following in the browser,we can see "Hello World" in the page.
 
 `http://localhost:8000/hello/`
