@@ -20,9 +20,14 @@ ViewModel is the business logic layer (all js visual business logic, such as for
 Model data layer Processing of data (such as addition, deletion, and modification)
 ### Advantage of vue.js
 1. Two-way data binding
+
 This is the so-called responsive data binding. Responsive here is not a responsive layout in @media Query, but it means that vue.js will automatically respond to changes in certain data on the page. This is the biggest advantage of vue.js. The two-way binding of data is realized through the idea of MVVM, so that developers no longer need to manipulate dom objects and have more time to think about business logic.
-1. Component development
+2. Component development
 
 In front-end applications, can we also encapsulate modules like programming? This introduces the idea of component development.
 
-Vue.js uses components to split the various modules in a single-page application into a single component. We only need to write the various component labels in the parent application (accounting for pits), and in Write the parameters of the component in the component label (just like passing parameters to the function, this parameter is called the property of the component), and then write the implementation of each component separately, and then the entire application is finished.* 
+Vue.js uses components to split the various modules in a single-page application into a single component. We only need to write the various component labels in the parent application (accounting for pits), and in Write the parameters of the component in the component label (just like passing parameters to the function, this parameter is called the property of the component), and then write the implementation of each component separately, and then the entire application is finished.
+
+3. Lightweight and efficient
+
+Vue.js provides efficient data binding and flexible component system through a concise API
