@@ -5,6 +5,7 @@
 * <a href="#AdvantagesDjango"> Advantages of Django </a>
 * <a href="#DisadvantagesDjango"> Disadvantages of Django </a>
 * <a href="#TrendDjango"> The development trend of Django </a>
+* <a href="#Version_better"> Which Django version is better? </a>
 * <a href="#Hello"> "Hello World" in Django </a>
 
 <a id="Whatis" />
@@ -218,8 +219,19 @@ Python is the soil on which Django lives. Python rises, Django rises, Python dec
 ## Django in Community
 Blacksmith need its own hardware. The development of Django cannot be driven purely by web and python. It has powerful functions and high development efficiency and security to win users' love. The Django English documentation is still very good, and the original team is also actively maintaining and constantly updating the version. At present, the user community of Django is growing.
 
+
+
+
+
+<a id="Version_better" />
+## Which Django version is better?
+We improve Django almost every day and are pretty good about keeping the code stable. Thus, using the latest development code is a safe and easy way to get access to new features as they’re added. If you choose to follow the development version, keep in mind that there will occasionally be backwards-incompatible changes. You’ll want to pay close attention to the commits by watching Django on GitHub or subscribing to django-updates.
+
+If you’re just looking for a stable deployment target and don’t mind waiting for the next release, you’ll want to stick with the latest official release (which will always include detailed notes on any changes you’ll need to make while upgrading).
+
+
 <a id="Hello" />
-# "Hello World" in Django
+## "Hello World" in Django
 "Hello World" is the beginning of any language, so our learning of Django also starts here. As mentioned earlier in another group, Django is MVT structure, because no data and templates are used here, only coding in V (view layer) is needed.Open view.py and start coding:
 
 `def hello(request):
