@@ -33,6 +33,10 @@ MTV model is similar to the MVC model. However, there are some differences in th
 |Template|Showing the pages to user|
 |Controller|Dealing with logic between model and template|
 
+<a id="History" />
+
+#History
+
 <a id="Designphilosophy" />
 
 # Design philosophy
