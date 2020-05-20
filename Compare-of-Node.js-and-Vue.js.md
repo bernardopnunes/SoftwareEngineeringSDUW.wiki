@@ -1,0 +1,55 @@
+# Group
+goodgood
+***
+# Guide
+1. Node.js
+    * Interview
+    * Instance
+    * Advantages and Disadvantages
+1. Vue.js
+    * Interview
+    * Instance
+    * Advantages and Disadvantages
+1. Compare
+1. Summary
+1. Reference
+***
+# Node.js
+## Interview
+Node.js is a Javascript runtime environment ，released in May 2009, developed by Ryan Dahl, essentially encapsulates the Chrome V8 engine.  Node.js optimizes some special use cases and provides alternative APIs to make V8 run better in non-browser environments.  The V8 engine executes Javascript very fast and the performance is very good.  Node.js is a platform based on the Chrome JavaScript runtime, used to easily build fast-responsive, easily-expandable web applications.  Node.js uses event-driven, non-blocking I / O model to be lightweight and efficient, very suitable for running data-intensive real-time applications on distributed devices.
+To put it simply, node.js is a javascript running environment, which can make javascript run away from the browser.
+## Instance
+## Advantages and Disadvantages
+### Aadvantages:
+1. Higher performance in high-concurrency scenarios
+Before using http://socket.io, the push service was done with ajax polling. We have used Tornado and Node.js to do two versions of push service. In the test environment at that time, CPU time of Node.js was one-third of Tornado, memory usage was half of Tornado, and the number of lines of code was only one-third of Tornado (Node.js version was written in coffee). Later we used http://socket.io, and the CPU overhead was further reduced.
+2. Functional programming is very suitable for writing asynchronous callback chains
+It is very convenient to write asynchronous operation chains with Node.js and CoffeeScript. In contrast, whether Tornado writes callbacks for named functions or yields a Task is not so natural.
+### Disadvantages:
+1. A large number of anonymous functions make the exception stack unsightly.
+2. It is not possible to catch exceptions in units of request. You must ensure that you do not throw exceptions in callbacks of third-party libraries that do not catch exceptions. This is a troublesome task in an asynchronous operation chain. One solution is to encapsulate third-party libraries that don't catch exceptions, turn all exceptions into events, and change to APIs of the form on ('error').
+***
+# Vue.js
+## Interview
+## Instance
+## Advantages and Disadvantages
+***
+# Compare
+## 1. Different service environment
+Node.js is a front-end framework, vue.js is a server-side language. 
+Node.js is the runtime environment of Javascript , analogous to jvm(Java Virtual Machine) in java. The role of node.js is the same as that of jvm, and it is also the running environment of Javascript. No matter what operating system you are, as long as the corresponding version of node.js is installed, you can use Javascript to develop background programs.
+Vue.js is a progressive framework for building data-driven web interfaces. The goal of Vue.js is to implement the response view data binding and combined view component through the simplest API possible. It is not only easy to get started, but also easy to integrate with third-party libraries or existing projects.
+## 2.Different operating environment 
+Node.js is a JavaScript running environment based on ChromeV8 engine.
+Vue.js uses HTML-based template syntax, allowing internal developers to declaratively bind the DOM to the data of the underlying Vue instance. The core of Vue.js is a system that allows you to use declarative template syntax to declaratively render data into the DOM.
+## 3.Different usage data
+Node.js uses an event-driven, non-blocking I / O model, making it lightweight and efficient. Vue.js has a route called vue-route.js, and vue.js also has a data request called vue-resource.js. Vue.js can be referenced in HTML, and the introduction of npm is convenient for package management.
+Vue.js is a progressive framework for building data-driven web interfaces. The goal of Vue.js is to implement responsive data binding and combined view components through the simplest possible API. It is not only easy to get started, but also easy to integrate with third-party libraries or existing projects.
+***
+# Summary
+
+***
+# Reference
+https://baike.sogou.com/m/fullLemma?key=node.js
+https://www.cnblogs.com/masterhxh/p/12655007.html
+
