@@ -26,6 +26,7 @@ MVC represents the model, view, and controller which divided web application int
 |Model|Dealing with data. exp: How to access data|
 |view|Dealing with the appearance                  |
 |Controller|Dealing with logic between model and template|
+
 Django's MVC based design is beautiful:
 1.ORM (object relational mapping): define your data model in the form of Python class. ORM connects the model and relational database, and you will get a very easy to use database API. At the same time, you can also use the original SQL sentences in Django.
 2.URL dispatch: using regular expressions to match URLs, you can design arbitrary URLs without framework specific restrictions. As flexible as you like.
