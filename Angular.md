@@ -6,7 +6,10 @@
 * <a href="#Over"> Overview </a>
 * <a href="#DH"> Development History of Angular </a>
 * <a href="#Desin"> Design of Angular </a>
+* <a href="#Advantages"> The Advantages of Angular </a>
+* <a href="#imperfection"> Imperfections of Angular </a>
 * <a href="#Why"> Why we choose Angular </a>
+* <a href="#Example"> Step by Step with Angular </a>
 
 
 <a id="Over" />
@@ -37,6 +40,13 @@ AngularJS became popular very quickly and received a lot of traction. Still, its
 The first stable release of Angular 2 was published in 2016, and since then AngularJS started to lose its popularity in favor of a new version. One of the main features of Angular 2 was the ability to develop for multiple platforms: web, mobile, and native desktop (whereas AngularJS has no mobile support out of the box).
 
 Then, to make things even more complex, by the end of 2016, Angular 4 was released. And Angular 5 was released in November 2017. It is also backwards compatible with prior Angular versions. Angular 6 should be released quite soon, hopefully giving us even more cool features and enhancements.
+|Version|Published Time| 
+|:--------|:--------|
+|AngularJS|2012|
+|Angular 2|2016|
+|Angular 3|Never Published!|
+|Angular 4|2016|
+|Angular 5|2017|
 
 <a id="Desin" />
 
@@ -60,6 +70,33 @@ High cohesion low coupling rule high cohesion: functions within a module are all
 * User defined module:angular.module ('module name ', {})
 
 
+<a id="Advantages" />
+
+## The Advantages of Angular
+
+### It’s JavaScript, but better.
+Angular is built with TypeScript, which in turn relies on JS ES6. You don’t need to learn a totally new language, but you still receive features like static typing, interfaces, classes, namespaces, decorators etc.
+
+### Angular presents you not only the tools but also design patterns to build your project in a maintainable way.
+When an Angular application is crafted properly, you don’t end up with a tangle of classes and methods that are hard to modify and even harder to test. The code is structured conveniently and you won’t need to spend much time in order to understand what is going on.
+
+### Components are decoupled.
+Angular strived to remove tight coupling between various components of the application. Injection happens in NodeJS-style and you may replace various components with ease.
+
+### Testing is at the heart.
+Angular is meant to be thoroughly tested and it supports both unit and end-to-end testing with tools like Jasmine and Protractor.
+
+<a id="imperfection" />
+
+## Imperfections of Angular
+Every tool has both strong and weak sides. To make a wise decision, you should also consider what difficulties you may face while using Angular. Angular has the following imperfections:
+### Hard to learn
+Most developers claim that Angular is quite complex, which is why it can be difficult for newcomers. And even though the component-based architecture makes code more readable, it’s still difficult to manage and set dependencies between components. TypeScript only adds fuel to the fire since you need additional time to learn it. 
+### Poor SEO options
+Even though the Angular team does their utmost to make Angular SEO-friendly, lots of developers still complain about poor accessibility for search crawlers. This is explained by the fact that single-page applications often change content and meta tags using JavaScript. Some search bots are unable to see these changes and hence see only the basic page template. Besides, deep links on a single-page app are hard to get indexed. 
+### Difficulties with backward compatibility
+Developers can’t switch directly from AngularJS to Angular. There’s an entire section in the Angular documentation that enumerates all possible ways to deal with migration. 
+But it’s fair to say that older versions of Angular are perfectly backward compatible. For example, you’ll have no difficulty migrating from the fifth to the fourth version.
 
 <a id="Why" />
 
@@ -72,4 +109,51 @@ Angularjs allows you to extend HTML, so any problems you encounter in using Angu
 
 ### Process
 Augular has become the most popular open source JavaScript framework in the world of web application development. Angular is undoubtedly a safe choice for developing new projects, Angular2.0  And One There is a big difference. in fact, Augular2.0  The evolutionary process is similar to that of Ember (known as SproutCore2.0 ）. Angular supports typescript language (provided by Microsoft, providing advanced functions such as type detection for JavaScript). In actual development, many developers are still using typescript. Many improvements of angular are expected to make angular the preferred framework for many enterprises Two It seems a bit risky at the moment, but we believe Angular2.0 The time is coming.
+
+<a id="Example" />
+
+## Step by Step with Angular
+1.  Set up your environment.
+2.  Create a new workspace and initial app project.
+3.  Serve the application.
+4.  Make changes to the application.
+### A Code Example
+```
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-root',
+  templateUrl: './app.component.html',
+  styleUrls: ['./app.component.css']
+})
+export class AppComponent {
+  title = 'Welcome to SDUW';
+}
+```
+```
+<h1>{{title}}</h1>
+```
+```
+h1 {
+  color: #369;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 250%;
+}
+h2, h3 {
+  color: #444;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: lighter;
+}
+body {
+  margin: 2em;
+}
+body, input[type="text"], button {
+  color: #333;
+  font-family: Cambria, Georgia;
+}
+/* everywhere else */
+* {
+  font-family: Arial, Helvetica, sans-serif;
+}
+```
 
