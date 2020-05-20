@@ -224,14 +224,14 @@ Blacksmith need its own hardware. The development of Django cannot be driven pur
 
 
 <a id="Version_better" />
-## Which Django version is better?
+#  Which Django version is better?
 We improve Django almost every day and are pretty good about keeping the code stable. Thus, using the latest development code is a safe and easy way to get access to new features as they’re added. If you choose to follow the development version, keep in mind that there will occasionally be backwards-incompatible changes. You’ll want to pay close attention to the commits by watching Django on GitHub or subscribing to django-updates.
 
 If you’re just looking for a stable deployment target and don’t mind waiting for the next release, you’ll want to stick with the latest official release (which will always include detailed notes on any changes you’ll need to make while upgrading).
 
 
 <a id="Hello" />
-## "Hello World" in Django
+# "Hello World" in Django
 "Hello World" is the beginning of any language, so our learning of Django also starts here. As mentioned earlier in another group, Django is MVT structure, because no data and templates are used here, only coding in V (view layer) is needed.Open view.py and start coding:
 
 `def hello(request):
@@ -240,13 +240,13 @@ If you’re just looking for a stable deployment target and don’t mind waiting
 
 After the view layer is written, it will eventually respond to 'Hello World' through HttpResponse. As mentioned earlier, urls are used to declare the mapping relationship of the requested url. That is, the program finds the view we wrote through the configuration in urls.
 
-`from django.conf.urls import url
+~~~from django.conf.urls import url
 
 urlpatterns = [
     path('admin/', admin.site.urls),
     url(r'^hello/$', views.hello)
 ]
-`
+~~~
 
 Start the project by executing the following command：
 
