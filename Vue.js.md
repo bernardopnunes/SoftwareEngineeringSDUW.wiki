@@ -4,7 +4,7 @@
 3. goodgood
 4. Petty and Low Group
 5. Team Wang
-# 1.what is Vue.js
+# what is Vue.js
 * Vue.js is a lightweight, high-performance, componentizable MVVM library, and has a very easy-to-use API;
 
 * Vue.js is a library for building data-driven web interfaces.
@@ -31,3 +31,25 @@ Vue.js uses components to split the various modules in a single-page application
 3. Lightweight and efficient
 
 Vue.js provides efficient data binding and flexible component system through a concise API
+#### Helloworld in vue.js
+<!DOCTYPE html>
+<html lang="en">
+<head>    
+  <meta charset="UTF-8">    
+  <title>Title</title>    
+  <script src="../vue.js"></script>
+</head>
+<body>    
+  <div id="vueFirst">        
+    <p>{{message}}</p>    
+  </div>
+</body>
+<script>    
+  new Vue({        
+    el: '#vueFirst',        
+    data: {            
+      message: 'Hello World Vue.js'        
+    }    
+  })
+</script>
+</html>
