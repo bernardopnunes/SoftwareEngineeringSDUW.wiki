@@ -2,23 +2,31 @@
 goodgood
 ***
 # Index
-1.  <a href="#Node.js"> Node.js </a>
-    * Interview
-    * Instance
-    * Advantages and Disadvantages
-1. Vue.js 
-    * Interview
-    * Instance
-    * Advantages and Disadvantages
-1.  <a href="#Compare">Compare </a>
-1. Summary 
-1. Reference 
+1. Node.js 
+  * Interview
+  * Instance
+  * Advantages and Disadvantages
+2. Vue.js 
+  * Interview
+  * Instance
+  * Advantages and Disadvantages
+3. Compare 
+4. Summary 
+5.  Reference 
 ***
 # Node.js
 ## Interview
 Node.js is a Javascript runtime environment ，released in May 2009, developed by Ryan Dahl, essentially encapsulates the Chrome V8 engine.  Node.js optimizes some special use cases and provides alternative APIs to make V8 run better in non-browser environments.  The V8 engine executes Javascript very fast and the performance is very good.  Node.js is a platform based on the Chrome JavaScript runtime, used to easily build fast-responsive, easily-expandable web applications.  Node.js uses event-driven, non-blocking I / O model to be lightweight and efficient, very suitable for running data-intensive real-time applications on distributed devices.
 To put it simply, node.js is a javascript running environment, which can make javascript run away from the browser.
 ## Instance
+```
+var server = require("http");
+server.createServer(function(request,response){
+response.writeHead(200,{"Content-Type":"text/html"});
+response.end("Hello,NodeJS");
+}).listen(9000);
+console.log("server running at http://127.0.0.1:9000");
+```
 ## Advantages and Disadvantages
 ### Aadvantages:
 1. Higher performance in high-concurrency scenarios
@@ -34,22 +42,21 @@ It is very convenient to write asynchronous operation chains with Node.js and Co
 ## Instance
 ## Advantages and Disadvantages
 ### Advantages of vue 
-1.simple to use 
-2.flexible,
-3.lightweight and high performance:20kb After the compressed size;
-                             virtual DOM
-4.MVVM: Data - Driven views;
-       General mode of operation is DOM;
-       Common Javascript Data
-5.modularization：Improving the development efficiency ；
-convenient for the reuse ;
-simplify debugging steps ; 
-improve the maintainability of the whole project ;
-for collaborative development
+1. simple to use 
+1. flexible
+1. lightweight and high performance:20kb After the compressed size;virtual DOM
+1. MVVM: Data - Driven views;
+         General mode of operation is DOM;
+         Common Javascript Data
+1. modularization：Improving the development efficiency 
+                   convenient for the reuse 
+                   simplify debugging steps 
+                   improve the maintainability of the whole project 
+                   for collaborative development
 ### Disadvantages of vue 
-1. vue  has no shortage of getting started,but lacks of Higher - Order tutorial;
-2.Vue does not support ie8;
-3.little community
+1. vue has no shortage of getting started,but lacks of Higher - Order tutorial
+1. Vue does not support ie8
+1. little community
 
 ***
 # Compare
