@@ -8,6 +8,7 @@
 * <a href="#Over"> Overview </a>
 * <a href="#whatis"> what is Vue.js </a>
 * <a href="#advan"> Advantage of vue.js </a>
+* <a href="#reasons"> 3 reasons to use Vue.js </a>
 * <a href="#code"> Helloworld in vue.js </a>
 
 
@@ -49,6 +50,23 @@ Vue.js uses components to split the various modules in a single-page application
 3. Lightweight and efficient
 
 Vue.js provides efficient data binding and flexible component system through a concise API
+
+
+<a id="reasons" />
+
+## 3 reasons to use Vue.js
+
+It's hard to choose a JavaScript framework – because there's too many of them, and because the differences are not immediately obvious. If you agree that productivity ("how fast can I get things done") and performance ("how fast will my website be") are the most important criteria, let me show why Vue.js is a very solid framework for building websites and single-page applications.
+* A component library based on HTML, CSS & JS makes it simple to get started
+* The essential features like routing and data management are covered by official libraries
+
+Vue.js includes the core module that allows you to build components as we discovered, but it also includes a set of opinionated libraries built by the Vue.js team itself such as vue-router for the routing part, Vuex to manage your data, vue-cli to bootstrap a new project.
+* Fast rendering ensured by virtual DOM and minimal load time
+
+Vue.js is only ~30 KB gzipped with the core module, the router and Vuex.
+A minimal footprint offers short load time, meaning higher speed for users and better ranking on the speed criterium for Google crawler
+
+
 
 <a id="code" />
 
