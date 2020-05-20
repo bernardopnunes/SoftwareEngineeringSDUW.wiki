@@ -5,8 +5,9 @@
 
 # Catalog
 * <a href="#Over"> Overview </a>
-* <a href="#design"> The design decision in Flask </a>
-* <a href="#referenced"> Package referenced by flask </a>
+* <a href="#Desigh"> The design decision in Flask </a>
+* <a href="#Package"> Package referenced by Flask </a>
+* <a href="#Sources"> Sources </a>
 
 <a id="Over" />
 
@@ -84,7 +85,7 @@ People have different preferences and requirements and Flask could not meet thos
 Flask just build a good foundation for applications and everything else is up to users and extensions.
   
   
-# Package referenced by flask
+# Package referenced by Flask
 As a lightweight Python web framework, flask have a simple core. Flask only relies on two core function libraries, **Werkzeug** WSGI toolbox and **jinja2** template engine, and they are respectively responsible for business processing and security functions. These basic functions provide lots of basic components for the web project development process.
 
 ## Werkzeug
