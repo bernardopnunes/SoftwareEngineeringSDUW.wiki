@@ -256,6 +256,40 @@ After the project starts successfully, enter the following in the browser,we can
 
 
 
+## Version
+Django 1.0 has established a powerful and complete document system, covering all aspects of Django, and is suitable for readers and developers at all levels. It also includes several simple examples, with which you can follow them step by step to experience the beauty of Django.
+
+Django version mainly consists of the following parts:
+
+First steps, which provides a quick start tutorial, can start using Django soon
+
+The model layer, which introduces Django's abstract model layer
+
+The view layer introduces Django's view layer
+
+The template layer, which introduces Django's template layer
+
+Forms, a series of tools provided by Django to help use forms
+
+The development process introduces a series of tools provided by Django for development and testing
+
+The admin introduces the tools provided by Django for site and content management
+
+Security, a tool provided by Django for site security control
+
+Internationalization and localization, introducing the tools provided by Django for globalization and localization
+
+Performance and optimization, introducing the tools and suggestions provided by Django for performance and optimization
+
+Python compatibility, which introduces Django's compatibility in different Python environments (Jython and python 3)
+
+Geographic Framework, introducing the location related tools provided by Django
+
+Common web application tools, introduce some common web application tools provided by Django (such as RSS, etc.)
+
+Other core functionalities, introduce other important tools provided by Django (such as jump, routing, etc.)
+
+The Django open source project introduces some contents of Django as an open source project, such as design philosophy, how to participate in development, etc.
 
 
 ## Summary
