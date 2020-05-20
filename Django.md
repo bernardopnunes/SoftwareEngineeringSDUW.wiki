@@ -315,7 +315,6 @@ Add the search_form.html form in the template directory templates:
 </html>
 ~~~
 The urls.py rule is modified to the following form: 
-
 /HelloWorld/HelloWorld/urls.py：
 ~~~
 from django.conf.urls 
@@ -332,7 +331,6 @@ url(r'^search$', search.search),
 Above we used the GET method. View display and request processing are divided into two function processing.
 The POST method is more commonly used when submitting data. We use this method below, and use a URL and processing function to display the view and process the request at the same time.
 We create post.html in templates:
-
 /HelloWorld/templates/post.html：
 ~~~
 <!DOCTYPE html> 
@@ -367,7 +365,6 @@ ctx['r'] = request.POST['q']
 return render(request, "post.html", ctx)
 ~~~
 The urls.py rule is modified to the following form:
-
 /HelloWorld/HelloWorld/urls.py：
 ~~~
 from django.conf.urls import url 
