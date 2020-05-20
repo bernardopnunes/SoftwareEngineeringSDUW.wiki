@@ -25,13 +25,13 @@ The Bottle framework can be roughly divided into the following parts:<br>
 
 # “Hello World” in a bottle
 
-```
-from bottle import route, run 
+`
+from bottle import route, run
 @route('/hello/:name')
 def index(name='World'):
     return '<b>Hello %s!</b>' % name
 run(host='localhost', port=8080)
-```
+`
 
 
 # Routing
