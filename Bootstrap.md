@@ -45,7 +45,7 @@ Simple Bootstrap example:
 Create responsive tables(the size of the table automatically changes with the screen size)
 
 Common header code
-```
+``` HTML
 <!DOCTYPE html>
 <html>
   <head>
