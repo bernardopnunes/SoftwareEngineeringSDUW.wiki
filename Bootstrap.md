@@ -37,3 +37,14 @@ It contains powerful built-in components and is easy to customize.
 It also provides Web-based customization.
 
 It is open source.
+
+# What's in the Bootstrap
+Basic structure: Bootstrap provides a basic structure with a grid system, link styles, and background. This will be explained in detail in the basic structure of Bootstrap.
+
+CSS: Bootstrap comes with the following features: global CSS settings, defining basic HTML element styles, extensible classes, and an advanced grid system. This will be explained in detail in the Bootstrap CSS section.
+
+Components: Bootstrap contains more than a dozen reusable components for creating images, drop-down menus, navigation, warning boxes, pop-up boxes, etc. This will be explained in detail in the Layout Components section.
+
+JavaScript plugins: Bootstrap contains a dozen custom jQuery plugins. You can include all plug-ins directly, or you can include them one by one. This will be explained in detail in the Bootstrap plugin section.
+
+Customization: You can customize Bootstrap's components, LESS variables and jQuery plugins to get your own version.
