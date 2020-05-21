@@ -2,11 +2,11 @@
 1. Petty and Low Group
 
 # Catalog
-* <a href="Overview"> Overview </a>
-* <a href="History"> History </a>
-* <a href="Why"> Why use Bootstrap </a>
-* <a href="What"> What's in the Bootstrap </a>
-* <a href="example"> Simple Bootstrap example </a>
+* <a href="#Overview"> Overview </a>
+* <a href="#History"> History </a>
+* <a href="#Why"> Why use Bootstrap </a>
+* <a href="#What"> What's in the Bootstrap </a>
+* <a href="#example"> Simple Bootstrap example </a>
 
 <a id="Overview" />
 # Overview
