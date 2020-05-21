@@ -12,6 +12,7 @@ Group:The Beauties
 <a id="Django" />
 
 # Django
+Django is Python web framework that encourages rapid development. It is based model-template-view (MTV) design pattern. It follows a "batteries included" philosophy and ships with many tools that are needed by application developers such as ORM framework, admin panel, directory structure and more.
 
 <a id="Bottle" />
 
