@@ -146,3 +146,75 @@ def do_upload():
     upload.save(save_path) # appends upload.filename automatically
     return 'OK'
 ```
+# Templates:
+### 1. What is Templates?
+Bottle comes with a fast, powerful and easy to learn built-in template engine called _SimpleTemplate_ or _stpl_ for short. The template system is used to render both HTML and custom values to get a string, which is then returned to the client. 
+### 2.SimpleTemplate Syntax
+Python is a very powerful language but its whitespace-aware syntax makes it difficult to use as a template language. SimpleTemplate removes some of these restrictions and allows you to write clean, readable and maintainable templates while preserving full access to the features, libraries and speed of the Python language.
+#### (1)Inline Expressions
+As long as the python statement in {{...}} returns a string or a representation of a string, it will be a valid statement.
+```
+>>>from bottle import template
+>>>template('hello {{name}}', name='ju')
+u'helloju'
+>>>template('hello {{name if name else "world!"}}', name=None)
+u'helloworld!'
+>>>template('hello {{name if name else "world!"}}',name="feige")
+u'hellofeige'
+```
+The contained python expression is executed at render-time and has access to all keyword arguments passed to the _SimpleTemplate.render()_ method.
+* ATTENTION：HTML special characters are escaped automatically to prevent XSS attacks. You can start the expression with an exclamation mark to disable escaping for that expression:
+```
+>>> template('Hello {{name}}!', name='<b>World</b>')
+u'Hello &lt;b&gt;World&lt;/b&gt;!'
+>>> template('Hello {{!name}}!', name='<b>World</b>')
+u'Hello <b>World</b>!'
+```
+#### (2)Embedded Python Code
+The template engine allows you to embed lines or blocks of python code within your template. <br>
+Code lines start with % and code blocks are surrounded by <% and %>. Lines that do not start with % are rendered as plain text.
+```
+% name = "Xiao"  # a line of python code
+<p>Some plain text in between</p>
+<%
+  # A block of python code
+  name = name.title().strip()
+%>
+<p>More plain text</p>
+```
+Only the % character at the beginning of the line makes sense. We can escape it with%%. We don’t have to escape them if they appear mid-text in out template markup.  %%Represents a line beginning with%%, and%%% represents a line beginning with%%:
+```
+This line contains % and <% but no python code.
+\% This text-line starts with the '%' token.
+\<% Another line that starts with a token but is rendered as text.
+{{'\\%'}} this line starts with an escaped token.
+```
+### 3.TEMPLATE FUNCTIONS
+Each template is preloaded with a bunch of functions that help with the most common use cases. And we can also import anything you want within your templates. 
+#### (1)include(sub_template, **variables)
+Render a sub-template with the specified variables and insert the resulting text into the current template. 
+```
+% include('header.tpl', title='Page Title')
+Page Content
+% include('footer.tpl')
+```
+#### (2)rebase(name, **variables)
+ After the current template is rendered, its resulting text is stored in a variable named base and passed to the base-template, which is then rendered. 
+```
+<html>
+<head>
+  <title>{{title or 'No title'}}</title>
+</head>
+<body>
+  {{!base}}
+</body>
+</html>
+```
+```
+% rebase('base.tpl', title='Page Title')
+<p>Page Content ...</p>
+```
+#### (3)defined(name)
+Check whether the current variable has been defined, true defined, false undefined.
+#### (4)get(name, default=None)
+Gets the value of a variable. If it does not exist, set it the default value.
