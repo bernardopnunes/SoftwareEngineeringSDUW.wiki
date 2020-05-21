@@ -42,8 +42,13 @@ id:as like as two peas name attribute, the name is not repeatable, and no specia
 <bean name=“userFactory” class=“cn.itcats.UserFactory”></bean>
 ```
 # <h2 id='5'>Design pattern</h2>
-### 1.Factory mode: Beanfactory is the embodiment of simple factory mode, which is used to create instances of objects   
-### 2.Singleton mode: Bean defaults to singleton mode   
-### 3.Proxy mode: Spring's AOP function uses JDK's dynamic proxy and CGLIB bytecode generation technology   
-### 4.Template method: used to solve the problem of code duplication. For example. Resttemplate, Jmstemtemplate, Jpatemplate   
-### 5.Observer pattern: define an object key as a one to many dependency. When the state of an object changes, all objects that depend on it will be notified to be braked and updated, such as the implementation of listener in Spring -- Applicationlistener
+### 1.Factory mode: 
+Beanfactory is the embodiment of simple factory mode, which is used to create instances of objects   
+### 2.Singleton mode: 
+Bean defaults to singleton mode   
+### 3.Proxy mode: 
+Spring's AOP function uses JDK's dynamic proxy and CGLIB bytecode generation technology   
+### 4.Template method: 
+used to solve the problem of code duplication. For example. Resttemplate, Jmstemtemplate, Jpatemplate   
+### 5.Observer pattern: 
+define an object key as a one to many dependency. When the state of an object changes, all objects that depend on it will be notified to be braked and updated, such as the implementation of listener in Spring -- Applicationlistener
