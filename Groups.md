@@ -136,7 +136,7 @@ Group Members:
 3. Zhao Xu  
 4. Rui Zhang  
 5. Junyi Li  
-6. Chen Wang  
+6. Chen Wang(@zhaoboy02)  
 7. Mengdian Xie  
 8. Mengjie Liu(@liumengjie0119)  
 ```
