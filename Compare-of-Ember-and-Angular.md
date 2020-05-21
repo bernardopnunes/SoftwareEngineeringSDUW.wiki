@@ -33,9 +33,9 @@ Angular.js is a JS framework created by Google, which can be used to extend HTML
 4.Ember.js is smaller than other frames
 
 ### Disadvantage
-1.Ember.js is probably the most opinionated mainstream framework, which is also its biggest weakness. While communities are open and invested, it can be challenging to find the right way out of the downturn.
+1.Ember.js is probably the most opinionated mainstream framework, which is also its biggest weakness. Although communities are open and invested, it can be challenging to find the right way out of the downturn.
 
-2.Having a rich third-party community can also be challenging. Since there are no UX components available for immediate use, this is likely to let you use third-party suites.You may find that while these suites are not comprehensive, you will need to build or look for other components. because Ember.js There are no extensions, so you'll find that you have inconsistent widgets on how to interact and manage the DOM, and you don't have an easy to manage interface.
+2.Having a rich third-party community can also be challenging. Since there are no UX components available for immediate use, this is likely to let you use third-party suites.You may find that while these suites are not comprehensive, you will need to build or look for other components. Because Ember.js has no extensions, you'll find that you have inconsistent widgets on how to interact and manage the DOM, and you don't have any easy to manage interface.
 
 
 ### Example:
