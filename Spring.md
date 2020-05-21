@@ -19,7 +19,7 @@ Convenient program testing
 Convenient integration of various excellent frameworks            
 Reduce the difficulty of using Java EE API
 
-# <h2 id='6'>Interface</h1>
+# <h1 id='6'>Interface</h1>
 Beanfactory and ApplicationContext are two core interfaces of Spring, which can be used as containers of spring. Where ApplicationContext is the sub interface of Beanfactory
     
 ## BeanFactory
