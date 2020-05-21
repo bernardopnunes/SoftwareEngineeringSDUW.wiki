@@ -211,4 +211,7 @@ Application framework is more inclined to software reuse for professional fields
 8. [https://blog.csdn.net/qq_28143647/article/details/79459004](https://blog.csdn.net/qq_28143647/article/details/79459004)
 9. [https://www.jianshu.com/p/69030f8f5437](https://www.jianshu.com/p/69030f8f5437)
 
+# Division of work
+## The division of Seven Dwarves
+
 [1]:http://docs.spring.io/spring-framework/docs/current/spring-framework-reference/html/beans.html#beans-introduction
