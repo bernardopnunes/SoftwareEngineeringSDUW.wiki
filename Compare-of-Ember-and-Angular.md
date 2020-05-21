@@ -19,6 +19,8 @@ Group Members:
 * <a href="#Comparison"> Comparison </a>
 * <a href="#Conclusion"> Conclusion</a>
 * <a href="#References"> References</a>
+* <a href="#Division of Work"> Division of Work</a>
+
 
 
 <a id="Quick Introductions"/>
@@ -154,6 +156,8 @@ In general, Ember has a perfect system. You can quickly build projects and great
 5.https://www.cnblogs.com/powertoolsteam/p/4991732.html
 
 6.https://www.w3cschool.cn/emberjs/emberjs_overview.html
+
+<a id="Division of Work"/>
 
 # Division of Work
 
