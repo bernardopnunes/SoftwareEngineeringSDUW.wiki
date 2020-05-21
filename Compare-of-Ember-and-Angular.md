@@ -1,3 +1,20 @@
+# Groups:
+
+1. dsNo1
+```
+Group Members:
+1. (Leader)Zijun Wang(@ZijunWang810)
+2. Jia Gao(@gaojia1999)
+3. Huachen Gao(@GaoHchen)
+4. Jiaming Gu(@olivergu6657688)
+5. Kaixun Jiang (@deep-kaixun)
+6. Weize Kong(@kongkk233)
+7. Lihao Sun(@sunlihao2018)
+8. Xiaonan Zhao(@voidzx123)
+9. Yangbohan Miao(@S1mp13)
+10. Tianhao Sun (@stickice)
+```
+
 # 1.Quick Introductions
 ## Ember
 Ember.js is an open source JavaScript client framework for developing web applications and using the MVC (model view controller) architecture pattern. In Ember.js , the route is used as the model, the handlebar template as the view, and the controller processes the data in the model.
@@ -125,3 +142,15 @@ In general, Ember has a perfect system. You can quickly build projects and great
 5.https://www.cnblogs.com/powertoolsteam/p/4991732.html
 
 6.https://www.w3cschool.cn/emberjs/emberjs_overview.html
+
+# Division of Work
+
+## Group: dsNo1
+
+* Xiaonan Zhao(@voidzx123): Quick Introduction
+* Yangbohan Miao(@S1mp13): Compare->Disadvantage(Angular) and Compare->Advantage(Angular)
+* Tianhao Sun (@stickice): Compare->Disadvantage(Ember) and Compare->Advantage(Ember)
+* Jia Gao(@gaojia1999): Compare->Ember vs Angular 
+* Weize Kong(@kongkk233): Conclusion
+* Zijun Wang(@ZijunWang810)&&Jiaming Gu(@olivergu6657688): Presentation
+* Kaixun Jiang (@deep-kaixun)&&Huachen Gao(@GaoHchen)&&Lihao Sun(@sunlihao2018): Poster
