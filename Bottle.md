@@ -377,6 +377,14 @@ bottle.run(server='paste')
 ```
 Bottle supports many servers, such as the ones listed below:
 
+|Name|Home Page|Introduction|
+|:--------|:--------|:--------|
+|cgi|  |Run as CGI script|
+|flup|http://trac.saddi.com/flup|Run as FastCGI process|
+|gae|http://code.google.com/appengine/docs/python/overview.html|Google App Engine deployment|
+|wsgiref|http://docs.python.org/library/wsgiref.html|The default is a single-threaded server|
+|cherrypy|http://www.cherrypy.org/|Multi-threaded server|
+
 It can be seen that the web server that bottle adapts is very rich. The working mode is also very comprehensive, there are multi-threaded (such as paste), multi-process mode (such as gunicorn), and coroutine-based (such as gevent). The specific choice of web server depends on the characteristics of the application, such as CPU bound or IO bound.
 
 The full server name can be obtained using the server_names variable, and you can manually start the bottle using your server:
