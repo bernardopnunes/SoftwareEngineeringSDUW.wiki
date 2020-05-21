@@ -63,7 +63,7 @@ Companies, organizations and governments have used Django to build all sorts of 
 
 |Characteristic|Django|Bottle|
 |:--------|:--------|:--------|
-|Type| | |
+|Type| | Python microframework for building Web applications|
 |Author| | |
 |Flexibility| | |
 |RDBMS support| | |
