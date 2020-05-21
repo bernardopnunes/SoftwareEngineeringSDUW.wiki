@@ -3,9 +3,10 @@ EDG
 
 # Index
 1. Spring
-
+* [introduction]
+* [advantages and disadvantages]
 2. SpringMVC
-
-3. Comparison
-
-4. Summary
+* [introduction]
+* [advantages and disadvantages]
+3. [Comparison]
+4. [Summary]
