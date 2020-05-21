@@ -14,7 +14,7 @@ Group Members:
 9. Yangbohan Miao(@S1mp13)
 10. Tianhao Sun (@stickice)
 ```
-# Guide
+# Catalog
 * <a href="#Quick Introductions"> Quick Introductions </a>
 * <a href="#Comparison"> Comparison </a>
 * <a href="#Conclusion"> Conclusion</a>
