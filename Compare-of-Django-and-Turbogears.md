@@ -6,7 +6,6 @@
 ***
 ## Group：
 The Hateful Eight
-***
 
 ## Guide
 * Django
@@ -51,6 +50,7 @@ Template issues: django's templates allow for a complete separation of code and 
 ### Interview
 TurboGears is a great Web site development framework for the Python programming language. It is made up of a number of subprojects that help us bring together many important components to provide an integrated Web development framework for front-end to back-end Web development.
 ### Advantage
+
 ### DisAdvantage
 
 ***
