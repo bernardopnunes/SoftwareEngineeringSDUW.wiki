@@ -162,3 +162,5 @@ body, input[type="text"], button {
   font-family: Arial, Helvetica, sans-serif;
 }
 ```
+# Reference
+* segmentfault.com-Angular.js vs Ember.js:https://segmentfault.com/a/1190000000362479
