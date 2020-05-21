@@ -75,13 +75,14 @@ In pure WSGI, the range of types you may return form your application is very li
 
 |Characteristic|Django|Bottle|
 |:--------|:--------|:--------|
-|Type| |Python microframework for building Web applications|
+|Type|
+Python all-inclusive, megaframework for building web application. |Python microframework for building Web applications|
 |Author|Adrian Holovaty and Simon Willison.|Marcel Hellkamp|
 |Flexibility|Django expects things to be done in a certain way which have no opinion on how developers structure things.  |Very flexible and extremely simple. Doesn't force anything on developers.Just a .py file|
 |RDBMS support| ORM is one of the best features of Django, loved by developers. |Bottle has no built-in ORM framework. It leaves it up to developers to choose a library like SQLAlchemy or extensions such as Macaron. |
 |REST support|REST development is supported via the popular and active Django REST Framework project.  |Bottle has no built-in support but can be implemented easily. |
 |Security| When vulnerabilities are discovered, the Django team has an excellent security policy and fixes are released quickly. |Bottle has no built-in protection. Bottle is a minimalist framework. It must be handled by developers themselves or by using 3rd party extensions. |
-|Popularity| Very many users, very popular|In terms of quantity, the number of projects using Bottle is smaller than that using Django.|
+|Popularity| Very many users, very popular.|In terms of quantity, the number of projects using Bottle is smaller than that using Django.|
 |Performance|Not as fast as compared to bare-bones Flask or other microframeworks, but for many real-world use cases, the difference is negligible. |The performance of the Bottle is very fast.But extensions could have an adverse impact on the performance.But due to its minimal footprint, bottle is ideal for inclusion in other projects or for small projects such as rapid delivery of rest APIs.|
 |Ease of Learning|Has a learning curve especially for those who are not familiar with other web frameworks. |Straightforward and easy to learn. It has a good amount of tutorials online. |
 
