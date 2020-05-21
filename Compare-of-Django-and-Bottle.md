@@ -70,7 +70,7 @@ Companies, organizations and governments have used Django to build all sorts of 
 |REST support| | |
 |Security| | |
 |Popularity| | |
-|Performance| | |
+|Performance| |The performance of the Bottle is very fast.But extensions could have an adverse impact on the performance.|
 |Ease of Learning| | |
 
 # Summary
