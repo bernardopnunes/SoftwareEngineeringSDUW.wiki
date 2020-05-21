@@ -109,3 +109,10 @@ Learning angular.js means learning future JavaScript and learning Ember.js , you
 
 # Conclusion
 In general, Ember has a perfect system. You can quickly build projects and greatly improve development efficiency. However, it has many constraints, can't be transformed freely and has poor expansibility. Angular is very free and can be expanded at will, but its use is complex and requires developers' own excellent level. Although it is supported by Google, its formality is not as good as that of Ember.
+
+<a id="reference" />
+
+## References
+
+1.https://blog.csdn.net/java_xxxx/article/details/80198321
+2.https://www.w3cschool.cn/emberjs/emberjs_overview.html
