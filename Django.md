@@ -15,7 +15,8 @@
 * <a href="#History"> History </a>
 * <a href="#Version_better"> Which Django version is better </a>
 * <a href="#Hello"> "Hello World" in Django </a>
-* <a href="#Forms"> Django forms </a>
+* <a href="#Forms"> Version </a>
+* <a href="#version> Django forms </a>
 * <a href="#reference"> Reference</a>
 
 <a id="Whatis" />
@@ -380,7 +381,7 @@ url(r'^search-post$', search2.search_post),
 
 
 
-
+<a id="version" />
 ## Version
 Django 1.0 has established a powerful and complete document system, covering all aspects of Django, and is suitable for readers and developers at all levels. It also includes several simple examples, with which you can follow them step by step to experience the beauty of Django.
 
