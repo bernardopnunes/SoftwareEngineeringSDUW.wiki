@@ -75,6 +75,22 @@ The core of Struts is also the core of MVC. Struts is a concrete product of MVC.
 |view|This part USES JSP+ a large number of taglib, to achieve page rendering                  |
 |Controller|As the core Controller of Struts, Controller is responsible for intercepting user requests and implementing the function of handling user requests by invoking the Model|
 
+### The features of Struts
+
+1. Intelligent defaults in all configuration files: One of the useful features of Struts 2 is their default values. Hence users do not need to change or set the obvious default values in configuration files.
+
+2. Use of OGNL: Struts 2 uses elegant expression language called OGNL which is more powerful and flexible then JSTL. OGNL stands for Object Graph Navigation Language. It supports AJAX implementation in UI. Struts 2 also supports AJAX enabled tags.
+
+3.  Ready to use view components: Struts2 tags provide style sheet driven form tags which reduce coding efforts and coding of form validations.
+
+4.  Strong validation support: Struts2 supports Xwork validation framework which provides client side and server side validation. It provides manual validation as well with the support of Validate() method but most of the time developer needn't go for the manual validation.
+
+5.  Type conversion mechanism: Type conversion in Struts 2 is supported by OGNL. In Struts 1 all the properties are mostly of String type but in Struts 2 these properties can be of any type.
+
+6.  Decoupling of view from Action classes:  In Struts 2, one view can be associated with multiple action classes.
+
+7.  Simple Implementation: Action classes are not tightly coupled with ServletContainer. In addition to this, Action class need not have ‘execute’ method implemented in it. There are very less dependency on Struts core library. Action class can be a simple POJO. Similar to action classes, ActionForm can also be a simple POJO.
+
 ### Why use Struts
 
 First, Struts is an implementation of MVC that USES servlets and JSP tags (part of the J2EE specification) as part of the implementation.
