@@ -24,13 +24,13 @@ Angular.js is a JS framework created by Google, which can be used to extend HTML
 # 2.Comparison
 ## Ember
 ### Advantage
-1.Ember.js perhaps is the most opinionated mainstream framework, which is also its biggest advantage. It has the right way to create an creation Ember.js application and it is usually the only one way. Ember.js more like a product or platform, where you will go to a supplier for long-term support and maintenance. Ember.js  provides a comprehensive version management of its platform, upgrade tools and powerful guidance and tools for API upgrade. Maturity is a good summary of it.
+1.Ember.js perhaps is the most opinionated mainstream framework, which is also its biggest advantage. It has the right way to create an creation Ember.js application and it is usually the only one way. Ember.js is more like a product or platform, where you will go to a supplier for long-term support and maintenance. Ember.js  provides a comprehensive version management of its platform, upgrade tools and powerful guidance and tools for API upgrade. Maturity is a good summary of it.
 
-2.Ember.js has been proven over the years that it can keep its framework in line with modern standards without forgetting traditional browsers too early.
+2.Ember.js has been proven over years that it can keep its framework in line with modern standards without forgetting traditional browsers too early.
 
 3.Ember.js  is a clear and reasonable architecture to build web applications comprehensively.
 
-4.Ember.js smaller than other frames
+4.Ember.js is smaller than other frames
 
 ### Disadvantage
 1.Ember.js is probably the most opinionated mainstream framework, which is also its biggest weakness. While communities are open and invested, it can be challenging to find the right way out of the downturn.
