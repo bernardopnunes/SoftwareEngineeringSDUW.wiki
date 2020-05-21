@@ -268,6 +268,25 @@ Check whether the current variable has been defined, true defined, false undefin
 #### (4)get(name, default=None)
 Gets the value of a variable. If it does not exist, set it the default value.
 
+### 4.THE USE of TEMPLATES:
+Bottle comes with a fast and powerful built-in template engine called SimpleTemplate Engine. To render a template you can use the template() function or the view()  decorator. All you have to do is to provide the name of the template and the variables you want to pass to the template as key word arguments.
+For example:
+```
+@route('/hello')
+@route('/hello/<name>')
+def hello(name='World'):
+    return template('hello_template', name=name)
+```
+This will load the template file hello_template.tpl and render it with the name variable set. Bottle will look for templates in the ./views/ folder or any folder specified in the bottle.TEMPLATE_PATH list.
+The view() decorator allows you to return a dictionary with the template variables instead of calling template():
+@route('/hello')
+@route('/hello/<name>')
+@view('hello_template')
+def hello(name='World'):
+return dict(name=name)
+### 5.CACHING:
+Templates are caching in memory after compilation. Modifications made to the template files will have no affect until you clear the template cache. Call bottle.TEMPLATES.clear()
+to do so. Caching is disabled in debug mode.
 
 
 # Accessing Request Data 
