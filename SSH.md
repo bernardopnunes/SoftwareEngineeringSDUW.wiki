@@ -10,7 +10,7 @@
 * <a href="#2"> The business process of SSH framework </a>
 * <a href="#6"> SSH = Struts + Spring + Hibernate </a>
 * <a href="#3"> The advantages of the SSH framework </a>
-* <a href="#4"> The advantages of the SSH framework </a>
+* <a href="#4"> The significance of the SSH framework </a>
 * <a href="#5"> The differences between the SSH framework and the Django framework </a>
 
 <a id="1" />
