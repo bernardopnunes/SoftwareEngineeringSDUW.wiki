@@ -121,3 +121,9 @@ In general, tornado is a lightweight framework with high performance and high sp
 <https://www.cnblogs.com/zhumengke/articles/11297303.html/>.
 1. On tornado framework [online] Available at: <https://www.jianshu.com/p/3756a422883a/>.
 1. Basic knowledge of tornado [online] Available at: <https://www.cnblogs.com/yangmingxianshen/p/8983561.html/>.
+
+<a id="Contribution" />
+
+## Contribution
+Ao Gao (@LeuE):Part-- 'Introduction','Components','Code examples' and 'Reference'.
+Jiarui Song (@BY-sjr)：Part-- 'The design model of Tornado','The network model of Tornado','More about Tornado','Pros and Cons' and 'Conclusion'.
