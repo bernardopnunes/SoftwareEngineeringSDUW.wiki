@@ -103,7 +103,37 @@ Tornado is suitable for highly customized websites with large number of visits a
 
 * There are many third-party modules for template and database, which is not conducive to encapsulation as a functional module
 
+
+<a id="code" />
+
+## Code example
+
+Here is a simple “Hello, world” example web app for Tornado:
+
+```html
+
+import tornado.ioloop
+import tornado.web
+
+class MainHandler(tornado.web.RequestHandler):
+    def get(self):
+        self.write("Hello, world")
+
+def make_app():
+    return tornado.web.Application([
+        (r"/", MainHandler),
+    ])
+
+if __name__ == "__main__":
+    app = make_app()
+    app.listen(8888)
+    tornado.ioloop.IOLoop.current().start()
+
+
+
+```
 <a id="Conclusion" />
+
 
 ## Conclusion
 
