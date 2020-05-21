@@ -3,14 +3,37 @@
 
 * [What is Spring](#1)
 * [Advantage of Spring](#2)
+* [Element in Spring](#3)
+* [Three ways to create spring objects](#4)
 
 # <h2 id='1'>What is Spring</h2>
 Spring is an open source framework. Spring is a lightweight java development framework that emerged in 2003. It is derived from some concepts and prototypes that rod Johnson elaborated in his book expert one on one J2EE development and design. It is created to solve the complexity of enterprise application development. One of the main advantages of the framework is its layered architecture, which allows users to choose which component to use, and provides an integrated framework for J2EE application development. Spring uses basic JavaBeans to do things that were previously only possible with EJBs. However, spring's use is not limited to server-side development. Any Java application can benefit from spring in terms of simplicity, testability, and loose coupling. The core of spring is inversion of control (IOC) and aspect oriented (AOP). In short, spring is a layered Java Se / EE full stack (one-stop) lightweight open source framework.
 
-# <h2 id='1'>Advantage of Spring</h2>
+# <h2 id='2'>Advantage of Spring</h2>
 Easy decoupling and development (high cohesion and low coupling)           
 AOP programming support            
 Support for declarative transactions            
 Convenient program testing            
 Convenient integration of various excellent frameworks            
 Reduce the difficulty of using Java EE API
+
+# <h2 id='3'>Element in Spring</h2>
+bean
+name
+class
+id
+
+# <h2 id='4'>Three ways to create spring objects</h2>
+1.Empty parameter
+```
+
+```
+2.Static factory
+```
+<bean name="user" class="cn.itcats.UserFactory" factory-method="createUser"></bean>
+```   
+3.Instance factory
+```
+<bean name="user2" factory-bean="userFactory" factory-method="createUser"></bean>
+<bean name=“userFactory” class=“cn.itcats.UserFactory”></bean>
+```
