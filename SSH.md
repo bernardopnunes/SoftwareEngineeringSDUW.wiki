@@ -66,6 +66,16 @@ The use of the framework can greatly shorten the development cycle of large-scal
 
 Application framework is more inclined to software reuse for professional fields. With the continuous development of software industry, various systems become more complex, and the fields involved are more and more broad. If every new system is received and re developed, it will be a very long process, reducing the work efficiency. If the staff in the team write their own, due to the different working styles of each person and the different ways of writing code, the project will become disorderly, and if there is a problem in the system, it is even more difficult to maintain it again. Therefore, SSH framework can make developers write programs as consistent as possible, which can reduce the maintenance complexity caused by different working habits. 
 
+1. Hibernate faults:
+(1) hibernate learning cost is relatively high.
+(2) not suitable for complex SQL queries.
+(3) it is not suitable for batch data operation.
+2. The spring faults:
+There is a lot of code to write in JSP, the controller is too flexible, and it lacks a common controller.
+3. The Struts faults:
+(1) dividing the control layer in MVC into three parts not only makes the structure clearer, but also increases the complexity of the system
+(2) it is inconvenient to use ActionForms for unit testing
+(3) it is too dependent on servlets. Struts must rely on httprequest and HttpResponse objects when handling action.
 <a id="5" />
 
 ## The differences between the SSH framework and the Django framework
