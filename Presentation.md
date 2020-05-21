@@ -36,7 +36,3 @@ Poster link:
 Poster link:
 
 
-
-
-## Reference
-1. Genigraphics. 2020. Research Poster Templates. [online] Available at: <https://www.genigraphics.com/templates> [Accessed 21 May 2020].
