@@ -41,7 +41,9 @@ Components: Bootstrap contains more than a dozen reusable components for creatin
 JavaScript plugins: Bootstrap contains a dozen custom jQuery plugins. You can include all plug-ins directly, or you can include them one by one. This will be explained in detail in the Bootstrap plugin section.
 
 Customization: You can customize Bootstrap's components, LESS variables and jQuery plugins to get your own version.
-Simple Bootstrap example:
+
+#Simple Bootstrap example:
+
 Create responsive tables(the size of the table automatically changes with the screen size)
 
 Common header code
