@@ -1,17 +1,26 @@
 # Groups:
 1. Petty and Low Group
 
+## Catalog
+* <a href="#Overview"> Overview </a>
+* <a href="#History"> History </a>
+* <a href="#Why"> Why use Bootstrap </a>
+* <a href="#What"> What's in the Bootstrap </a>
+* <a href="#example"> Simple Bootstrap example </a>
+<a id="Overview" />
 # Overview
 **Bootstrap** is a free and open-source CSS framework directed at responsive, mobile-first front-end web development. It contains CSS- and (optionally) JavaScript-based design templates for typography, forms, buttons, navigation, and other interface components.
 
 ![logo](https://getbootstrap.com/docs/4.5/assets/brand/bootstrap-social.png)
 
+<a id="History" />
 # History
 ## Early beginnings
 
 Bootstrap, originally named Twitter Blueprint, was developed by Mark Otto and Jacob Thornton at Twitter as a framework to encourage consistency across internal tools. Before Bootstrap, various libraries were used for interface development, which led to inconsistencies and a high maintenance burden.
 
 After a few months of development by a small group, many developers at Twitter began to contribute to the project as a part of Hack Week, a hackathon-style week for the Twitter development team. It was renamed from Twitter Blueprint to Bootstrap and released as an open-source project on August 19, 2011. It has continued to be maintained by Mark Otto, Jacob Thornton, and a small group of core developers, as well as a large community of contributors.
+
 
 ## Bootstrap 2 and 3
 On January 31, 2012, Bootstrap 2 was released, which added built-in support for Glyphicons, several new components, as well as changes to many of the existing components. This version supports responsive web design (RWD). This means the layout of web pages adjusts dynamically, taking into account the characteristics of the device used (desktop, tablet, mobile phone). 
@@ -21,6 +30,7 @@ The next major version, Bootstrap 3, was released on August 19, 2013. It redesig
 ## Bootstrap 4
 Mark Otto announced Bootstrap 4 on October 29, 2014. The first alpha version of Bootstrap 4 was released on August 19, 2015. The first beta version was released on 10 August 2017. And was finalized on January 18, 2018.
 
+<a id="Why" />
 # Why use Bootstrap?
 If you have had some experience with any front-end framework, you might be wondering what makes Bootstrap so special. Here are some advantages why one should opt for Bootstrap framework:
 
@@ -31,6 +41,7 @@ If you have had some experience with any front-end framework, you might be wonde
 * **Compatible with browsers** — Bootstrap is created with modern web browsers in mind and it is compatible with all modern browsers such as Chrome, Firefox, Safari, Internet Explorer, etc.
 * **Open Source** — And the best part is, it is completely free to download and use.
 
+<a id="What" />
 # What's in the Bootstrap
 * **Basic structure**: Bootstrap provides a basic structure with a grid system, link styles, and background. This will be explained in detail in the basic structure of Bootstrap.
 
@@ -42,6 +53,7 @@ If you have had some experience with any front-end framework, you might be wonde
 
 * **Customization**: You can customize Bootstrap's components, LESS variables and jQuery plugins to get your own version.
 
+<a id="example" />
 # Simple Bootstrap example:
 
 ## Create responsive tables(the size of the table automatically changes with the screen size)
