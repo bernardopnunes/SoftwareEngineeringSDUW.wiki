@@ -23,6 +23,12 @@ Official statement: SSH is an integrated framework of struts+spring+hibernate an
 
 SSH is not a framework, but a close combination of multiple frameworks (Struts, Spring, and Hibernate) to build flexible, easy-to-extend multi-tier Web applications. 
 
+The SSH framework set is a framework set that will be used in most software design processes. This kind of framework is based on MVC development, and the MVC model has become a common pattern in modern J2EE development, and is welcomed by more and more developers such as JSP and PHP. The MVC pattern is Model, View, and Controller.  
+
+After the application is divided into these three parts, each process its own task. The view layer extracts the user's input information and submits it to the controller. The controller determines that the request is handed over to the model layer according to a certain choice. The model layer processes the user request according to the code of the business logic and returns the data. The view layer is displayed to the user.  
+
+The aforementioned SSH framework set is a good counterpart to the development and use of the MVC pattern. This integration of the three major frameworks of Struts + Hibernate + Spring fits the three-layer object of the MVC pattern. Among them, Struts corresponds to the control layer of the front desk, while Spring is responsible for the business logic processing of entity beans, while Hibernate is responsible for the handover of the database and the use of Dao interface to complete the operation. 
+
 The Java EE architecture is roughly divided into the following levels: 
 
 Physical layer (POJO layer). 
