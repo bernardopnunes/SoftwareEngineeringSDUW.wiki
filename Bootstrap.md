@@ -1,4 +1,4 @@
-## Groups:
+# ## ## Groups:
 1. Petty and Low Group
 
 # Overview
@@ -44,7 +44,7 @@ If you have had some experience with any front-end framework, you might be wonde
 
 # Simple Bootstrap example:
 
-Create responsive tables(the size of the table automatically changes with the screen size)
+## Create responsive tables(the size of the table automatically changes with the screen size)
 
 Common header code
 ``` HTML
