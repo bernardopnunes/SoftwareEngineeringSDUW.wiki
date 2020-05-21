@@ -10,7 +10,7 @@
 * <a href="#dp"> DESIGN PHILOSOPHY </a>
 * <a href="#cc"> CORE CONCEPTS </a>
 * <a href="#fd"> FUTURE DEVELOPMENT </a>
-* <a href="#rf"> references </a>
+* <a href="#rf"> REFERENCES </a>
 
 <a id="history" />
 
@@ -202,3 +202,17 @@ Project status can be tracked via the core team meeting minutes. However major c
 * Engines. Engines allow multiple logical applications to be composed together into a single application from the user's perspective. Currently released as an experimental addon.
 * Release cycle improvements. Among other things it proposes changes to Ember CLI to support "svelte builds", which will strip out deprecated and unused features.
 * Outlet Focusing. Making Ember accessible by default. This RFC aims to improves the user experience for people using screen readers.
+
+<a id="rf" />
+
+## REFERENCES
+
+Some introduction: https://en.wikipedia.org/wiki/Ember.js
+Some explanation: https://guides.emberjs.com/release/tutorial/part-1/
+Components example: https://guides.emberjs.com/release/components/
+Routing example: https://guides.emberjs.com/release/routing/
+Services example: https://guides.emberjs.com/release/services/
+Ember Data example: https://guides.emberjs.com/release/models/
+https://www.w3cschool.cn/emberjs/emberjs_overview.html
+
+
