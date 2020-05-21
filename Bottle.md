@@ -403,6 +403,8 @@ It can be seen that the web server that bottle adapts is very rich. The working 
 The full server name can be obtained using the server_names variable, and you can manually start the bottle using your server:
 ```
 from paste import httpserver
+```
+```
 httpserver.serve(bottle.default_app(), host='0.0.0.0', port = 80)
 ```
 ### 3. Multi-server process
