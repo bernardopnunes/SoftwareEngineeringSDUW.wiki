@@ -6,7 +6,7 @@
 * <a href="#2"> The business process of SSH framework </a>
 # SSH
 <a id="1" />
-## SSH framework. 
+# SSH framework. 
 Official statement: SSH is an integrated framework of struts+spring+hibernate and a popular open source framework for web applications. 
 
 SSH is not a framework, but a close combination of multiple frameworks (Struts, Spring, and Hibernate) to build flexible, easy-to-extend multi-tier Web applications. 
