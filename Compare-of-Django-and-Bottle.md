@@ -66,9 +66,9 @@ Companies, organizations and governments have used Django to build all sorts of 
 |Type| |Python microframework for building Web applications|
 |Author|Adrian Holovaty and Simon Willison.|Marcel Hellkamp|
 |Flexibility| |Very flexible and extremely simple. Doesn't force anything on developers.Just a .py file|
-|RDBMS support| | |Bottle has no built-in ORM framework. It leaves it up to developers to choose a library like SQLAlchemy or extensions such as Macaron.
-|REST support| | |Bottle has no built-in support but can be implemented easily.
-|Security| | |Bottle has no built-in protection. Bottle is a minimalist framework. It must be handled by developers themselves or by using 3rd party extensions.
+|RDBMS support| |Bottle has no built-in ORM framework. It leaves it up to developers to choose a library like SQLAlchemy or extensions such as Macaron. |
+|REST support| |Bottle has no built-in support but can be implemented easily. |
+|Security| |Bottle has no built-in protection. Bottle is a minimalist framework. It must be handled by developers themselves or by using 3rd party extensions. |
 |Popularity| |In terms of quantity, the number of projects using Bottle is smaller than that using Django.|
 |Performance| |The performance of the Bottle is very fast.But extensions could have an adverse impact on the performance.But due to its minimal footprint, bottle is ideal for inclusion in other projects or for small projects such as rapid delivery of rest APIs.|
 |Ease of Learning| |Straightforward and easy to learn. It has a good amount of tutorials online. |
