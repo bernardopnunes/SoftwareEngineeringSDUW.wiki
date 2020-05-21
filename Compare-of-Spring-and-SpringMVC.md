@@ -70,3 +70,9 @@ Spring is like an engine,and Spring MVC is an MVC framework based on Spring.Spri
 <a href="https://www.cnblogs.com/hafiz/p/5875740.html">https://www.cnblogs.com/hafiz/p/5875740.html</a>
 
 <h1 id="8">Division of labor</h1>
+Chen Wang:Spring
+Mengdian Xie:SpringMVC
+Yimin Zhang(@xiaozhuzhu2333):Comparison
+Junyi Li(@lijunyi3399):Summary
+Yizhao Yang and Mengjie Liu(@liumengjie0119):Poster
+Zhao Xu and Rui Zhang:Presentation
