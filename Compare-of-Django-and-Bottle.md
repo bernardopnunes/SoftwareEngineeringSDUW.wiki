@@ -75,8 +75,7 @@ In pure WSGI, the range of types you may return form your application is very li
 
 |Characteristic|Django|Bottle|
 |:--------|:--------|:--------|
-|Type|
-Python all-inclusive, megaframework for building web application. |Python microframework for building Web applications|
+|Type|Python all-inclusive, megaframework for building web application. |Python microframework for building Web applications|
 |Author|Adrian Holovaty and Simon Willison.|Marcel Hellkamp|
 |Flexibility|Django expects things to be done in a certain way which have no opinion on how developers structure things.  |Very flexible and extremely simple. Doesn't force anything on developers.Just a .py file|
 |RDBMS support| ORM is one of the best features of Django, loved by developers. |Bottle has no built-in ORM framework. It leaves it up to developers to choose a library like SQLAlchemy or extensions such as Macaron. |
