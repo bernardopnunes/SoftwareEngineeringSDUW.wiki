@@ -103,6 +103,6 @@ This is body part
 ```
 
 | # | Name | City      |
-| - | ---- | --------- |
+| -: | :----: | :--------- |
 | 1 | DCH  | Lin Yi    |
 | 2 | ZYR  | Dong Ying |
