@@ -1,6 +1,9 @@
 [Online list randomizer](https://www.superonlinetools.com/list-random/)
 
 ### Class 1
+* TeamWang
+* The Hateful Eight
+* 9-up
 
 ### Class 2
 
