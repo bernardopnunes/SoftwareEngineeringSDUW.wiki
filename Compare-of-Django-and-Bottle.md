@@ -9,7 +9,9 @@ Group:The Beauties
 * <a href="#Summary"> Summary </a>
 
 
+#Django
 
+#Bottle
 
 
 <a id="DisadvantagesDjango" />
@@ -29,7 +31,7 @@ Django's template realizes complete separation of code and style, and does not a
 
 
 
-
+# Disadvantage of Bottle
 
 
 
@@ -54,7 +56,7 @@ Some of the busiest sites on the planet use Django’s ability to quickly and fl
 ## Incredibly versatile
 Companies, organizations and governments have used Django to build all sorts of things — from content management systems to social networks to scientific computing platforms.
 
-
+# Advantage of Bottle
 
 # Summary
 In fact, bottle is lighter, smaller, easier to get started and accepted by beginners. Bottle does not depend on any third-party python module and is easy to deploy. It has high performance and built-in basic needs for web development request, etc.).
