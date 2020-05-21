@@ -12,20 +12,13 @@ Bootstrap, originally named Twitter Blueprint, was developed by Mark Otto and Ja
 After a few months of development by a small group, many developers at Twitter began to contribute to the project as a part of Hack Week, a hackathon-style week for the Twitter development team. It was renamed from Twitter Blueprint to Bootstrap and released as an open-source project on August 19, 2011. It has continued to be maintained by Mark Otto, Jacob Thornton, and a small group of core developers, as well as a large community of contributors.
 
 ## Bootstrap 2 and 3
-On January 31, 2012, Bootstrap 2 was released, which added built-in support for Glyphicons, several new components, as well as changes to many of the existing components. This version supports responsive web design. This means the layout of web pages adjusts dynamically, taking into account the characteristics of the device used (desktop, tablet, mobile phone). 
+On January 31, 2012, Bootstrap 2 was released, which added built-in support for Glyphicons, several new components, as well as changes to many of the existing components. This version supports responsive web design (RWD). This means the layout of web pages adjusts dynamically, taking into account the characteristics of the device used (desktop, tablet, mobile phone). 
 
-The next major version, Bootstrap 3, was released on August 19, 2013. It redesigned components to use flat design, and a mobile first approach.
+The next major version, Bootstrap 3, was released on August 19, 2013. It redesigned components to use flat design, and has prioritized mobile devices as a design guideline, with a greater emphasis on responsive design.
 
 ## Bootstrap 4
 Mark Otto announced Bootstrap 4 on October 29, 2014. The first alpha version of Bootstrap 4 was released on August 19, 2015. The first beta version was released on 10 August 2017. And was finalized on January 18, 2018.
 
-# Contribution
-
-Bootstrap is compatible with the latest versions of Google Chrome, Firefox, Internet Explorer, Opera, and Safari, although some browsers do not support all operating systems.
-
-Starting with version 2.0, Bootstrap supports responsive web design (RWD). Page layouts can be dynamically adjusted based on the device (desktop, tablet, phone) on which the web page is displayed.
-
-Since version 3.0, Bootstrap has prioritized mobile devices as a design guideline, with a greater emphasis on responsive design.
 # Why use Bootstrap?
 Mobile-first: Since Bootstrap 3, the framework includes mobile-first styles throughout the library.
 Browser support: All major browsers support Bootstrap.
