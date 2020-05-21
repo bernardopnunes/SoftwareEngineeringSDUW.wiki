@@ -1,5 +1,18 @@
 # Groups:
 1. dsNo1
+```
+Group Members:
+1. (Leader)Zijun Wang(@ZijunWang810)
+2. Jia Gao(@gaojia1999)
+3. Huachen Gao(@GaoHchen)
+4. Jiaming Gu(@olivergu6657688)
+5. Kaixun Jiang (@deep-kaixun)
+6. Weize Kong(@kongkk233)
+7. Lihao Sun(@sunlihao2018)
+8. Xiaonan Zhao(@voidzx123)
+9. Yangbohan Miao(@S1mp13)
+10. Tianhao Sun (@stickice)
+```
   
 # Ember.js  
 
@@ -11,6 +24,7 @@
 * <a href="#cc"> CORE CONCEPTS </a>
 * <a href="#fd"> FUTURE DEVELOPMENT </a>
 * <a href="#rf"> REFERENCES </a>
+* <a href="#dw"> DIVISION of WORK </a>
 
 <a id="history" />
 
@@ -215,4 +229,14 @@ Services example refer to: https://guides.emberjs.com/release/services/
 Ember Data example refer to: https://guides.emberjs.com/release/models/  
 https://www.w3cschool.cn/emberjs/emberjs_overview.html
 
+<a id="dw" />
 
+## DIVISION of WORK
+
+### Group: dsNo1
+
+* Zijun Wang(@ZijunWang810): history and overview 
+* Yangbohan Miao(@S1mp13): design philosophy 
+* Jiaming Gu(@olivergu6657688): core concepts->components  
+* Tianhao Sun (@stickice): core concepts->Routing and core concepts->Services  
+* Kaixun Jiang (@deep-kaixun): core concepts->Ember Data and future development  
