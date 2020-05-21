@@ -54,6 +54,10 @@ Moreover, due to the small coupling degree between different layers, it is benef
 
 ## Struts
 
+### The history of Struts
+
+The Struts Framework was originally developed by Craig McClanahan and was then given to the Apache Foundation in May of 2000 under the Apache Jakarta Project and became known as Jakarta Struts. It eventually became a top-level Apache project in 2005 and was eventually replaced by Struts 2, which was released in February 2007.
+
 ### What is Struts
 
 In terms of simplicity, Struts is the simplest of the three frameworks, which is based on MVC.
