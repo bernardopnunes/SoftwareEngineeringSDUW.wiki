@@ -217,9 +217,10 @@ Application framework is more inclined to software reuse for professional fields
 # Division of work
 ## The division of Seven Dwarves
 Song Zekai,Guan Hongzheng,Zhang Yaqing and Zhu Hongrui finished the work of SSH.
+
 Wang Ruilong,Zhao Jiale and Zhou Jingkai finished the work of Gjango.
 
-The following is the specific division of labor:
+**The following is the specific division of labor:**
 
 **Song Zekai:**
 
