@@ -39,7 +39,36 @@ It is very convenient to write asynchronous operation chains with Node.js and Co
 ***
 # Vue.js
 ## Interview
+Vue.js is a progressive framework for building user interfaces.Unlike other heavyweight frameworks, Vue is designed to be developed incrementally from the bottom up.The core Vue libraries focus only on the view layer and are very easy to learn and integrate with other libraries or existing projects.On the other hand, Vue is fully capable of driving complex single-page applications developed using single-file components and libraries supported by the Vue ecosystem.
 ## Instance
+`<!DOCTYPE html>
+<html>
+       <head>
+              <meta charset="utf-8" />
+              <title>一个简单的vue实例</title>
+              <!--引入vue的库-->
+              <script src="vue.js"></script>
+       </head>
+       <body>
+              <div id="root">{{msg}}</div>
+              <div id="root2"></div>
+              <script>
+                     //创建一个vue实例--与ID为root的结点进行绑定--data 是vue实例中的一些数据存放地点
+                     new Vue({
+                            el:"#root",
+                            data:{
+                                   msg:"hello world"
+                            }
+                     })
+              </script>
+              <script>
+                     //原生js实现
+                     var dom =document.getElementById("root2");
+                     dom.innerHTML="hello world!";
+              </script>
+       </body>
+</html>
+`
 ## Advantages and Disadvantages
 ### Advantages of vue 
 1. simple to use 
