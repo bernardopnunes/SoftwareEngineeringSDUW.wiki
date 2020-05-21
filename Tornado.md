@@ -103,6 +103,14 @@ Tornado is suitable for highly customized websites with large number of visits a
 
 * There are many third-party modules for template and database, which is not conducive to encapsulation as a functional module
 
+<a id="UI" />
+
+
+## Templates and UI
+
+Tornado includes a simple, fast, and flexible templating language. This section describes that language as well as related issues such as internationalization.
+
+Tornado can also be used with any other Python template language, although there is no provision for integrating these systems into RequestHandler.render. Simply render the template to a string and pass it to RequestHandler.write
 
 <a id="code" />
 
