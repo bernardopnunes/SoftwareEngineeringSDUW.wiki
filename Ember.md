@@ -209,10 +209,10 @@ Project status can be tracked via the core team meeting minutes. However major c
 
 Some introduction: https://en.wikipedia.org/wiki/Ember.js  
 Some explanation: https://guides.emberjs.com/release/tutorial/part-1/  
-Components example: https://guides.emberjs.com/release/components/  
-Routing example: https://guides.emberjs.com/release/routing/  
-Services example: https://guides.emberjs.com/release/services/  
-Ember Data example: https://guides.emberjs.com/release/models/  
+Components example refer to: https://guides.emberjs.com/release/components/  
+Routing example refer to: https://guides.emberjs.com/release/routing/  
+Services example refer to: https://guides.emberjs.com/release/services/  
+Ember Data example refer to: https://guides.emberjs.com/release/models/  
 https://www.w3cschool.cn/emberjs/emberjs_overview.html
 
 
