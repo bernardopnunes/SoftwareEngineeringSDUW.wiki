@@ -9,6 +9,19 @@ Bootstrap can be classified as a tool in the "Front-End Frameworks" category.
 
 ### Pros of Bootstrap 
 
+1. Grid system (structure)
+One of the advantages of BT is that you can adjust the page according to the user's screen size, so that it performs well in all sizes.
+
+2. CSS modularity (performance)
+
+BT pre-defines a lot of CSS classes. When you use it, you can directly assign the corresponding class name to the class, such as text-left, text-align, .table, etc. The most representative is the btn class. BT defines a basic class of .bt. If you want other styles, you can expand on this basic class to achieve different visual effects.
+
+3. JavaScript plugin (interactive)
+
+BT's JavaScript plug-in is very rich, it can be used with existing or self-expanding. BT provides an integrated version of BT.js, which can be used directly or imported into * .js individually.
+
+The good thing about the JS plugin is that even developers who do n’t understand JS can use it, as long as it is written in the format provided by the official documentation, such as the modal box, as long as the class, data-toggle, data-target are set as required But, there is no need to write a sentence of JS, which is very convenient
+
 ### Cons of Bootstrap 
 
 ## Vue.js
