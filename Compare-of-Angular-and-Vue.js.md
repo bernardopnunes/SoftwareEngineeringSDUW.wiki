@@ -55,19 +55,15 @@ VueJS is an open source progressive JavaScript framework used to develop interac
 
 The installation for VueJS is very easy to start with. Any developer can easily understand and build interactive web interfaces in a matter of time. VueJS is created by Evan You, an ex-employee from Google. The first version of VueJS was released in Feb 2014. It recently has clocked to 64,828 stars on GitHub, making it very popular.
 
-### Pros of Angular
+### Pros of Vue.js
 
 1. Vue is called a progressive framework.
 
-This means that it adapts to the needs of the developer. While other frameworks require a complete buy-in from a developer or team and often want you to rewrite an existing application because they require some specific set of conventions, Vue happily lands inside your app with a simple script tag, to start with, and it can grow along with your needs, spreading from 3 lines to managing your entire view layer.
+This means that it adapts to the needs of the developer. 
 
 2. It's an elegant combination of structure and simplicity.
 
-The data for the view goes in an object called data, but the data can get there and look however you want. Any functions you'll write as callbacks for events go into a methods object, but they can do or return whatever you want. Vue.js just knows when things change and updates your views. And you write less code.
-
 3. Single File Components
-
-A concept of Single File Component is a fresh approach to separation of concerns. Vue files support HTML syntax, CSS preprocessors of choice and even allows you to encapsulate styles to a scope of a component.
 
 4. Class Binding
 
@@ -79,10 +75,6 @@ And the same thing goes for inline style binding. It's almost like writing pure 
 
 6. Fast rendering ensured by virtual DOM and minimal load time
 
-Vue.js is only ~30 KB gzipped with the core module, the router and Vuex.
-
-A minimal footprint offers short load time, meaning higher speed for users and better ranking on the speed criterium for Google crawler.
-
 7. Core team supported libraries
 
 ![library](https://selleo.com/uploads/vue.png)
@@ -91,13 +83,6 @@ A minimal footprint offers short load time, meaning higher speed for users and b
 
 The greatest benefit of Vue in the war of vue vs angular is it’s absence of pedigree. It is fresh and has little baggage. It has been learning from the mistakes and successes of React & Angular. The way we see it, Vue is lightweight & easy to learn.
 
-### MVVM
-
-![mvvm](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/enterprise-application-patterns/mvvm-images/mvvm.png)
-
-*  MVVM = model, controller, cache, view = two-way communication = rich interactivity
-
-The difference here is the presence of View Model. It is kind of an implementation of Observer Design Pattern, where changes in the model are represented in the view as well, by the VM. Eg: If a slider is changed, not only the model is updated but the data which may be a text, that is displayed in the view is updated as well. So there is a two-way data binding.
 
 <a id="vs" />
 
@@ -250,17 +235,29 @@ Angular is definitely the more stable solution out of the two due to the backing
 
 ## Summary
 
-If developers are looking for easier product creation, they should choose Vue JS. It would be a more helpful option when your JavaScript fundamentals are not too strong. If your front end is Laravel community, then you should definitely go with Vue JS since Laravel community considers Vue JS as their most preferred framework. It will reduce the total process time by 50% and also frees up space on the server.
+|Characteristics|Angular|Vue.js|
+|:----|:----|:-----|
+|Popularity|Popular|Slowly gaining places|
+|Dependencies|Has to import the required modules|Does not have built in feature|
+|Compatibility|Projects developed in AngularJS can't be converted to Angular2 due to core differences.|Good with backward compatibility|
+|TypeScript|User need to have understanding of TypeScript to begin with Angular.|Coding can be done anywhere in codepen using CDN library.|
+|Flexibility|Not that easy to start working with other existing projects.|Can be easily merged with other projects without any issues.|
+|Complexity|Little difficult for beginners to start with it.|Beginner can take the CDN library and start with it.|
+|Performances|Fast and decent pace for front-end development.|Faster and lighter than Angular.|
+
+### Angular is for enterprise-scale applications
 
 Angular JS is a better option for those developers who need to deal with both client side and server side modes. If one wishes to create heavy web applications with several components and complex requirements, Angular JS would be an ideal choice. One can also go with Angular JS if there is a requirement to choose the existing components in a new project.
 
-Vue JS is lightweight and acts as a fitter little brother of Angular JS. If you want a less opinionated framework, Vue JS is a better choice than Angular JS whereas Angular JS is a preferred way of building complex applications, yet good quality. So basically which one is perfect boils down to the nature of the project and learning capability of a developer. But Angular JS vs Vue JS both JavaScript frameworks can give the best results for your application development.
-
-### Angular is for enterprise-scale applications
-Claiming that new Angular is controversial would be too euphemistic. If you were to read different feedback posts from the development community, it’s likely that you’d stumble over complaints rather than excitement. But we aren’t that pessimistic about Angular.
-
 The use of TypeScript for increasing the maintainability of code, the performance score that improves as you make more complex applications, and specific ecosystem choices hint that Angular is likely to become the main instrument for long-term and heavy-investment projects where a steep learning curve is compensated for by stability and ongoing tech support.
 
+### Vue is for light-weighted programs
+
+If developers are looking for easier product creation, they should choose Vue JS. It would be a more helpful option when your JavaScript fundamentals are not too strong. If your front end is Laravel community, then you should definitely go with Vue JS since Laravel community considers Vue JS as their most preferred framework. It will reduce the total process time by 50% and also frees up space on the server.
+
+### Conclusion
+
+Vue JS is lightweight and acts as a fitter little brother of Angular JS. If you want a less opinionated framework, Vue JS is a better choice than Angular JS whereas Angular JS is a preferred way of building complex applications, yet good quality. So basically which one is perfect boils down to the nature of the project and learning capability of a developer. But Angular JS vs Vue JS both JavaScript frameworks can give the best results for your application development.
 
 <a id="reference" />
 
@@ -270,3 +267,5 @@ The use of TypeScript for increasing the maintainability of code, the performanc
 2. https://selleo.com/blog/vuejs-the-progressive-javascript-framework
 3. https://prismic.io/blog/3-reasons-to-use-vuejs-in-your-next-web-project
 4. https://buttercms.com/blog/comparing-angular-vs-vue
+5. https://www.educba.com/angular-js-vs-vue-js/
+6. https://vuejs.org/v2/guide/comparison.html#TypeScript
