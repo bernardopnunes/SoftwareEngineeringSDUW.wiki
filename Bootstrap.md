@@ -45,10 +45,57 @@ Simple Bootstrap example:
 Create responsive tables(the size of the table automatically changes with the screen size)
 
 Common header code
-``` HTML
+```
 <!DOCTYPE html>
 <html>
   <head>
 	<meta charset="utf-8"> 
-    <title>Bootstrap 实例</title>
+    <title>Bootstrap example</title>
+```
+Contains header information to adapt to different devices
+```
+<meta name="viewport" content="width=device-width, initial-scale=1">
+```
+This is the style of the table
+inside herf is a table style
+```
+<link rel="stylesheet" href="https://apps.bdimg.com/libs/bootstrap/3.2.0/css/bootstrap.min.css">
+```
+This is body part
+```
+</head>
+
+  <body>
+    <div class="container">
+      <h2>table</h2>
+      <p>Create responsive tables ps.Add alternate cell background color</p>      
+      <div class="table-responsive">          
+       <table class="table table-striped table-bordered">
+         <thead>
+           <tr>
+             <th>#</th>
+             <th>Name</th>
+             <th>City</th>
+           </tr>
+         </thead>
+         <tbody>
+	    <tr>
+             <td>1</td>
+             <td>DCH</td>
+             <td>Lin Yi</td>
+           </tr>
+           <tr>
+             <td>2</td>
+             <td>ZYR</td>
+             <td>Dong Ying</td>
+           </tr>
+           
+         </tbody>
+       </table>
+      </div>
+    </div>
+
+  </body>
+
+</html>
 ```
