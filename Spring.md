@@ -6,6 +6,7 @@
 * [Interface](#6)
 * [Element in Spring](#3)
 * [Three ways to create spring objects](#4)
+* [Spring injection mode](#8)
 * [Design pattern](#5)
 * [IOC and AOP](#7)
 
@@ -55,6 +56,39 @@ Beanfactory and ApplicationContext are two core interfaces of Spring, which can 
 <bean name="user2" factory-bean="userFactory" factory-method="createUser"></bean>
 <bean name=“userFactory” class=“cn.itcats.UserFactory”></bean>
 ```
+
+# <h1 id='8'>Spring injection mode</h1>
+### 1.set
+Value type inject with value reference type inject with ref
+```
+<!-- set -->  <!-- student -->
+<bean name="student" class="cn.itcats.spring.domain.Student">
+    <!-- Value injection -->
+    <property name="name" value="zhaoboy"></property>
+    <property name="grade" value="80"></property>
+    <!-- Reference injection -->
+    <property name="teacher" ref="teacher"></property>
+</bean>
+
+<!-- teacher -->
+<bean name="teacher" class="cn.itcat.spring.domain.Teacher">
+    <property name="name" value="doctor"></property>
+    <property name="class" value="software engineering"></property>
+</bean>
+```
+### 2.Constructor
+```
+<!-- Constructor injection -->
+<bean name="student" class="cn.itcats.spring.domain.Student">
+    <!-- name:Parameter name of constructor -->
+    <!-- name:Parameter index of constructor -->
+    <!-- name:Parameter type of constructor -->
+    <constructor-arg name="name" index="1" type="java.lang.Sring" value="zhaoboy"></constructor-arg>
+    <constructor-arg name="grade" index="0" type="java.lang.Integer" value="80"></constructor-arg>
+    <constructor-arg name="name" index="2" ref="teacher"></constructor-arg>
+</bean>
+```
+
 # <h1 id='5'>Design pattern</h1>
 ### 1.Factory mode: 
 Beanfactory is the embodiment of simple factory mode, which is used to create instances of objects   
