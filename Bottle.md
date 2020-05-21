@@ -352,7 +352,7 @@ def counter():
 ```
 
 ### 3、File uploads
-To support file uploads, we have to change the <form> tag a bit. First, we tell the browser to encode the form data in a different way by adding an enctype="multipart/form-data" attribute to the <form> tag. Then, we add <input type="file" /> tags to allow the user to select a file. Here is an example:
+To support file uploads, we have to change the `<form>` tag a bit. First, we tell the browser to encode the `form` data in a different way by adding an `enctype="multipart/form-data"` attribute to the <form> tag. Then, we add `<input type="file" />` tags to allow the user to select a file. Here is an example:
 ```
 <form action="/upload" method="post" enctype="multipart/form-data">
   Category:      <input type="text" name="category" />
