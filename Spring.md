@@ -8,6 +8,7 @@
 * [Three ways to create spring objects](#4)
 * [Design pattern](#5)
 
+
 # <h1 id='1'>What is Spring</h1>
 Spring is an open source framework. Spring is a lightweight java development framework that emerged in 2003. It is derived from some concepts and prototypes that rod Johnson elaborated in his book expert one on one J2EE development and design. It is created to solve the complexity of enterprise application development. One of the main advantages of the framework is its layered architecture, which allows users to choose which component to use, and provides an integrated framework for J2EE application development. Spring uses basic JavaBeans to do things that were previously only possible with EJBs. However, spring's use is not limited to server-side development. Any Java application can benefit from spring in terms of simplicity, testability, and loose coupling. The core of spring is inversion of control (IOC) and aspect oriented (AOP). In short, spring is a layered Java Se / EE full stack (one-stop) lightweight open source framework.
 
@@ -23,7 +24,7 @@ Reduce the difficulty of using Java EE API
 Beanfactory and ApplicationContext are two core interfaces of Spring, which can be used as containers of spring. Where ApplicationContext is the sub interface of Beanfactory
     
 ### BeanFactory
-1.The original interface of spring, the implementation class function for the original interface is relatively single             2.Beanfactory interface implements the container of the class, which is characterized in that the object is created every time the object is obtained
+1.The original interface of spring, the implementation class function for the original interface is relatively single   2.Beanfactory interface implements the container of the class, which is characterized in that the object is created every time the object is obtained
 ### ApplicationContext
 1.Every time the container starts, all objects configured in the container are created   
 2.More features available    
