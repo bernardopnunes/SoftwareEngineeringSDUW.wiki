@@ -279,11 +279,13 @@ def hello(name='World'):
 ```
 This will load the template file hello_template.tpl and render it with the name variable set. Bottle will look for templates in the ./views/ folder or any folder specified in the bottle.TEMPLATE_PATH list.
 The view() decorator allows you to return a dictionary with the template variables instead of calling template():
+```
 @route('/hello')
 @route('/hello/<name>')
 @view('hello_template')
 def hello(name='World'):
 return dict(name=name)
+```
 ### 5.CACHING:
 Templates are caching in memory after compilation. Modifications made to the template files will have no affect until you clear the template cache. Call bottle.TEMPLATES.clear()
 to do so. Caching is disabled in debug mode.
