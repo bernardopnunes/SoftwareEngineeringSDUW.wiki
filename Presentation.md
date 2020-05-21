@@ -2,6 +2,8 @@
 
 [Tutorial_poster](https://github.com/dehaitest/SDUWdemo/blob/master/Tutorial_Poster.pdf)
 
+You can also put the link of your poster downside your group in [groups wiki page](Groups)
+
 ### Class 1
 * TeamWang
 * The Hateful Eight
