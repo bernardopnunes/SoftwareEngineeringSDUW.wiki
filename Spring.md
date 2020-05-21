@@ -3,6 +3,7 @@
 
 * [What is Spring](#1)
 * [Advantage of Spring](#2)
+* [Interface](#6)
 * [Element in Spring](#3)
 * [Three ways to create spring objects](#4)
 * [Design pattern](#5)
@@ -17,6 +18,15 @@ Support for declarative transactions
 Convenient program testing            
 Convenient integration of various excellent frameworks            
 Reduce the difficulty of using Java EE API
+
+# <h2 id='6'>Interface</h2>
+### BeanFactory
+1.The original interface of spring, the implementation class function for the original interface is relatively single            2.Beanfactory interface implements the container of the class, which is characterized in that the object is created every time the object is obtained
+### ApplicationContext
+1.Every time the container starts, all objects configured in the container are created   
+2.More features available    
+3.Load the configuration file from the classpath: **classpathxmlapplicationcontext**            
+4.Load the configuration file from the absolute path of the hard disk: **filesystemxtapplication**
 
 # <h2 id='3'>Element in Spring</h2>
 **bean**:  use this element to describe the objects that need to be managed by the spring container   
