@@ -8,9 +8,8 @@
 6. Haoyu Xi (@xhy1599)
 7. Hongxiang Zhang (@harrison4anewbe)
 8. Richeng Zhang (@discoverduau)
-9. Yufei Zhang (@zhangyufei233)
-
-# I. Quick Introductions
+9. Yufei Zhang (@zhangyufei233)<br>
+# I.Quick Introductions
 The primary applications based on Python were created using the command-line interface, run on either command prompt or shell scripts. Of course, people wanted to do more with Python than just automate tasks and manage workflows. They soon needed web frameworks.
 ## Django
 ![Django](http://liyangbit.com/images/posts/Python-Backends-Flask-Versus-Django/2.jpeg)
@@ -20,7 +19,7 @@ Django is a Python web framework suited for perfectionists with a time limit. Dj
 ![Flask](http://liyangbit.com/images/posts/Python-Backends-Flask-Versus-Django/3.png)
 
 Flask is a Python micro-framework based on doing one thing at a time and doing it well. With the first release on April 1st, 2010, Flask is developed by Armin Ronacher, an Austrian developer. As described in its documentation forward, the micro in micro-framework implies that Flask aims to maintain its lightweight simplicity and still extensible usage. The true power of Flask is its ability to be flexible.
-# II. Comparison and Contrast, Flask Vs. Django
+# II.Comparison and Contrast, Flask Vs. Django
 Below is an in-depth comparison of Django and Flask, using factors like:
 - Popularity: Usage and Use Cases
 - Getting Started: Documentation and Navigation Ease
