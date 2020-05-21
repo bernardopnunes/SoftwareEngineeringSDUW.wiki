@@ -10,6 +10,7 @@
 * <a href="#2"> The business process of SSH framework </a>
 * <a href="#6"> SSH = Struts + Spring + Hibernate </a>
 * <a href="#3"> The advantages of the SSH framework </a>
+* <a href="#8"> The disadvantages of the SSH framework </a>
 * <a href="#4"> The significance of the SSH framework </a>
 * <a href="#5"> References </a>
 * <a href="#7"> Division of work </a>
@@ -196,7 +197,13 @@ In December 2018, Hibernate ORM 5.4.0 Final was released.
 
 4. Excellent decoupling, few software products demand is completely right from the start of a fixed customer software requirements, is with the deepening of the software development process, keep clear, therefore, often meet with software development to a certain extent, because the customer changed demand for software, making the realization of the software had to change the SSH three-tier architecture, control depends on the business logic layer, but not with any specific business logic component coupling, only with the interface coupling;Similarly, the business logic layer relies on the DAO layer and is not coupled to any specific DAO components, but is interface-oriented programming that implements the software in this way, even if one part of the software changes, the rest does not.
 
-<a id="4" />
+<a id="8" />
+
+# The disadvantages of SSH framework
+1.Hibernate has weaknesses in batch data processing, and it is suitable for Hibernate for simple addition, deletion and modification of single objects, but for batch modification and deletion, it is not suitable for Hibernate, which is also a weakness of the OR framework; to use the specific optimization mechanism of the database Is not suitable for use Improper application of Hibernate optimization strategy will cause a lot of resource consumption.  
+2.Spring relies on reflection, which affects performance. Reflection requires several times more code instructions than pure code.And Spring over relies on Design Patterns.And there are many configurations. XML configuration management is difficult and complicated. With the accumulation of time, all kinds of XML configurations appear in the system, which cannot be maintained by unified management. Updating and upgrading the application configuration must be re launched. Test efficiency starts slowly with the increase of configuration items.
+
+<a id="4" />  
 
 # The significance of SSH framework
 
