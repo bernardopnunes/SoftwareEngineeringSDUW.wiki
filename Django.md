@@ -640,4 +640,4 @@ Java's strength is in the system architecture, such as: workflow module, system 
 # Reference
 * Baike.baidu.com. 2020. Django（Python Web Frame）_Baidu. [online] Available at: <https://baike.baidu.com/item/Django/61531> [Accessed 21 May 2020].
 * Wiki.hk.xileso.top. 2020. Django - Wikipedia【 Wikipedia Web】. [online] Available at: <https://wiki.hk.xileso.top/wiki/Django> [Accessed 21 May 2020].
-
+[pictures](http://image.baidu.com/search/index?tn=baiduimage&ps=1&ct=201326592&lm=-1&cl=2&nc=1&ie=utf-8&word=django)
