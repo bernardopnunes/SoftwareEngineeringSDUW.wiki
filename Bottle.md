@@ -289,7 +289,7 @@ Check whether the current variable has been defined, true defined, false undefin
 Gets the value of a variable. If it does not exist, set it the default value.
 
 ### 4.THE USE of TEMPLATES:
-Bottle comes with a fast and powerful built-in template engine called SimpleTemplate Engine. To render a template you can use the template() function or the view()  decorator. All you have to do is to provide the name of the template and the variables you want to pass to the template as key word arguments.
+Bottle comes with a fast and powerful built-in template engine called SimpleTemplate Engine. To render a template you can use the template() function or the view()  decorator. All you have to do is to provide the name of the template and the variables you want to pass to the template as key word arguments.<p>
 For example:
 ```
 @route('/hello')
@@ -297,8 +297,8 @@ For example:
 def hello(name='World'):
     return template('hello_template', name=name)
 ```
-This will load the template file hello_template.tpl and render it with the name variable set. Bottle will look for templates in the ./views/ folder or any folder specified in the bottle.TEMPLATE_PATH list.
-The view() decorator allows you to return a dictionary with the template variables instead of calling template():
+This will load the template file hello_template.tpl and render it with the name variable set. Bottle will look for templates in the ./views/ folder or any folder specified in the bottle.TEMPLATE_PATH list.<p>
+The view() decorator allows you to return a dictionary with the template variables instead of calling template():<p>
 ```
 @route('/hello')
 @route('/hello/<name>')
@@ -307,7 +307,7 @@ def hello(name='World'):
 return dict(name=name)
 ```
 ### 5.SYNTAX:
-The template syntax is a very thin layer around the Python language. Its main purpose is to ensure correct indentation of blocks, so you can format your template without worrying about indentation. Follow the link for a full syntax description: SimpleTemplate Engine. 
+The template syntax is a very thin layer around the Python language. Its main purpose is to ensure correct indentation of blocks, so you can format your template without worrying about indentation. Follow the link for a full syntax description: SimpleTemplate Engine. <p>
 For example:
 ```
 %if name == 'World':
@@ -320,7 +320,7 @@ For example:
 ```
 ### 6.CACHING:
 Templates are caching in memory after compilation. Modifications made to the template files will have no affect until you clear the template cache. Call bottle.TEMPLATES.clear()
-to do so. Caching is disabled in debug mode.
+to do so. Caching is disabled in debug mode.<p>
 
 <a id="Accessing Request Data" />
 
@@ -415,12 +415,12 @@ A Python process can only use one CPU, even if the server hardware has multiple 
 
 # Pros and Cons
 ### Pros
-Bottle can be considered as a mini flask because it is more compact and concise than other micro web-framework. Bottle is suitable for inclusion in other projects or for small projects such as REST API and so on.<br>
-Bottle is a fast, simple and lightweight WSGI micro web-framework for Python. It is distributed as a single file module and has no dependencies other than the Python Standard Library.<br>
-Bottle does not depend on any external libraries. We can just download bottle.py int our project directory and start coding. If you want a more stable environment, you can install via pip.<br>
+Bottle can be considered as a mini flask because it is more compact and concise than other micro web-framework. Bottle is suitable for inclusion in other projects or for small projects such as REST API and so on.<p>
+Bottle is a fast, simple and lightweight WSGI micro web-framework for Python. It is distributed as a single file module and has no dependencies other than the Python Standard Library.<p>
+Bottle does not depend on any external libraries. We can just download bottle.py int our project directory and start coding. If you want a more stable environment, you can install via pip.<p>
 In pure WSGI, the range of types you may return form your application is very limited. Applications must return an iterable yielding byte strings. You may return a string but this causes most servers to transmit your content char by char. Unicode strings are not allowed at all. This is not very practical. Bottle is much more flexible and supports a wide range of types. It even adds a Content-Length header if possible and encodes Unicode automatically, so you don’t have to.  
 ### Cons 
-One consequence of bottle minimalism is that some functions don’t exist at all. Form validation, including CRSF protection, is not supported. If you want to build web applications that support a high level of user interaction, you need to add them yourself.
+One consequence of bottle minimalism is that some functions don’t exist at all. Form validation, including CRSF protection, is not supported. If you want to build web applications that support a high level of user interaction, you need to add them yourself.<p>
 
 
 <a id="Conclusion" />
