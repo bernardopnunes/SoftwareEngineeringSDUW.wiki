@@ -18,7 +18,7 @@ Vue.js is grouped under "Javascript UI Libraries".
 
 ### Pros of Vue.js
 
-(1) Two-way data binding
+1. **Two-way data binding**
 
 This is the so-called responsive data binding. Responsive here is not a responsive layout in @media Query, but it means that vue.js will automatically respond to changes in certain data on the page.
 
@@ -26,17 +26,17 @@ In other words, vue.js will automatically respond to changes in data, and modify
 
 This is the biggest advantage of vue.js. The two-way binding of data is realized through the idea of MVVM, so that developers no longer need to manipulate dom objects and have more time to think about business logic.
 
-(2) Component development
+2. **Component development**
 
 In front-end applications, can we also encapsulate modules like programming? This introduces the idea of component development.
 
 Vue.js uses components to split the various modules in a single-page application into a single component. We only need to write the various component labels in the parent application (occupying the pit), and in Write the parameters of the component to be written in the component label (just like passing parameters to the function, this parameter is called the property of the component), and then write the implementation of various components (fill the hole), and then the entire application is finished .
 
-(3) Higher operating efficiency
+3. **Higher operating efficiency**
 
 Vue.js uses the virtual Dom technology. The virtual Dom technology calculates the state that the DOM needs to show in the last step in the JavaScript memory, and then tells the browser to render this state. Greatly improve the performance of data views and the experience of front-end users.
 
-(4) Rich resources and fast learning
+4. **Rich resources and fast learning**
 
 The Vue community is very popular, with all kinds of UI components, animation effects, and ready-made Demos, which can be used directly to achieve rapid project development.
 
