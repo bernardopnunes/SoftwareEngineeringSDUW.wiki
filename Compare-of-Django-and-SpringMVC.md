@@ -20,6 +20,8 @@ Group Members:
 
 ## Basic Infomation
 
+Django is an open-source Web development framework written in Python language and designed according to MVC. It was written by a network development team in Lawrence City, Kansas State. It was born in the fall of 2003, when Adrian holovaty and Simon Willison, programmers of the Lawrence journal world newspaper, began programming in Python.
+
 ![Architecture - Django Tutorial - Edureka](https://d1jnx9ba8s6j9r.cloudfront.net/blog/wp-content/uploads/2017/08/Architecture-Django-Tutorial-Edureka-1.png)
 
 Django mainly serves for Web development, so Django's future is closely related to the future development trend of Web development. Django, a traditional framework based on MVC development pattern, is very suitable for developing traditional websites based on PC, because it includes both back-end development (logic layer, database layer) and front-end development (such as template language, style). PC-based websites and responsive mobile websites will not disAPPear, but their importance will gradually decrease with the popularity of mobile app and small programs. Even for the development of traditional websites, Django has some advantages only in the background development. In the front end, it is still necessary to use popular JS frameworks such as Vue.js to develop excellent websites with strong interactivity and in line with future aesthetic trends.
@@ -27,6 +29,70 @@ Django mainly serves for Web development, so Django's future is closely related 
 ![mvc - Django Tutorial - Edureka](https://d1jnx9ba8s6j9r.cloudfront.net/blog/wp-content/uploads/2017/08/mvc-django-tutorial-Edureka-300x200.png)
 
 The Django framework was originally mainly used to develop websites, but with the development of mobile Internet, Python and Django are increasingly used in the background development languages of various mobile APP. There is usually only one background for modern Web APPlication web app, and then the clients are various (iOS, android, browser), and the development language of the clients is probably different from that of the background. At this time, we need the background to provide a standard data exchange format (JSON or XML) that can cross platforms and languages for front-end and back-end communication. This is the Web API (Network Interface). With the maturity of django-rest-framework, it becomes very easy to use Django as the background to provide REST-compliant Web API(json format data) to interact with different clients (iOS, android). The more popular development mode in recent years and the next few years is definitely separation of front and back ends. Modern Web APPlications such as web app or large websites are usually a backstage and then correspond to various clients (iOS, android, browser). Since the development language of the client is often different from that of the background, the background is required to provide a standard resource or data (such as Json format) that can cross platforms and languages for communication between the front and back ends. This is the role of Web API (Web Application Interface). Django itself cannot develop a Web API conforming to REST specifications, but with the help of django-rest-framework (DRF), it can quickly develop a Web API of excellent specifications. Therefore, we would like to thank DRF here, because it has a wider application prospect for Django and reduces the risk of being eliminated. Python is the soil Django lives on. At present, Python is still very hot in various fields of Web development, scientific computing and artificial intelligence. From this point of view, Django should have no crisis in the next five years.
+
+
+## Architecture
+
+Django follows a MVC- MVT architecture.
+
+### MVC
+
+MVC stands for *Model View Controller*. It is used for developing the web publications, where we break the code into various segments. Here we have 3 segments, model view and a controller.
+
+![mvc - Django Tutorial - Edureka](https://d1jnx9ba8s6j9r.cloudfront.net/blog/wp-content/uploads/2017/08/mvc-django-tutorial-Edureka-300x200.png)
+
+Model --  Model is used for storing and maintaining your data. It is the backend where your database is defined.
+
+Views -- In Django templates, views are in html. View is all about the presentation and it is not at all aware of the backend. Whatever the user is seeing, it is referred to a view.
+
+Controller -- Controller is a business logic which will interact with the model and the view.
+
+#### Django's MVC based design
+
+The core components of the Django framework are:
+1. Object relational mapping used to create the model;
+
+ORM (object-relational mapping) : define your data model as a Python class. ORM connects the model to a relational database, and you get a database API that is very easy to use. You can also use raw SQL statements in Django.
+
+2. Design a better management interface for end users;
+
+Automated management interface: you don't have to spend a lot of work creating people management and updating content. Django comes with an ADMIN site, similar to a content management system.
+
+3. URL design;
+
+URL dispatch: using regular expressions to match urls, you can design arbitrary urls without the framework's specific constraints. Be as flexible as you like.
+
+4. Designer friendly template language;
+
+Template system: use Django's powerful and extensible template language to separate design, content, and Python code. And it's inheritable.
+
+5. Caching system.
+
+Cache system: can be hung in memory buffer or other framework to achieve super buffer - achieve the granularity you need.
+Session, user login and permission check, rapid development of user session function.
+
+6. Other
+
+Form processing: you can easily generate a variety of form models to achieve form validation. You can easily generate the corresponding form from the model instance you define.
+
+Internationalization: the built-in internationalization system facilitates the development of multi-language websites.
+
+
+### MVT
+
+MVT stands for *Model View Template*. In MVT, there is a predefined template for user interface. With template, you will be having only one file that prints hello along with the variable name. Now this variable will be substituted in that particular template using some jinja logic. That's the magic of template, you don't need to rewrite the code again and again!
+
+![Architecture - Django Tutorial - Edureka](https://d1jnx9ba8s6j9r.cloudfront.net/blog/wp-content/uploads/2017/08/Architecture-Django-Tutorial-Edureka-1.png)
+
+In the above image, template is your front end which will interact with the view and the model will be used as a backend. Then view will access both the model and the templates and maps it to a url. After that, Django plays the role of controller and serves it to the user.
+
+In Django, the part of the controller that accepts user input is handled by the framework itself, so Django focuses more on models, templates, and Views, known as the MTV pattern. Their respective responsibilities are as follows:
+
+| Hierarchical                                                                                                   | responsibility                                                                                                                                               |
+|----------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| The Model, or data access layer                                                                                | handles all transactions related to the data: how it is accessed, how it is validated, what behaviors are included, and the relationships between the data\. |
+| Templates, or presentation layers                                                                              | handle performance\-related decisions about how to display in a page or other type of document\.                                                             |
+| View, the logic that allows the business logic layer to access the model and retrieve the appropriate template | Bridge between model and template\.                                                                                                                          |
 
 # SpringMVC
 
