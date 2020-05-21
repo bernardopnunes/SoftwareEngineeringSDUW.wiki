@@ -189,4 +189,10 @@ Application framework is more inclined to software reuse for professional fields
 2. https://www.codejava.net/frameworks/struts/introduction-to-struts-2-framework#WhatisStruts
 3. https://www.techopedia.com/definition/3984/struts-framework
 4. En.wikipedia.org. 2020. Hibernate (Framework). [online] Available at: <https://en.wikipedia.org/wiki/Hibernate_(framework)> [Accessed 21 May 2020].
+5. [https://baike.baidu.com/item/ssh%E6%A1%86%E6%9E%B6/8882453?fr=aladdin](https://baike.baidu.com/item/ssh%E6%A1%86%E6%9E%B6/8882453?fr=aladdin)
+6. [https://blog.csdn.net/ycclydy/article/details/80451571](https://blog.csdn.net/ycclydy/article/details/80451571)
+7. [https://www.cnblogs.com/hoobey/p/6100937.html](https://www.cnblogs.com/hoobey/p/6100937.html)
+8. [https://blog.csdn.net/qq_28143647/article/details/79459004](https://blog.csdn.net/qq_28143647/article/details/79459004)
+9. [https://www.jianshu.com/p/69030f8f5437](https://www.jianshu.com/p/69030f8f5437)
+
 [1]:http://docs.spring.io/spring-framework/docs/current/spring-framework-reference/html/beans.html#beans-introduction
