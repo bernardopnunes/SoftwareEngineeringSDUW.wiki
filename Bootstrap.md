@@ -42,12 +42,12 @@ JavaScript plugins: Bootstrap contains a dozen custom jQuery plugins. You can in
 
 Customization: You can customize Bootstrap's components, LESS variables and jQuery plugins to get your own version.
 
-#Simple Bootstrap example:
+# Simple Bootstrap example:
 
 Create responsive tables(the size of the table automatically changes with the screen size)
 
 Common header code
-```
+``` HTML
 <!DOCTYPE html>
 <html>
   <head>
@@ -55,16 +55,16 @@ Common header code
     <title>Bootstrap example</title>
 ```
 Contains header information to adapt to different devices
-```
+``` HTML
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ```
 This is the style of the table
 inside herf is a table style
-```
+``` HTML
 <link rel="stylesheet" href="https://apps.bdimg.com/libs/bootstrap/3.2.0/css/bootstrap.min.css">
 ```
 This is body part
-```
+``` HTML
 </head>
 
   <body>
