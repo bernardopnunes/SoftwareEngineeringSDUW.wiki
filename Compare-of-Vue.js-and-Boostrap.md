@@ -17,7 +17,6 @@ BT pre-defines a lot of CSS classes. When you use it, you can directly assign th
 
 3. JavaScript plugin (interactive)
 BT's JavaScript plug-in is very rich, it can be used with existing or self-expanding. BT provides an integrated version of BT.js, which can be used directly or imported into * .js individually.
-
 The good thing about the JS plugin is that even developers who do n’t understand JS can use it, as long as it is written in the format provided by the official documentation, such as the modal box, as long as the class, data-toggle, data-target are set as required But, there is no need to write a sentence of JS, which is very convenient
 
 ### Cons of Bootstrap 
