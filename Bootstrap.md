@@ -1,12 +1,13 @@
 # Groups:
 1. Petty and Low Group
 
-## Catalog
-* <a href="#Overview"> Overview </a>
-* <a href="#History"> History </a>
-* <a href="#Why"> Why use Bootstrap </a>
-* <a href="#What"> What's in the Bootstrap </a>
-* <a href="#example"> Simple Bootstrap example </a>
+# Catalog
+* <a href="Overview"> Overview </a>
+* <a href="History"> History </a>
+* <a href="Why"> Why use Bootstrap </a>
+* <a href="What"> What's in the Bootstrap </a>
+* <a href="example"> Simple Bootstrap example </a>
+
 <a id="Overview" />
 # Overview
 **Bootstrap** is a free and open-source CSS framework directed at responsive, mobile-first front-end web development. It contains CSS- and (optionally) JavaScript-based design templates for typography, forms, buttons, navigation, and other interface components.
