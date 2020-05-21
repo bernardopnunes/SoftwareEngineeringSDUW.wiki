@@ -22,9 +22,9 @@ Reduce the difficulty of using Java EE API
 # <h1 id='6'>Interface</h1>
 Beanfactory and ApplicationContext are two core interfaces of Spring, which can be used as containers of spring. Where ApplicationContext is the sub interface of Beanfactory
     
-## BeanFactory
+### BeanFactory
 1.The original interface of spring, the implementation class function for the original interface is relatively single             2.Beanfactory interface implements the container of the class, which is characterized in that the object is created every time the object is obtained
-## ApplicationContext
+### ApplicationContext
 1.Every time the container starts, all objects configured in the container are created   
 2.More features available    
 3.Load the configuration file from the classpath: **classpathxmlapplicationcontext**            
@@ -37,30 +37,30 @@ Beanfactory and ApplicationContext are two core interfaces of Spring, which can 
 **id**:  as like as two peas name attribute, the name is not repeatable, and no special characters can be used   
 
 # <h1 id='4'>Three ways to create spring objects</h1>
-1.Empty parameter
+**1.Empty parameter**
 ```
 <beans xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.springframework.org/schema/beans"xsi:schemaLocation
     <!-- Empty parameter construction -->
     <bean name="hello" class="cn.itcats.spring.hello.HelloWorld"></bean>
 </beans>
 ```
-2.Static factory
+**2.Static factory**
 ```
 <bean name="user" class="cn.itcats.UserFactory" factory-method="createUser"></bean>
 ```   
-3.Instance factory
+**3.Instance factory**
 ```
 <bean name="user2" factory-bean="userFactory" factory-method="createUser"></bean>
 <bean name=“userFactory” class=“cn.itcats.UserFactory”></bean>
 ```
 # <h1 id='5'>Design pattern</h1>
-## 1.Factory mode: 
+### 1.Factory mode: 
 Beanfactory is the embodiment of simple factory mode, which is used to create instances of objects   
-## 2.Singleton mode: 
+### 2.Singleton mode: 
 Bean defaults to singleton mode   
-## 3.Proxy mode: 
+### 3.Proxy mode: 
 Spring's AOP function uses JDK's dynamic proxy and CGLIB bytecode generation technology   
-## 4.Template method: 
+### 4.Template method: 
 used to solve the problem of code duplication. For example. Resttemplate, Jmstemtemplate, Jpatemplate   
 ### 5.Observer pattern: 
 define an object key as a one to many dependency. When the state of an object changes, all objects that depend on it will be notified to be braked and updated, such as the implementation of listener in Spring -- Applicationlistener
