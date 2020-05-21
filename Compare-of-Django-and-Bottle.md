@@ -66,7 +66,7 @@ Companies, organizations and governments have used Django to build all sorts of 
 |Type| | |
 |Author| | |
 |Flexibility| | |
-|RDBMS support I |
+|RDBMS support| | |
 |REST support| | |
 |Security| | |
 |Popularity| | |
