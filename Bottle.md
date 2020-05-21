@@ -286,7 +286,19 @@ The view() decorator allows you to return a dictionary with the template variabl
 def hello(name='World'):
 return dict(name=name)
 ```
-### 5.CACHING:
+### 5.SYNTAX:
+The template syntax is a very thin layer around the Python language. Its main purpose is to ensure correct indentation of blocks, so you can format your template without worrying about indentation. Follow the link for a full syntax description: SimpleTemplate Engine. 
+For example:
+```
+%if name == 'World':
+    <h1>Hello {{name}}!</h1>
+    <p>This is a test.</p>
+%else:
+    <h1>Hello {{name.title()}}!</h1>
+    <p>How are you?</p>
+%end
+```
+### 6.CACHING:
 Templates are caching in memory after compilation. Modifications made to the template files will have no affect until you clear the template cache. Call bottle.TEMPLATES.clear()
 to do so. Caching is disabled in debug mode.
 
