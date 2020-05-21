@@ -19,7 +19,13 @@ BT pre-defines a lot of CSS classes. When you use it, you can directly assign th
 BT's JavaScript plug-in is very rich, it can be used with existing or self-expanding. BT provides an integrated version of BT.js, which can be used directly or imported into * .js individually.
 The good thing about the JS plugin is that even developers who do n’t understand JS can use it, as long as it is written in the format provided by the official documentation, such as the modal box, as long as the class, data-toggle, data-target are set as required But, there is no need to write a sentence of JS, which is very convenient
 
-### Cons of Bootstrap 
+### Cons of Bootstrap
+ 
+1. Insufficient compatibility
+BT sets all element box models to border-box, which is a box model in IE promiscuous mode, which makes it incompatible with IE. In addition, a large number of H5 tags and CSS3 grammars are also used. There is also a small problem with the compatibility of these grammar tags
+
+2. The style is more fixed
+Because BT defines a lot of CSS classes in advance, you can directly assign the corresponding class name to the class when you use it, so if you have your own special needs, you need to re-customize the style. If there are a lot of non-bootstrap "styles" in a website Styles exist, then you need to do a lot of css rewriting, so you lose the meaning of using frames.
 
 ## Vue.js
 Reactive Components for Modern Web Interfaces. Vue.js is a library for building interactive web interfaces. It provides data-reactive components with a simple and flexible API.
