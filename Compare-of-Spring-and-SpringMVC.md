@@ -14,8 +14,34 @@ EDG
 6. [Division of labor](#8)
 
 # Spring
-1. <h2 id="1">introduction</h2>
-2. <h2 id="2">advantages and disadvantages</h2>
+<h2 id="1">introduction</h2>
+Spring is an open source framework, which is created to solve the complexity of enterprise application development. One of the main advantages of the framework is its layered architecture, which allows you to choose which component to use, while providing an integrated framework for J2EE application development.
+     
+Spring framework is a layered architecture consisting of seven defined modules. Spring module is built on top of the core container, which defines how beans are created, configured, and managed.
+
+Each module that makes up the spring framework can exist independently or be implemented jointly with one or more other modules. The functions of each module are as follows:
+
+**Spring Core:** the core container provides the basic functions of Spring framework. The main component of the core container is BeanFactory, which is the implementation of the factory pattern. BeanFactory uses the inversion of control (IOC) pattern to separate application configuration and dependency specifications from the actual application code.
+**Spring Context:** Spring Context is a configuration file that provides context information to the Spring framework. Spring Context includes enterprise services such as JNDI, EJB, email, internationalization, validation, and scheduling capabilities.
+**Spring AOP:** through the configuration management feature, Spring AOP module directly integrates aspect oriented programming functions into the Spring framework. Therefore, AOP can be easily enabled for any object managed by the Spring framework. The Spring AOP module provides transaction management services for objects in Spring based applications. By using Spring AOP, declarative transaction management can be integrated into the application without relying on EJB components.
+**Spring DAO:** the JDBC DAO abstraction layer provides a meaningful exception hierarchy to manage exception handling and error messages thrown by different database vendors. The exception hierarchy simplifies error handling and greatly reduces the amount of exception code that needs to be written, such as opening and closing connections. The JDBC oriented exceptions of Spring DAO follow the general DAO exception hierarchy.
+**Spring ORM:** Spring framework inserts several ORM frameworks to provide object relational tools for ORM, including JDO, Hibernate, and iBatis SQL Map. All of these follow Spring's generic transaction and DAO exception hierarchies.
+**Spring Web:** the Web context module is built on the application context module, providing context for web-based applications. Therefore, Spring framework supports integration with Jakarta Struts. Web module also simplifies the processing of multipart requests and binding request parameters to domain objects.
+**Spring MVC framework:** MVC framework is a full-featured MVC implementation for building Web applications. Through the policy interface, MVC framework becomes highly configurable, and MVC contains a large number of view technologies, including JSP, Velocity, Tiles, iText and POI.
+    
+The functionality of the Spring framework can be used in any J2EE server, and most of the functionality can be applied in an unmanaged environment. The core point of Spring is to support reusable business and data access objects that are not bound to specific J2EE services. There is no doubt that such objects can be reused between different J2EE environments (Web or EJB), independent applications, and test environments.
+
+<h2 id="2">advantages and disadvantages</h2>
+1.It is convenient to decouple and develop. Spring supports AOP programming. Spring is a big factory, which can give all object creation and dependency maintenance to Spring management. Spring won't let you waste no effort to do repetitive work. It really makes use of some existing technologies, such as ORM framework, log framework, JEE, Quartz and JDK timer, and other view technologies.    
+2.Spring's web framework is a well-designed web MVC framework, which provides a good alternative for such as Structs or other engineering or less popular web frameworks. The MVC pattern separates different aspects of the application (input logic, business logic, and UI logic) while providing loose coupling between these elements.            
+(1) The Model encapsulates the application data, which usually consists of POJO classes.            
+(2) View is responsible for rendering model data. Generally speaking, it generates client browser to interpret HTML output.            
+(3) Controller is responsible for handling user requests, building the appropriate model, and passing it to the view for rendering.
+3.
+4.
+5.
+
+
 
 # SpringMVC
 1. <h2 id="3">introduction</h2>
