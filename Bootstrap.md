@@ -9,12 +9,14 @@
 * <a href="#example"> Simple Bootstrap example </a>
 
 <a id="Overview" />
+
 # Overview
 **Bootstrap** is a free and open-source CSS framework directed at responsive, mobile-first front-end web development. It contains CSS- and (optionally) JavaScript-based design templates for typography, forms, buttons, navigation, and other interface components.
 
 ![logo](https://getbootstrap.com/docs/4.5/assets/brand/bootstrap-social.png)
 
 <a id="History" />
+
 # History
 ## Early beginnings
 
@@ -32,6 +34,7 @@ The next major version, Bootstrap 3, was released on August 19, 2013. It redesig
 Mark Otto announced Bootstrap 4 on October 29, 2014. The first alpha version of Bootstrap 4 was released on August 19, 2015. The first beta version was released on 10 August 2017. And was finalized on January 18, 2018.
 
 <a id="Why" />
+
 # Why use Bootstrap?
 If you have had some experience with any front-end framework, you might be wondering what makes Bootstrap so special. Here are some advantages why one should opt for Bootstrap framework:
 
@@ -43,6 +46,7 @@ If you have had some experience with any front-end framework, you might be wonde
 * **Open Source** — And the best part is, it is completely free to download and use.
 
 <a id="What" />
+
 # What's in the Bootstrap
 * **Basic structure**: Bootstrap provides a basic structure with a grid system, link styles, and background. This will be explained in detail in the basic structure of Bootstrap.
 
@@ -55,6 +59,7 @@ If you have had some experience with any front-end framework, you might be wonde
 * **Customization**: You can customize Bootstrap's components, LESS variables and jQuery plugins to get your own version.
 
 <a id="example" />
+
 # Simple Bootstrap example:
 
 ## Create responsive tables(the size of the table automatically changes with the screen size)
