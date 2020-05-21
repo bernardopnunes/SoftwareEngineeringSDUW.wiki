@@ -132,3 +132,6 @@ More than 700 companies are using Vue.js. Some of the most important are: Xiaomi
 * Just initialize a Spring Boot app with the Web dependency and place the generated zip´s contents into the backend folder.
 * We make CRUD operations & finder methods with Spring Data JPA’s JpaRepository.
 *  The database could be PostgreSQL or MySQL depending on the way we configure project dependency & datasource.
+
+#### Friendly Recommends
+[We fairly recommend you to have a glance about another most popular modern JavaScript frameworks(as you metioned in Overview): Angular](https://github.com/bernardopnunes/SoftwareEngineeringSDUW/wiki/Angular)
