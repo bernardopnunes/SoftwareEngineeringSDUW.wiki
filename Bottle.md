@@ -1,5 +1,17 @@
 ## Groups: 
 1. The beauties
+## Catalogue
+
+* <a href="# Brief Introduction"> Brief Introduction </a>
+* <a href="# “Hello World” in a bottle"> “Hello World” in a bottle </a>
+* <a href="# Install"> Install </a>
+* <a href="# Routing"> Routing </a>
+* <a href="# Templates"> Templates </a>
+* <a href="# Accessing Request Data "> Accessing Request Data </a>
+* <a href="# Server"> Server </a>
+* <a href="# Conclusion"> Conclusion </a>
+* <a href="# References"> References </a>
+* <a href="# Division of work"> Division of work </a>
 
 # Brief Introduction
 
@@ -195,8 +207,8 @@ The OPTIONS method is used to get the communication options supported by the des
 
 
 
-# Templates:
-### 1. What is Templates?
+# Templates
+### 1. What is Templates
 Bottle comes with a fast, powerful and easy to learn built-in template engine called _SimpleTemplate_ or _stpl_ for short. The template system is used to render both HTML and custom values to get a string, which is then returned to the client. 
 ### 2.SimpleTemplate Syntax
 Python is a very powerful language but its whitespace-aware syntax makes it difficult to use as a template language. SimpleTemplate removes some of these restrictions and allows you to write clean, readable and maintainable templates while preserving full access to the features, libraries and speed of the Python language.
@@ -354,7 +366,7 @@ def do_upload():
     return 'OK'
 ```
 
-# Server:
+# Server
 Bottle has a built-in HTTP development server, and supports paste, fapws3, bjoern, Google App Engine, Cherrypy or any other WSGI HTTP server.
 ### 1. Deployment
 Bottle runs on the built-in wsgiref WSGIServer by default. This threadless server is no better for development, but it is not the best choice for growing applications or for actual deployment.
