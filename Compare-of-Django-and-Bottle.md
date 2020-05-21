@@ -63,9 +63,9 @@ Companies, organizations and governments have used Django to build all sorts of 
 
 |Characteristic|Django|Bottle|
 |:--------|:--------|:--------|
-|Type| | Python microframework for building Web applications|
-|Author| | |
-|Flexibility| | |
+|Type| |Python microframework for building Web applications|
+|Author|Adrian Holovaty and Simon Willison.|Marcel Hellkamp|
+|Flexibility| |Very flexible and extremely simple. Doesn't force anything on developers.Just a .py file|
 |RDBMS support| | |
 |REST support| | |
 |Security| | |
