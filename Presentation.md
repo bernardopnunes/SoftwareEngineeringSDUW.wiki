@@ -1,5 +1,7 @@
 [Online list randomizer](https://www.superonlinetools.com/list-random/)
 
+[Tutorial_poster](https://github.com/dehaitest/SDUWdemo/blob/master/Tutorial_Poster.pdf)
+
 ### Class 1
 * TeamWang
 * The Hateful Eight
