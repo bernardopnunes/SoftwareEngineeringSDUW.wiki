@@ -268,30 +268,9 @@ Check whether the current variable has been defined, true defined, false undefin
 #### (4)get(name, default=None)
 Gets the value of a variable. If it does not exist, set it the default value.
 
-### 4.THE USE of TEMPLATES:
-Bottle comes with a fast and powerful built-in template engine called SimpleTemplate Engine. To render a template you can use the template() function or the view()  decorator. All you have to do is to provide the name of the template and the variables you want to pass to the template as key word arguments.
-For example:
-```
-@route('/hello')
-@route('/hello/<name>')
-def hello(name='World'):
-    return template('hello_template', name=name)
-```
-This will load the template file hello_template.tpl and render it with the name variable set. Bottle will look for templates in the ./views/ folder or any folder specified in the bottle.TEMPLATE_PATH list.
-The view() decorator allows you to return a dictionary with the template variables instead of calling template():
-```
-@route('/hello')
-@route('/hello/<name>')
-@view('hello_template')
-def hello(name='World'):
-return dict(name=name)
-```
-### 5.CACHING:
-Templates are caching in memory after compilation. Modifications made to the template files will have no affect until you clear the template cache. Call bottle.TEMPLATES.clear()
-to do so. Caching is disabled in debug mode.
 
 
-## Accessing Request Data 
+# Accessing Request Data 
 Cookies, HTTP headers, HTML < form > Fields and other request data can be obtained through the global request object, which saves the current request data at any time. As long as it is accessed in a routing callback function, it can even work in a multi-threaded environment.
 ### 1、HTTP  Header
 All HTTP headers sent by clients (such as referer, agent or accept language) are saved in a WSGIHeaderDict, which can be accessed through BaseRequest.headers  property to get. WSGIHeaderDict is dictionary based and its keys are not case sensitive:
@@ -344,3 +323,13 @@ def do_upload():
 
 # Conclusion
 Bottle is a very delicate，simple and efficient WSGI framework, which provides the basic support needed in Python web development: URL routing, request / response object encapsulation, template support, and WSGI server integration support. The whole framework has about 2000 lines of code. The core part of the framework has no other dependencies. It can run as long as there is a python environment. We can compare bottle to a mini flask because it is more compact and concise than other "micro frames". Due to its minimal footprint, bottle is ideal for inclusion in other projects or for small projects such as rapid delivery of rest APIs.
+
+
+# References
+
+https://blog.csdn.net/happyteafriends/article/details/42552093
+https://www.cnblogs.com/wupeiqi/articles/5341480.html
+https://blog.csdn.net/zandaoguang/article/details/77387358?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromBaidu-2.nonecase&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromBaidu-2.nonecase
+http://www.bottlepy.org/docs/dev/tutorial.html#request-routing
+https://www.jianshu.com/p/8590665a5eb5
+
