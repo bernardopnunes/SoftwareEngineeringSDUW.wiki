@@ -2,6 +2,6 @@
 
 ### Class 2
 
-1. wiki master
+1. Django master
 
 Poster link: [https://github.com/dehaitest/SDUWdemo/blob/master/Images/poster.pdf](https://github.com/dehaitest/SDUWdemo/blob/master/Images/poster.pdf)
