@@ -7,13 +7,29 @@
 
 ### Class 2
 
-1. Django master
+1. Beauty and the beast
 
-Poster link: [https://github.com/dehaitest/SDUWdemo/blob/master/Images/poster.pdf](https://github.com/dehaitest/SDUWdemo/blob/master/Images/poster.pdf)
+Poster link:
 
-2. Beauty and the Beast
+2. dsNo1
 
-Poster link: [https://github.com/dehaitest/SDUWdemo/blob/master/poster.pdf](https://github.com/dehaitest/SDUWdemo/blob/master/poster.pdf)
+Poster link:
+
+3. seven Dwarves
+
+Poster link:
+
+4. the beauties
+
+Poster link:
+
+5. EDG
+
+Poster link:
+
+6. wiki master
+
+Poster link:
 
 
 
