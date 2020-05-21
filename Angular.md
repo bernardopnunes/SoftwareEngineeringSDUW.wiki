@@ -47,6 +47,8 @@ Then, to make things even more complex, by the end of 2016, Angular 4 was releas
 |Angular 3|Never Published!|
 |Angular 4|   2016|
 |Angular 5|   2017|
+|Angular 6|   2018|
+
 
 <a id="Desin" />
 
