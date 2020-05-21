@@ -1,3 +1,15 @@
+### Group: Wiki Master
+### Group Members:
+1. Shuaicong Yu (@soysc)
+2. Hongrui Lu (@Henry-727)
+3. Junyu An (@annnjunyu)
+4. Chengyuan Cui (@Ccycui)
+5. Runze Tang (@s140335)
+6. Haoyu Xi (@xhy1599)
+7. Hongxiang Zhang (@harrison4anewbe)
+8. Richeng Zhang (@discoverduau)
+9. Yufei Zhang (@zhangyufei233)
+
 # I. Quick Introductions
 The primary applications based on Python were created using the command-line interface, run on either command prompt or shell scripts. Of course, people wanted to do more with Python than just automate tasks and manage workflows. They soon needed web frameworks.
 ## Django
