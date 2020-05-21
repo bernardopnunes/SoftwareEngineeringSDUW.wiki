@@ -380,7 +380,6 @@ url(r'^search-post$', search2.search_post),
 
 
 
-<a id="version" />
 ## Version
 Django 1.0 has established a powerful and complete document system, covering all aspects of Django, and is suitable for readers and developers at all levels. It also includes several simple examples, with which you can follow them step by step to experience the beauty of Django.
 
