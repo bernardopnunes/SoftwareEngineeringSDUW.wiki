@@ -11,7 +11,6 @@
 * <a href="#6"> SSH = Struts + Spring + Hibernate </a>
 * <a href="#3"> The advantages of the SSH framework </a>
 * <a href="#4"> The significance of the SSH framework </a>
-* <a href="#5"> The differences between the SSH framework and the Django framework </a>
 
 <a id="1" />
 
@@ -177,12 +176,7 @@ The use of the framework can greatly shorten the development cycle of large-scal
 
 Application framework is more inclined to software reuse for professional fields. With the continuous development of software industry, various systems become more complex, and the fields involved are more and more broad. If every new system is received and re developed, it will be a very long process, reducing the work efficiency. If the staff in the team write their own, due to the different working styles of each person and the different ways of writing code, the project will become disorderly, and if there is a problem in the system, it is even more difficult to maintain it again. Therefore, SSH framework can make developers write programs as consistent as possible, which can reduce the maintenance complexity caused by different working habits. 
 
-<a id="5" />
 
-# The differences between SSH framework and Django framework
 
-  The SSH framework uses the MVC design pattern, and the Django framework uses the MVT design pattern.But MVT is yet another design pattern similar to MVC. It is also used for implementing web interfaces and applications but in contrast to MVC, the controller part is taken care for us by the framework itself.
-
-  Django's Model layer comes with a powerful database access component, the ORM component, which eliminates the need for developers to learn other database access technologies.But SSH requires a high level of familiarity with database statements.
 
 [1]:http://docs.spring.io/spring-framework/docs/current/spring-framework-reference/html/beans.html#beans-introduction
