@@ -23,7 +23,7 @@ In December 2011, the SproutCore 2.0 framework was renamed to Ember.js, to reduc
 ## OVERVIEW
 
 Ember.js is an open source JavaScript client framework for developing web applications and using the **MVC (Model-View-Controller)** architecture pattern. The original name of Ember.js is the **Sproutcore MVC** framework.  
-Ember is used on many popular websites, including Apple Music, Square, Inc., Discourse, Groupon, LinkedIn, Vine, Live Nation, Nordstrom, Twitch, and Chipotle.Although primarily considered a framework for the web, it is also possible to build desktop and mobile applications in Ember. The most notable example of an Ember desktop application is Apple Music, a feature of the iTunes desktop application. The Ember trademark is owned by Tilde Inc.  
+Ember is used on many popular websites, including Apple Music, Square, Inc., Discourse, Groupon, LinkedIn, Vine, Live Nation, Nordstrom, Twitch, and Chipotle.Although Ember was primarily considered as a framework for the web, it is also possible to build desktop and mobile applications in Ember. The most notable example of an Ember desktop application is Apple Music, a feature of the iTunes desktop application. The Ember trademark is owned by Tilde Inc.  
   
   
 <a id="dp" />
