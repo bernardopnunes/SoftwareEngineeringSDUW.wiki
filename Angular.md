@@ -1,5 +1,18 @@
 ## Groups: 
 1. dsNo1
+```
+Group Members:
+1. (Leader)Zijun Wang(@ZijunWang810)
+2. Jia Gao(@gaojia1999)
+3. Huachen Gao(@GaoHchen)
+4. Jiaming Gu(@olivergu6657688)
+5. Kaixun Jiang (@deep-kaixun)
+6. Weize Kong(@kongkk233)
+7. Lihao Sun(@sunlihao2018)
+8. Xiaonan Zhao(@voidzx123)
+9. Yangbohan Miao(@S1mp13)
+10. Tianhao Sun (@stickice)
+```
 2. Beauty and the Beast
 
 ## Catalog
@@ -11,6 +24,7 @@
 * <a href="#Why"> Why we choose Angular </a>
 * <a href="#Example"> Step by Step with Angular </a>
 * <a href="#Refer"> Reference </a>
+* <a href="#dw"> Division of Work </a>
 
 <a id="Over" />
 
@@ -170,3 +184,13 @@ body, input[type="text"], button {
 * segmentfault.com-Angular.js vs Ember.js at:https://segmentfault.com/a/1190000000362479
 * blog.csdn.net-Introduction to Angularjs at:https://blog.csdn.net/qq_40646143/article/details/81157569?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.nonecase&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.nonecase
 * cnblogs.com-How to select front frame:ANGULAR VS EMBER VS REACT at:https://www.cnblogs.com/powertoolsteam/p/4991732.html
+
+<a id="dw" />
+
+## Division of Work
+
+Jia Gao(@gaojia1999): Overview  
+Xiaonan Zhao(@voidzx123): Design->MVC model and Design->Two-way binding and Design->Dependency injection
+Lihao Sun(@sunlihao2018): Design->Modular design
+Huachen Gao(@GaoHchen): “Why we choose Angular”->Connection with HTML
+Weize Kong(@kongkk233): “Why we choose Angular”->Process
