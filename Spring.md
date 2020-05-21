@@ -8,10 +8,10 @@
 * [Three ways to create spring objects](#4)
 * [Design pattern](#5)
 
-# <h2 id='1'>What is Spring</h1>
+# <h1 id='1'>What is Spring</h1>
 Spring is an open source framework. Spring is a lightweight java development framework that emerged in 2003. It is derived from some concepts and prototypes that rod Johnson elaborated in his book expert one on one J2EE development and design. It is created to solve the complexity of enterprise application development. One of the main advantages of the framework is its layered architecture, which allows users to choose which component to use, and provides an integrated framework for J2EE application development. Spring uses basic JavaBeans to do things that were previously only possible with EJBs. However, spring's use is not limited to server-side development. Any Java application can benefit from spring in terms of simplicity, testability, and loose coupling. The core of spring is inversion of control (IOC) and aspect oriented (AOP). In short, spring is a layered Java Se / EE full stack (one-stop) lightweight open source framework.
 
-# <h2 id='2'>Advantage of Spring</h2>
+# <h1 id='2'>Advantage of Spring</h1>
 Easy decoupling and development (high cohesion and low coupling)           
 AOP programming support            
 Support for declarative transactions            
@@ -30,13 +30,13 @@ Beanfactory and ApplicationContext are two core interfaces of Spring, which can 
 3.Load the configuration file from the classpath: **classpathxmlapplicationcontext**            
 4.Load the configuration file from the absolute path of the hard disk: **filesystemxtapplication**
 
-# <h2 id='3'>Element in Spring</h2>
+# <h1 id='3'>Element in Spring</h1>
 **bean**:  use this element to describe the objects that need to be managed by the spring container   
 **name**:  name the managed object, getBean ("name value") when getting the object   
 **class**:  the full class name of the managed object   
 **id**:  as like as two peas name attribute, the name is not repeatable, and no special characters can be used   
 
-# <h2 id='4'>Three ways to create spring objects</h2>
+# <h1 id='4'>Three ways to create spring objects</h1>
 1.Empty parameter
 ```
 <beans xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.springframework.org/schema/beans"xsi:schemaLocation
@@ -53,7 +53,7 @@ Beanfactory and ApplicationContext are two core interfaces of Spring, which can 
 <bean name="user2" factory-bean="userFactory" factory-method="createUser"></bean>
 <bean name=“userFactory” class=“cn.itcats.UserFactory”></bean>
 ```
-# <h2 id='5'>Design pattern</h2>
+# <h1 id='5'>Design pattern</h1>
 ### 1.Factory mode: 
 Beanfactory is the embodiment of simple factory mode, which is used to create instances of objects   
 ### 2.Singleton mode: 
