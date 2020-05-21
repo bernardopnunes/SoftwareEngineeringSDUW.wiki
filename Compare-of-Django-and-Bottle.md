@@ -1,18 +1,19 @@
 Group:The Beauties
 
-
-
+* <a href="#Django"> Django </a>
+* <a href="#Bottle"> Bottle </a>
 * <a href="#DisadvantagesDjango"> Disadvantages of Django </a>
-
+* <a href="#DisadvantagesBottle"> Disadvantages of Bottle </a>
 * <a href="#AdvantagesDjango"> Advantages of Django </a>
-
+* <a href="#AdvantagesBottle"> Advantages of Bottle </a>
 * <a href="#Summary"> Summary </a>
 
 
-#Django
+# Django
 
-#Bottle
-
+# Bottle
+Bottle is a fast, simple and lightweight WSGI micro web-framework for Python. It is distributed as a single file module and has no dependencies other than the Python Standard Library.
+The Bottle framework can be roughly divided into the following parts:Routing, Templates, Utilities, Server.
 
 <a id="DisadvantagesDjango" />
 
