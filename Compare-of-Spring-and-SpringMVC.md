@@ -34,9 +34,9 @@ The child container (spring MVC container) can access the bean of the parent con
 2. Specific implementation
 In the specific implementation of spring, both the child container and the parent container are put into the ServletContext through the setAttribute method of ServletContext. However, contextloaderlistener will create ApplicationContext before dispatcher servlet. When dispatcher servlet creates ApplicationContext, it will first find ApplicationContext created by contextloaderlistener, and then pass the latter ApplicationContext as a parameter to the setparent() method of ApplicationContext of dispatcher servlet. In other words, the creation of a child container depends on the creation of the parent container, which is created before the child container. In spring source code, you can FrameServlet.Java Find the following code in:
 >     wac.setParent(parent);
-    Among them, WAC is the ApplicationContext created by disptcherservlet, while parent is the ApplicationContext created 
-    by contextloaderlistener. After that, the framework will call setAttribute () method of ServletContext to add WAC to 
-    ServletContext.
+  Among them, WAC is the ApplicationContext created by disptcherservlet, while parent is the ApplicationContext created 
+  by contextloaderlistener. After that, the framework will call setAttribute () method of ServletContext to add WAC to 
+  ServletContext.
 
 ***
 
@@ -49,13 +49,15 @@ The spring root container is responsible for the registration of all other non c
 
 * Configuration of SpringMVC container
 SpringMVC is only responsible for the registration of controller related beans, where @controlleradvise is used to enhance the controller, and is often used to implement global exception handling classes:
->    <context:component-scan base-package="cn.edu.tju.rico" use-default-filters="false">
->        <context:include-filter type="annotation" expression="org.springframework.stereotype.Controller" />
->        <context:include-filter type="annotation" expression="org.springframework.web.bind.annotation.ControllerAdvice"/>
->    </context:component-scan>
+>     <context:component-scan base-package="cn.edu.tju.rico" use-default-filters="false">
+>     <context:include-filter type="annotation" expression="org.springframework.stereotype.Controller" />
+>     <context:include-filter type="annotation" expression="org.springframework.web.bind.annotation.ControllerAdvice"/>
+>     </context:component-scan>
 
 ***
-
+In general, spring is the container framework of IOC and AOP. Spring MVC is a web framework added based on spring functions. If you want to use spring MVC, you must first rely on spring.
+In a simple way, you can compare spring MVC to struts.
+Spring is the container framework of IOC and AOP. Spring MVC is a web framework added based on spring functions. If you want to use spring MVC, you must first rely on spring.
 
 <h1 id="6">Summary</h1>
 
