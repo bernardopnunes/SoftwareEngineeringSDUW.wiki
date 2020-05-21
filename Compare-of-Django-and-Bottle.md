@@ -69,7 +69,7 @@ Companies, organizations and governments have used Django to build all sorts of 
 |RDBMS support| | |Bottle has no built-in ORM framework. It leaves it up to developers to choose a library like SQLAlchemy or extensions such as Macaron.
 |REST support| | |Bottle has no built-in support but can be implemented easily.
 |Security| | |Bottle has no built-in protection. Bottle is a minimalist framework. It must be handled by developers themselves or by using 3rd party extensions.
-|Popularity| | |
+|Popularity| |In terms of quantity, the number of projects using Bottle is smaller than that using Django.|
 |Performance| |The performance of the Bottle is very fast.But extensions could have an adverse impact on the performance.|
 |Ease of Learning| | |
 
