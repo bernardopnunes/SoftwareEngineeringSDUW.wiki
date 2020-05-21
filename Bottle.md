@@ -218,3 +218,6 @@ Page Content
 Check whether the current variable has been defined, true defined, false undefined.
 #### (4)get(name, default=None)
 Gets the value of a variable. If it does not exist, set it the default value.
+
+# Conclusion
+Bottle is a very delicate，simple and efficient WSGI framework, which provides the basic support needed in Python web development: URL routing, request / response object encapsulation, template support, and WSGI server integration support. The whole framework has about 2000 lines of code. The core part of the framework has no other dependencies. It can run as long as there is a python environment. We can compare bottle to a mini flask because it is more compact and concise than other "micro frames". Due to its minimal footprint, bottle is ideal for inclusion in other projects or for small projects such as rapid delivery of rest APIs.
