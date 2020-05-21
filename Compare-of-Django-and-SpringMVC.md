@@ -1,3 +1,4 @@
+The following content is writtern by Group California.
 # Django
 
 ## Basic Infomation
