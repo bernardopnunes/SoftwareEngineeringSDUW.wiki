@@ -56,6 +56,11 @@ The Vue community is very popular, with all kinds of UI components, animation ef
 "Responsiveness", "UI components" and "Consistent" are the key factors why developers consider Bootstrap; whereas "Simple and easy to start with", "Good documentation" and "Components" are the primary reasons why Vue.js is favored.
 
 # Analysis of market share and popularity
+
 Bootstrap and Vue.js are both open source tools. Vue.js with 143K GitHub stars and 20.7K forks on GitHub appears to be more popular than Bootstrap with 134K GitHub stars and 66K GitHub forks.
 
 According to the StackShare community, Bootstrap has a broader approval, being mentioned in 7044 company stacks & 1115 developers stacks; compared to Vue.js, which is listed in 849 company stacks and 1219 developer stacks.
+
+And here are some market share data of Bootstrap and Vue.js
+![market share1](https://s1.ax1x.com/2020/05/21/YqxKnP.png)
+![market share2](https://s1.ax1x.com/2020/05/21/Yqx5ND.png)
