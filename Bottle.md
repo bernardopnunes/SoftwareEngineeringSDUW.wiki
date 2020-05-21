@@ -322,6 +322,7 @@ Templates are caching in memory after compilation. Modifications made to the tem
 to do so. Caching is disabled in debug mode.
 
 <a id="Accessing Request Data" />
+
 # Accessing Request Data 
 Cookies, HTTP headers, HTML < form > Fields and other request data can be obtained through the global request object, which saves the current request data at any time. As long as it is accessed in a routing callback function, it can even work in a multi-threaded environment.
 ### 1、HTTP  Header
@@ -373,6 +374,7 @@ def do_upload():
     return 'OK'
 ```
 <a id="Server" />
+
 # Server
 Bottle has a built-in HTTP development server, and supports paste, fapws3, bjoern, Google App Engine, Cherrypy or any other WSGI HTTP server.
 ### 1. Deployment
@@ -403,10 +405,12 @@ httpserver.serve(bottle.default_app(), host='0.0.0.0', port = 80)
 A Python process can only use one CPU, even if the server hardware has multiple CPUs, you can start multiple applications on different ports, each application uses a CPU, and then use the offload server to offload access, such as Apache mod_wsgi Nginx can be used as a front-end distribution server.
 
 <a id="Conclusion" />
+
 # Conclusion
 Bottle is a very delicate，simple and efficient WSGI framework, which provides the basic support needed in Python web development: URL routing, request / response object encapsulation, template support, and WSGI server integration support. The whole framework has about 2000 lines of code. The core part of the framework has no other dependencies. It can run as long as there is a python environment. We can compare bottle to a mini flask because it is more compact and concise than other "micro frames". Due to its minimal footprint, bottle is ideal for inclusion in other projects or for small projects such as rapid delivery of rest APIs.
 
 <a id="References" />
+
 # References
 
 https://blog.csdn.net/happyteafriends/article/details/42552093
@@ -414,4 +418,19 @@ https://www.cnblogs.com/wupeiqi/articles/5341480.html
 https://blog.csdn.net/zandaoguang/article/details/77387358?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromBaidu-2.nonecase&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromBaidu-2.nonecase
 http://www.bottlepy.org/docs/dev/tutorial.html#request-routing
 https://www.jianshu.com/p/8590665a5eb5
+https://blog.csdn.net/JackLiu16/article/details/81611979
+https://blog.csdn.net/tyfbhlxd/article/details/72123854
+
+<a id="Division of work" />
+
+# Division of work
+
+* Jiayu Wang : Brief Introduncion + Routing 1、3、5
+* XiaoXuan Wang : Install + Routing 2、4
+* Yiran Wang : Templates 1、2、3 + Conclusion
+* Wenzheng Yang : Templates 1、2、3 + Pros&Cons
+* Yuqi Wang : Server
+* Rongqing Shi : Accessing Request Data
+
+
 
