@@ -10,7 +10,7 @@
 * <a href="#imperfection"> Imperfections of Angular </a>
 * <a href="#Why"> Why we choose Angular </a>
 * <a href="#Example"> Step by Step with Angular </a>
-
+* <a href="#Refer"> Step by Step with Angular </a>
 
 <a id="Over" />
 
@@ -162,5 +162,9 @@ body, input[type="text"], button {
   font-family: Arial, Helvetica, sans-serif;
 }
 ```
+
+<a id="Refer" />
 # Reference
-* segmentfault.com-Angular.js vs Ember.js:https://segmentfault.com/a/1190000000362479
+* segmentfault.com-Angular.js vs Ember.js at:https://segmentfault.com/a/1190000000362479
+* blog.csdn.net-Introduction to Angularjs at:https://blog.csdn.net/qq_40646143/article/details/81157569?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.nonecase&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.nonecase
+* cnblogs.com-How to select front frame:ANGULAR VS EMBER VS REACT at:https://www.cnblogs.com/powertoolsteam/p/4991732.html
