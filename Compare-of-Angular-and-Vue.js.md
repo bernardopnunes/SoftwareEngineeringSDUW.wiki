@@ -123,3 +123,5 @@ The difference here is the presence of View Model. It is kind of an implementati
 ## References
 
 1. https://www.altexsoft.com/blog/engineering/the-good-and-the-bad-of-angular-development/
+2. https://selleo.com/blog/vuejs-the-progressive-javascript-framework
+3. https://prismic.io/blog/3-reasons-to-use-vuejs-in-your-next-web-project
