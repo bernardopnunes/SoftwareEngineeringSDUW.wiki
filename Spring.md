@@ -26,7 +26,10 @@ id:as like as two peas name attribute, the name is not repeatable, and no specia
 # <h2 id='4'>Three ways to create spring objects</h2>
 1.Empty parameter
 ```
-
+<beans xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.springframework.org/schema/beans"xsi:schemaLocation
+    <!-- Empty parameter construction -->
+    <bean name="hello" class="cn.itcats.spring.hello.HelloWorld"></bean>
+</beans>
 ```
 2.Static factory
 ```
