@@ -49,6 +49,9 @@ Then, to make things even more complex, by the end of 2016, Angular 4 was releas
 |Angular 5|   2017|
 |Angular 6|   2018|
 
+### Now popular webs using Angular
+
+![webs](https://yalantis.com/uploads/ckeditor/pictures/2933/content_websites-using-Angular.png)
 
 <a id="Desin" />
 
