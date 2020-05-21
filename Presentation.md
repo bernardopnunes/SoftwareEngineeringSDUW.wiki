@@ -4,6 +4,7 @@
 * TeamWang
 * The Hateful Eight
 * 9-up
+* goodgood
 
 ### Class 2
 
