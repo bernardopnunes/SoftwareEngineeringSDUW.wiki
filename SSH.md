@@ -66,7 +66,7 @@ The use of the framework can greatly shorten the development cycle of large-scal
 
 Application framework is more inclined to software reuse for professional fields. With the continuous development of software industry, various systems become more complex, and the fields involved are more and more broad. If every new system is received and re developed, it will be a very long process, reducing the work efficiency. If the staff in the team write their own, due to the different working styles of each person and the different ways of writing code, the project will become disorderly, and if there is a problem in the system, it is even more difficult to maintain it again. Therefore, SSH framework can make developers write programs as consistent as possible, which can reduce the maintenance complexity caused by different working habits. 
 
-The disadvantages of the SSH framework
+## The disadvantages of the SSH framework
 1. Hibernate diadvantages:
 (1) hibernate learning cost is relatively high.
 (2) not suitable for complex SQL queries.
