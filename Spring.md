@@ -21,7 +21,7 @@ Reduce the difficulty of using Java EE API
 
 # <h2 id='6'>Interface</h2>
 ### BeanFactory
-1.The original interface of spring, the implementation class function for the original interface is relatively single            2.Beanfactory interface implements the container of the class, which is characterized in that the object is created every time the object is obtained
+1.The original interface of spring, the implementation class function for the original interface is relatively single             2.Beanfactory interface implements the container of the class, which is characterized in that the object is created every time the object is obtained
 ### ApplicationContext
 1.Every time the container starts, all objects configured in the container are created   
 2.More features available    
