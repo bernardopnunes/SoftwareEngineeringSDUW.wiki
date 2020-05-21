@@ -2,12 +2,12 @@
 1. California
 2. EDG
 
-* # [What is SpringMVC](what is SpringMVC)
-* # [Why we use SpringMVC](why we use SpringMVC)
-* # Strength of SpringMVC
-* # SpringMVC Advantages
+* [what is SpringMVC](#1)
+* [why we use SpringMVC](#2)
+* [Strength of SpringMVC](#3)
+* [SpringMVC Advantages](#4)
 
-# what is SpringMVC
+# <h2 id='1'>what is SpringMVC</h2>
 ## Spring MVC is based on the huge ecology of spring technology. With the help of MVC programming concept, it implements ## java servlet technical specifications.
 
 # why we use SpringMVC
