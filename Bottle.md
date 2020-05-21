@@ -14,6 +14,7 @@
 * <a href="#Division of work"> Division of work </a>
 
 <a id="Brief Introduction" />
+
 # Brief Introduction
 
 <br>
@@ -38,6 +39,7 @@ The Bottle framework can be roughly divided into the following parts:<br>
 <br>
 
 <a id="“Hello World” in a bottle" />
+
 # “Hello World” in a bottle
 
 ```
@@ -51,6 +53,7 @@ Run this script, visit http://localhost:8080/hello and you will see “Hello Wor
 
 
 <a id="Install" />
+
 # Install
 Because Bottle is a  micro Web framework, this framework consists of only one .py file, it does not depend on other libraries, so you can download the bottle.py file directly into the project folder.
 
@@ -81,6 +84,7 @@ then you can use it
 <br><br>
 
 <a id="Routing" />
+
 # Routing
 ### 1、Overview
 When a program receives a request, it would look for the corresponding view function according to URL, and the function could generate a  page that should be sent to the client. And besides, each differnet URL corresponds to different view functions, so that a mapping relationship exsits between them. Routing is the function that handles this kind of mapping relationship.<br><br>
@@ -209,6 +213,7 @@ The OPTIONS method is used to get the communication options supported by the des
 
 
 <a id="Templates" />
+
 # Templates
 ### 1. What is Templates
 Bottle comes with a fast, powerful and easy to learn built-in template engine called _SimpleTemplate_ or _stpl_ for short. The template system is used to render both HTML and custom values to get a string, which is then returned to the client. 
