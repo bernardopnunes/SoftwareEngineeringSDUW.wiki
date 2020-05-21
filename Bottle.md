@@ -1,6 +1,6 @@
-## Groups: 
+# Groups
 1. The beauties
-## Catalogue
+# Catalogue
 
 * <a href="#Brief Introduction"> Brief Introduction </a>
 * <a href="#“Hello World” in a bottle"> “Hello World” in a bottle </a>
