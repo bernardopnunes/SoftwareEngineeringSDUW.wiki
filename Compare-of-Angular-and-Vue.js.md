@@ -173,9 +173,7 @@ Vue has a clearer separation between directives and components. Directives are m
 
 5. Runtime Performance
 
-Vue has better performance and is much, much easier to optimize because it doesn’t use dirty checking. AngularJS becomes slow when there are a lot of watchers, because every time anything in the scope changes, all these watchers need to be re-evaluated again. Also, the digest cycle may have to run multiple times to “stabilize” if some watcher triggers another update. AngularJS users often have to resort to esoteric techniques to get around the digest cycle, and in some situations, there’s no way to optimize a scope with many watchers.
-
-Vue doesn’t suffer from this at all because it uses a transparent dependency-tracking observation system with async queueing - all changes trigger independently unless they have explicit dependency relationships.
+Vue has better performance and is much, much easier to optimize because it doesn’t use dirty checking. AngularJS becomes slow when there are a lot of watchers, because every time anything in the scope changes, all these watchers need to be re-evaluated again. Also, the digest cycle may have to run multiple times to “stabilize” if some watcher triggers another update. Vue doesn’t suffer from this because it uses a transparent dependency-tracking observation system with async queueing - all changes trigger independently unless they have explicit dependency relationships.
 
 
 6. TypeScript
@@ -193,8 +191,7 @@ Recent versions of Angular, with AOT compilation and tree-shaking, have been abl
 
 To get started with Vue, all you need is familiarity with HTML and ES5 JavaScript (i.e. plain JavaScript). With these basic skills, you can start building non-trivial applications within less than a day of reading the guide.
 
-Angular’s learning curve is much steeper. The API surface of the framework is huge and as a user you will need to familiarize yourself with a lot more concepts before getting productive. The complexity of Angular is largely due to its design goal of targeting only large, complex applications - but that does make the framework a lot more difficult for less-experienced developers to pick up.
-
+Angular’s learning curve is much steeper. The API surface of the framework is huge and as a user you will need to familiarize yourself with a lot more concepts before getting productive. 
 
 <a id="code" />
 
@@ -246,8 +243,6 @@ Angular is definitely the more stable solution out of the two due to the backing
 ### Angular is for enterprise-scale applications
 
 Angular JS is a better option for those developers who need to deal with both client side and server side modes. If one wishes to create heavy web applications with several components and complex requirements, Angular JS would be an ideal choice. One can also go with Angular JS if there is a requirement to choose the existing components in a new project.
-
-The use of TypeScript for increasing the maintainability of code, the performance score that improves as you make more complex applications, and specific ecosystem choices hint that Angular is likely to become the main instrument for long-term and heavy-investment projects where a steep learning curve is compensated for by stability and ongoing tech support.
 
 ### Vue is for light-weighted programs
 
