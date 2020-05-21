@@ -2,12 +2,12 @@ Group:Seven Dwarves
 
 # Django
 Django is an open-source framework for Web development. And the underlying code was written in Python. In 2005 July, Django was published in the permission of Berkley Software Distribution (BSD). Also, Django is aiming to develop a database-driven website in a simple, sharp, and agile way. What is important to Django is code-reuse. Many components can serve the whole frame with the form of plug. At the same time, Django has tons of powerful third-party plugs you can use. 
-![django](https://image.so.com/view?q=django%E6%A1%86%E6%9E%B6&src=tab_www&correct=django%E6%A1%86%E6%9E%B6&ancestor=list&cmsid=ca059c2f58ecae6ae734d5c4d8618cda&cmras=0&cn=0&gn=0&kn=0&crn=0&bxn=0&fsn=60&adstar=1&clw=284#id=9063f01f71e8cda146e3a5324c88d895&prevsn=0&currsn=60&ps=116&pc=59)
+![django](https://www.freebuf.com/vuls/199272.html)
 # SSH
 SSH is an integrated framework of struts+spring+hibernate, and it is a kind of framework set that will be used in most software design process now.
 This framework is based on the development of MVC, and MVC pattern has become a common pattern in modern J2EE development, and more and more developers like JSP and PHP welcome it.
 MVC pattern, Model, View, Controller.
-![ssh](https://image.so.com/view?q=SSH%E6%A1%86%E6%9E%B6%E7%9A%84logo&src=srp&correct=SSH%E6%A1%86%E6%9E%B6%E7%9A%84logo&ancestor=list&cmsid=15afd6794eee77e223f9732121bf50d6&cmras=0&cn=0&gn=0&kn=0&crn=0&bxn=0&fsn=60&adstar=0&clw=284#id=c10ae42d3dd619d5faf8f38e8a737b0f&prevsn=180&currsn=240&ps=292&pc=60)
+![ssh](https://edu.51cto.com/course/11034.html)
 # The advantages of Django
 
 ## Powerful database 
