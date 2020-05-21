@@ -213,5 +213,21 @@ Application framework is more inclined to software reuse for professional fields
 
 # Division of work
 ## The division of Seven Dwarves
+Song Zekai,Guan Hongzheng,Zhang Yaqing and Zhu Hongrui finished the work of SSH.
+Wang Ruilong,Zhao Jiale and Zhou Jingkai finished the work of Gjango.
+The following is the specific division of labor:
+Song Zekai:
+1. The business process of SSH framework
+2. Part of SSH = Struts + Spring + Hibernate:
+Struts:What is Struts,The core composition of Struts,Why use Struts
+Spring:What is Spring,The core composition of Spring,Why use Spring
+Hibernate:What is Hibernate,The core composition of Hibernate
+Guan Hongzheng:
+1. The advantages of SSH framework
+2. On page Compare Django and SSH:A comparison between the SSH framework and the Django framework
+Zhang Yaqing:
+SSH framework
+Zhu Hongrui:
+The significance of SSH framework
 
 [1]:http://docs.spring.io/spring-framework/docs/current/spring-framework-reference/html/beans.html#beans-introduction
