@@ -152,5 +152,5 @@ In general, Ember has a perfect system. You can quickly build projects and great
 * Tianhao Sun (@stickice): Compare->Disadvantage(Ember) and Compare->Advantage(Ember)
 * Jia Gao(@gaojia1999): Compare->Ember vs Angular 
 * Weize Kong(@kongkk233): Conclusion
-* Zijun Wang(@ZijunWang810)&&Jiaming Gu(@olivergu6657688): Presentation
-* Kaixun Jiang (@deep-kaixun)&&Huachen Gao(@GaoHchen)&&Lihao Sun(@sunlihao2018): Poster
+* Zijun Wang(@ZijunWang810) && Jiaming Gu(@olivergu6657688): Presentation
+* Kaixun Jiang (@deep-kaixun) && Huachen Gao(@GaoHchen) && Lihao Sun(@sunlihao2018): Poster
