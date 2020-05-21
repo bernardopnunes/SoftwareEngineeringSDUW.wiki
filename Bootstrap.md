@@ -24,7 +24,11 @@ Browser support: All major browsers support Bootstrap.
      
 Easy to get started: As long as you have basic knowledge of HTML and CSS, you can start learning Bootstrap.
 Responsive design: Bootstrap's responsive CSS can be adapted to desktops, tablets and mobile phones.
+
 It provides a concise and unified solution for developers to create interfaces.
+
 It contains powerful built-in components and is easy to customize.
+
 It also provides Web-based customization.
+
 It is open source.
