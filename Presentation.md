@@ -7,6 +7,7 @@
 * The Hateful Eight
 * 9-up
 * goodgood
+* The right light team
 
 ### Class 2
 
