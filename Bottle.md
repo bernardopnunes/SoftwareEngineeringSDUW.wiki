@@ -9,6 +9,7 @@
 * <a href="#Templates"> Templates </a>
 * <a href="#Accessing Request Data "> Accessing Request Data </a>
 * <a href="#Server"> Server </a>
+* <a href="#Pros and Cons"> Pros and Cons </a>
 * <a href="#Conclusion"> Conclusion </a>
 * <a href="#References"> References </a>
 * <a href="#Division of work"> Division of work </a>
@@ -410,7 +411,8 @@ httpserver.serve(bottle.default_app(), host='0.0.0.0', port = 80)
 ### 3. Multi-server process
 A Python process can only use one CPU, even if the server hardware has multiple CPUs, you can start multiple applications on different ports, each application uses a CPU, and then use the offload server to offload access, such as Apache mod_wsgi Nginx can be used as a front-end distribution server.
 
-<a id="Conclusion" />
+<a id="Pros and Cons" />
+
 # Pros and Cons
 ### Pros
 Bottle can be considered as a mini flask because it is more compact and concise than other micro web-framework. Bottle is suitable for inclusion in other projects or for small projects such as REST API and so on.<br>
@@ -419,6 +421,9 @@ Bottle does not depend on any external libraries. We can just download bottle.py
 In pure WSGI, the range of types you may return form your application is very limited. Applications must return an iterable yielding byte strings. You may return a string but this causes most servers to transmit your content char by char. Unicode strings are not allowed at all. This is not very practical. Bottle is much more flexible and supports a wide range of types. It even adds a Content-Length header if possible and encodes Unicode automatically, so you don’t have to.  
 ### Cons 
 One consequence of bottle minimalism is that some functions don’t exist at all. Form validation, including CRSF protection, is not supported. If you want to build web applications that support a high level of user interaction, you need to add them yourself.
+
+
+<a id="Conclusion" />
 
 # Conclusion
 Bottle is a very delicate，simple and efficient WSGI framework, which provides the basic support needed in Python web development: URL routing, request / response object encapsulation, template support, and WSGI server integration support. The whole framework has about 2000 lines of code. The core part of the framework has no other dependencies. It can run as long as there is a python environment. We can compare bottle to a mini flask because it is more compact and concise than other "micro frames". Due to its minimal footprint, bottle is ideal for inclusion in other projects or for small projects such as rapid delivery of rest APIs.
