@@ -22,11 +22,17 @@ Spring framework is a layered architecture consisting of seven defined modules. 
 Each module that makes up the spring framework can exist independently or be implemented jointly with one or more other modules. The functions of each module are as follows:
 
 **Spring Core:** the core container provides the basic functions of Spring framework. The main component of the core container is BeanFactory, which is the implementation of the factory pattern. BeanFactory uses the inversion of control (IOC) pattern to separate application configuration and dependency specifications from the actual application code.
+
 **Spring Context:** Spring Context is a configuration file that provides context information to the Spring framework. Spring Context includes enterprise services such as JNDI, EJB, email, internationalization, validation, and scheduling capabilities.
+
 **Spring AOP:** through the configuration management feature, Spring AOP module directly integrates aspect oriented programming functions into the Spring framework. Therefore, AOP can be easily enabled for any object managed by the Spring framework. The Spring AOP module provides transaction management services for objects in Spring based applications. By using Spring AOP, declarative transaction management can be integrated into the application without relying on EJB components.
+
 **Spring DAO:** the JDBC DAO abstraction layer provides a meaningful exception hierarchy to manage exception handling and error messages thrown by different database vendors. The exception hierarchy simplifies error handling and greatly reduces the amount of exception code that needs to be written, such as opening and closing connections. The JDBC oriented exceptions of Spring DAO follow the general DAO exception hierarchy.
+
 **Spring ORM:** Spring framework inserts several ORM frameworks to provide object relational tools for ORM, including JDO, Hibernate, and iBatis SQL Map. All of these follow Spring's generic transaction and DAO exception hierarchies.
+
 **Spring Web:** the Web context module is built on the application context module, providing context for web-based applications. Therefore, Spring framework supports integration with Jakarta Struts. Web module also simplifies the processing of multipart requests and binding request parameters to domain objects.
+
 **Spring MVC framework:** MVC framework is a full-featured MVC implementation for building Web applications. Through the policy interface, MVC framework becomes highly configurable, and MVC contains a large number of view technologies, including JSP, Velocity, Tiles, iText and POI.
     
 The functionality of the Spring framework can be used in any J2EE server, and most of the functionality can be applied in an unmanaged environment. The core point of Spring is to support reusable business and data access objects that are not bound to specific J2EE services. There is no doubt that such objects can be reused between different J2EE environments (Web or EJB), independent applications, and test environments.
