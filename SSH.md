@@ -3,17 +3,20 @@
 ## Groups: 
 1. 9-up
 2. Seven Dwarves
+# SSH
+
 # Overview
 * <a href="#1"> What is SSH </a>
 * <a href="#2"> The business process of SSH framework </a>
+* <a href="#6"> SSH = Struts + Spring + Hibernate </a>
 * <a href="#3"> The advantages of the SSH framework </a>
-* <a href="#4"> The significance of the SSH framework</a>
-* <a href="#5"> The disadvantages of the SSH framework </a>
-* <a href="#6"> The differences between the SSH framework and the Django framework </a>
+* <a href="#4"> The advantages of the SSH framework </a>
+* <a href="#5"> The differences between the SSH framework and the Django framework </a>
 
 <a id="1" />
 
-## SSH framework
+# SSH framework
+
 
 Official statement: SSH is an integrated framework of struts+spring+hibernate and a popular open source framework for web applications. 
 
@@ -32,10 +35,9 @@ In terms of function, the system of SSH framework can be divided into four layer
 
 <a id="2" />
 
-## The business process of SSH framework
+# The business process of SSH framework
 
 The basic business process of building the system by SSH is as follows:
-
 1. In the presentation layer, the interactive interface is firstly realized through the JSP page, which is responsible for sending the Request and receiving the Response. Then, Struts delegates the Request received by the ActionServlet to the corresponding Action according to the configuration file (struts-config.xml).
 
 2. In the business layer, the Spring IoC container that manages the service component is responsible for providing the Action with the business Model component and its collaborating object data processing (DAO) component to complete the business logic, as well as container components such as transaction processing and buffer pools to improve system performance and ensure data integrity.
@@ -46,10 +48,87 @@ Using the above development model, not only the view, controller and model are c
 In this way, no matter how the front end changes, the model layer only needs a few changes, and the changes of the database will not affect the front end, greatly improving the reusability of the system.
 Moreover, due to the small coupling degree between different layers, it is beneficial for team members to work in parallel, which greatly improves the development efficiency.
 
+<a id="6" />
+
+# SSH = Struts + Spring + Hibernate
+
+## Struts
+
+### What is Struts
+
+In terms of simplicity, Struts is the simplest of the three frameworks, which is based on MVC.
+It adopts JavaServlet/JSP technology to realize the application framework of MVC design pattern based on Java EEWeb application, which is a concrete realization of MVC or a concrete product of MVC.
+
+### The core composition of Struts
+
+The core of Struts is also the core of MVC. Struts is a concrete product of MVC.
+
+![](http://img.blog.csdn.net/20140827164310993?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvaml1cWl5dWxpYW5n/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
+
+|   Contain  |            introduce                |
+|:---------:|:--------------------------------------------|
+|Model|ActionForm is composed of Action, ActionForm and JavaBean. ActionForm is used to encapsulate the parameters of user requests into ActionForm objects, which we can understand as entities. ActionServlet is forwarded to Action, which handles user requests and returns the processing results to the interface|
+|view|This part USES JSP+ a large number of taglib, to achieve page rendering                  |
+|Controller|As the core Controller of Struts, Controller is responsible for intercepting user requests and implementing the function of handling user requests by invoking the Model|
+
+### Why use Struts
+
+First, Struts is an implementation of MVC that USES servlets and JSP tags (part of the J2EE specification) as part of the implementation.
+
+Struts inherits the features of MVC and makes corresponding changes and extensions according to the characteristics of J2EE, weakening the coupling between the business logic interface and the data interface, and making the view layer more variable
+
+In addition, struts has the function of page navigation, which makes the context of the system clearer.
+Through a configuration file, can grasp the whole system between the various parts of the connection, which has great benefits for the later maintenance.
+This is especially true when another group of developers takes over the project.
+
+## Spring
+
+### What is Spring
+
+As a J2EE application framework, Spring is a container framework for lightweight IoC(Inversion of Control) and AOP(aspectway Programming). It is a lightweight container for javabeans' life cycle management, which can be used independently or in combination with Struts and Hibernate frameworks.
+
+### The core composition of Spring
+
+The Spring framework is a layered architecture consisting of seven well-defined modules.
+The Spring modules are built on top of a core container that defines how beans are created, configured, and managed.
+
+![](https://www.ibm.com/developerworks/cn/java/wa-spring1/spring_framework.gif)
+
+|     |                           |
+|:---------:|:--------------------------------------------|
+|IoC(Inversion of Control)|Inversion of responsibility for object creation. In spring, the BeanFacotory is the core interface of the IoC container, responsible for instantiating, locating, configuring objects in the application and establishing dependencies between these objects.XmlBeanFacotory implements the BeanFactory interface, and by obtaining the XML configuration file data, it forms the application objects and the dependencies between the objects.There are three types of injection in spring, one is set injection, one is interface injection, and the other is constructor injection|
+|AOP(Aspect oriented programming)|Aspect-oriented programming, or AOP, is a programming technique that allows programmers to modularize crosscutting concerns or behaviors that crosscut typical lines of responsibility, such as logging and transaction management.The core construct of AOP is the aspect, which encapsulates the behavior that affects multiple classes into reusable modules|
+
+### Why use Spring
+
+Without Spring, Struts and Hibernate can run well, I call this mode "single log bridge", but with Spring, Struts and Hibernate can better combine together and coordinate their work.
+I call this model "sunshine avenue."
+The core ideas of Spring are IoC and AOP. Spring makes it more convenient to manage objects, greatly reduces the coupling between components, and realizes the decoupling between different layers of software.
+There are many other advantages of Spring that we won't talk about.
+
+## Hibernate
+
+### What is Hibernate
+
+Hibernate is a framework of ORM(object-relation Mapping) solution in Java language, which realizes the data persistence function.
+Hibernate can map the JOPO entities represented by the object model into the relational model structure based on SQL, which maximizes the object encapsulation of JDBC, enabling programmers to manipulate the database through object-oriented programming thinking.
+
+### The core composition of Hibernate
+
+![](https://tse1-mm.cn.bing.net/th/id/OIP.ZiO8R1HPOsW03XOlPMe_uwAAAA?pid=Api&rs=1)
+
+|   Contain  |            introduce                |
+|:---------:|:--------------------------------------------|
+|SessionFactory|The configuration object is used to create a SessionFactory object, configure Hibernate for the application in turn using the supplied configuration file, and allow the instantiation of a session object.The SessionFactory is a thread-safe object and is used by all threads of the application.The SessionFactory is a heavyweight object so it is usually created at application startup and saved for later use.Each database requires a SessionFactory object using a separate configuration file.So if you're using multiple databases you're going to create multiple SessionFactory objects.|
+|Session|A session is used for the physical connection to the database.The Session object is lightweight and is designed to require interaction with the database for each instantiation.Persistent objects are saved and retrieved through the Session object.Session objects should not be left open for long periods of time because they are not normally thread-safe, and they should be created and destroyed as needed.|
+|Transaction|Transaction object to specify the atomic unit of work, it is an option. Org. Hibernate. The Transaction interface provides Transaction management method|
+|Query|Query objects use SQL or Hibernate Query language (HQL) strings in the database to retrieve data and create objects.An instance of a query is used to link query parameters, limit the number of results returned by the query, and ultimately execute the query|
+|Criteria|The Criteria object is used to create and execute a rule query-oriented object to retrieve the object|
+|Configuration|Configuration objects are the first Hibernate objects you create in any Hibernate application, and are often created only during application initialization.It represents a configuration or properties file required for Hibernate, and the configuration object provides two basic components.Database connection: one or more configuration files supported by Hibernate.These files are hibernate.properties and hibernate.cfg.xml.Class mapping Settings: this component creates a connection between a Java class and a database table|
 
 <a id="3" />
 
-## The advantages of the SSH framework
+# The advantages of SSH framework
 
 1. A typical three-tier architecture embodies the idea of MVC(Model, View and Controller), which can relieve developers of the burden and effort of re-establishing solutions to complex problems, facilitate agile development of new requirements, and reduce the development time cost
 
@@ -61,27 +140,15 @@ Moreover, due to the small coupling degree between different layers, it is benef
 
 <a id="4" />
 
-## The significance of the SSH framework
+# The significance of SSH framework
 
 The use of the framework can greatly shorten the development cycle of large-scale systems and improve the development quality. For traditional Java programming, comparing the object-oriented technology based on the class library, the framework has sealed these codes for us. In the development process, as long as we can call these already written classes or interfaces to implement the methods, or rewrite the methods to make them Our work services can save our development cycle. Make the work more efficient and orderly.
 
 Application framework is more inclined to software reuse for professional fields. With the continuous development of software industry, various systems become more complex, and the fields involved are more and more broad. If every new system is received and re developed, it will be a very long process, reducing the work efficiency. If the staff in the team write their own, due to the different working styles of each person and the different ways of writing code, the project will become disorderly, and if there is a problem in the system, it is even more difficult to maintain it again. Therefore, SSH framework can make developers write programs as consistent as possible, which can reduce the maintenance complexity caused by different working habits. 
 
 <a id="5" />
-## The disadvantages of the SSH framework
-1. Hibernate diadvantages:
-(1) hibernate learning cost is relatively high.
-(2) not suitable for complex SQL queries.
-(3) it is not suitable for batch data operation.
-2. The spring disadvantages:
-There is a lot of code to write in JSP, the controller is too flexible, and it lacks a common controller.
-3. The Struts disadvantages:
-(1) dividing the control layer in MVC into three parts not only makes the structure clearer, but also increases the complexity of the system
-(2) it is inconvenient to use ActionForms for unit testing
-(3) it is too dependent on servlets. Struts must rely on httprequest and HttpResponse objects when handling action.
-<a id="6" />
 
-## The differences between the SSH framework and the Django framework
+# The differences between SSH framework and Django framework
 
   The SSH framework uses the MVC design pattern, and the Django framework uses the MVT design pattern.But MVT is yet another design pattern similar to MVC. It is also used for implementing web interfaces and applications but in contrast to MVC, the controller part is taken care for us by the framework itself.
 
