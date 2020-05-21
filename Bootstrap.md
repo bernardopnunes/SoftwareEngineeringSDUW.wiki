@@ -16,6 +16,9 @@ On January 31, 2012, Bootstrap 2 was released, which added built-in support for 
 
 The next major version, Bootstrap 3, was released on August 19, 2013. It redesigned components to use flat design, and a mobile first approach.
 
+## Bootstrap 4
+Mark Otto announced Bootstrap 4 on October 29, 2014. The first alpha version of Bootstrap 4 was released on August 19, 2015. The first beta version was released on 10 August 2017. And was finalized on January 18, 2018.
+
 # Contribution
 
 Bootstrap is compatible with the latest versions of Google Chrome, Firefox, Internet Explorer, Opera, and Safari, although some browsers do not support all operating systems.
