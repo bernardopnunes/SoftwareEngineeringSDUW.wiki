@@ -50,9 +50,14 @@ Template issues: django's templates allow for a complete separation of code and 
 ### Interview
 TurboGears is a great Web site development framework for the Python programming language. It is made up of a number of subprojects that help us bring together many important components to provide an integrated Web development framework for front-end to back-end Web development.
 ### Advantage
-
+1. Rapid development
+2. ROR mode
+3. Have certain time accumulation and corresponding development tools and modules
+4. Support Ajax, I18N
+5. Less development work
+6. Python language, fast installation and layout
 ### DisAdvantage
-
+TurboGears is made up of multiple projects, using multiple licenses. SQLObject (ORM tool) is protected with the LGPL (Lesser General Public License), which means that any direct modifications to SQLObject need to be contributed back to the project. This license does not require applications that use it to be open source. However, some companies will ban lgpl-protected software.
 ***
 ## Compare
 Django and TurboGears are MVC style frameworks that developers can use to quickly develop Web sites in the Python language. To choose the technology that best suits your needs, consider the following differences:
