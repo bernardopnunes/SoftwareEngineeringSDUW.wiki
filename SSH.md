@@ -96,6 +96,7 @@ The Spring modules are built on top of a core container that defines how beans a
 
 |     |                           |
 |:---------:|:--------------------------------------------|
+|Spring Core Container|this is the base module of Spring and provides spring containers (BeanFactory and ApplicationContext)[1]|
 |IoC(Inversion of Control)|Inversion of responsibility for object creation. In spring, the BeanFacotory is the core interface of the IoC container, responsible for instantiating, locating, configuring objects in the application and establishing dependencies between these objects.XmlBeanFacotory implements the BeanFactory interface, and by obtaining the XML configuration file data, it forms the application objects and the dependencies between the objects.There are three types of injection in spring, one is set injection, one is interface injection, and the other is constructor injection|
 |AOP(Aspect oriented programming)|Aspect-oriented programming, or AOP, is a programming technique that allows programmers to modularize crosscutting concerns or behaviors that crosscut typical lines of responsibility, such as logging and transaction management.The core construct of AOP is the aspect, which encapsulates the behavior that affects multiple classes into reusable modules|
 
@@ -179,3 +180,5 @@ Application framework is more inclined to software reuse for professional fields
   The SSH framework uses the MVC design pattern, and the Django framework uses the MVT design pattern.But MVT is yet another design pattern similar to MVC. It is also used for implementing web interfaces and applications but in contrast to MVC, the controller part is taken care for us by the framework itself.
 
   Django's Model layer comes with a powerful database access component, the ORM component, which eliminates the need for developers to learn other database access technologies.But SSH requires a high level of familiarity with database statements.
+
+[1]:http://docs.spring.io/spring-framework/docs/current/spring-framework-reference/html/beans.html#beans-introduction
