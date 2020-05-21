@@ -189,8 +189,8 @@ body, input[type="text"], button {
 
 ## Division of Work
 
-Jia Gao(@gaojia1999): Overview  
-Xiaonan Zhao(@voidzx123): Design->MVC model and Design->Two-way binding and Design->Dependency injection  
-Lihao Sun(@sunlihao2018): Design->Modular design  
-Huachen Gao(@GaoHchen): “Why we choose Angular”->Connection with HTML  
-Weize Kong(@kongkk233): “Why we choose Angular”->Process  
+* Jia Gao(@gaojia1999): Overview  
+* Xiaonan Zhao(@voidzx123): Design->MVC model and Design->Two-way binding and Design->Dependency injection  
+* Lihao Sun(@sunlihao2018): Design->Modular design  
+* Huachen Gao(@GaoHchen): “Why we choose Angular”->Connection with HTML  
+* Weize Kong(@kongkk233): “Why we choose Angular”->Process
