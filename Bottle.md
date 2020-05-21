@@ -4,7 +4,7 @@
 # Brief Introduction
 
 (y)<br>
-Bottle is a fast, simple and lightweight WSGI micro web-framework for Python. It is distributed as a single file module and has no dependencies other than the Python Standard Library.<p>
+The bottle is a fast, simple, and lightweight WSGI micro web-framework for Python. It is distributed as a single file module and has no dependencies other than the Python Standard Library.<p>
 The Bottle framework can be roughly divided into the following parts:<br>
 ### 1、Routing: <br>
 * handle different requests with some designated functions;<br>
@@ -17,7 +17,7 @@ The Bottle framework can be roughly divided into the following parts:<br>
 
 ### 3、Utilities:
 * have some components to provide information related to processing requests, which could help to access data conveniently
-* files, cookies, headers and other HTTP-related metadata
+* files, cookies, headers, and other HTTP-related metadata
 
 ### 4、Server:
 * support multiple WSGI-based default services by a built-in HTTP development server
@@ -48,7 +48,7 @@ $ sudo pip install bottle              # recommended
 $ sudo easy_install bottle             # alternative without pip
 $ sudo apt-get install python-bottle   # works for debian, ubuntu, ...
 ```
-In addition, if you need a python2.5 or newer include to run the bottle application if you don't have the root user's permission to install the package, it is recommended that you use virtualenv. I prefer to use virtualenvwrapper, which can be viewed as an enhanced version of virtualenv.
+Also, if you need a python2.5 or newer include running the bottle application if you don't have the root user's permission to install the package, it is recommended that you use virtualenv. I prefer to use virtualenvwrapper, which can be viewed as an enhanced version of virtualenv.
 
 #### windows:
 Unfortunately, my computer system is Windows, so I just call my cmd and use the pip: 
@@ -61,4 +61,3 @@ from bottle import Bottle
 ```
 then you can use it ~
 ## Request Routing:
-
