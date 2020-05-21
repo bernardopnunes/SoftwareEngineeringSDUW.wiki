@@ -19,6 +19,7 @@ Vue.js is grouped under "Javascript UI Libraries".
 ### Pros of Vue.js
 
 (1) Two-way data binding
+
 This is the so-called responsive data binding. Responsive here is not a responsive layout in @media Query, but it means that vue.js will automatically respond to changes in certain data on the page.
 
 In other words, vue.js will automatically respond to changes in data, and modify all data and view content bound together according to the binding relationship pre-written by the user in the code. And this binding relationship is declared by the v-model attribute of the input tag, so you may also see someone else roughly calling vue.js as a template engine for declarative rendering.
