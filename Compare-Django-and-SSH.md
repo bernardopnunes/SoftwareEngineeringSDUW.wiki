@@ -121,7 +121,6 @@ There is a lot of code to write in JSP, the controller is too flexible, and it l
 
 3. It is not suitable for batch operation of data (add, delete, look and change for a single object).
 
-## Summary of the disadvantages of SSH framework
 
 
 # A comparison between the SSH framework and the Django framework
