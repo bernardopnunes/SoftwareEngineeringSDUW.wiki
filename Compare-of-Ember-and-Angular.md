@@ -14,6 +14,15 @@ Group Members:
 9. Yangbohan Miao(@S1mp13)
 10. Tianhao Sun (@stickice)
 ```
+# Guide
+* <a href="#Quick Introductions"> Quick Introductions </a>
+* <a href="#Comparison"> Comparison </a>
+* <a href="#Conclusion"> Conclusion</a>
+* <a href="#References"> References</a>
+
+
+<a id="Quick Introductions"/>
+
 
 # 1.Quick Introductions
 ## Ember
@@ -38,6 +47,8 @@ Angular.js is a JS framework created by Google, which can be used to extend HTML
 |Test Driven Development|Angularjs has taken this as the goal from the beginning. Applications developed using Angular can easily perform unit testing and end-to-end testing, which solves the defect that traditional js code is difficult to test and maintain|
 
 ![Angular](http://static.open-open.com/news/uploadImg/20151209/20151209141235_284.jpg)
+
+<a id="Comparison"/>
 # 2.Comparison
 ## Ember
 ### Advantage
@@ -124,10 +135,11 @@ Angular.js makes me feel like writing a web application that really supports all
 In fact, angular.js does not use its own objects or rewrite JS methods. When you use angular.js, you use pure JS, and many of the concepts implemented by angular.js will directly enter the next version of JavaScript.
 Learning angular.js means learning future JavaScript and learning Ember.js , you just learned the unique concept of Ember.
 
+<a id="Conclusion"/>
 # Conclusion
 In general, Ember has a perfect system. You can quickly build projects and greatly improve development efficiency. However, it has many constraints, can't be transformed freely and has poor expansibility. Angular is very free and can be expanded at will, but its use is complex and requires developers' own excellent level. Although it is supported by Google, its formality is not as good as that of Ember.
 
-<a id="reference" />
+<a id="References" />
 
 # References
 
