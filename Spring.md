@@ -19,10 +19,10 @@ Convenient integration of various excellent frameworks
 Reduce the difficulty of using Java EE API
 
 # <h2 id='3'>Element in Spring</h2>
-bean:use this element to describe the objects that need to be managed by the spring container
-name:name the managed object, getBean ("name value") when getting the object
-class:the full class name of the managed object
-id:as like as two peas name attribute, the name is not repeatable, and no special characters can be used
+**bean**:use this element to describe the objects that need to be managed by the spring container
+**name**:name the managed object, getBean ("name value") when getting the object
+**class**:the full class name of the managed object
+**id**:as like as two peas name attribute, the name is not repeatable, and no special characters can be used
 
 # <h2 id='4'>Three ways to create spring objects</h2>
 1.Empty parameter
