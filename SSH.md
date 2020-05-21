@@ -11,6 +11,7 @@
 * <a href="#6"> SSH = Struts + Spring + Hibernate </a>
 * <a href="#3"> The advantages of the SSH framework </a>
 * <a href="#4"> The significance of the SSH framework </a>
+* <a href="#5"> References </a>
 
 <a id="1" />
 
@@ -180,7 +181,12 @@ The use of the framework can greatly shorten the development cycle of large-scal
 
 Application framework is more inclined to software reuse for professional fields. With the continuous development of software industry, various systems become more complex, and the fields involved are more and more broad. If every new system is received and re developed, it will be a very long process, reducing the work efficiency. If the staff in the team write their own, due to the different working styles of each person and the different ways of writing code, the project will become disorderly, and if there is a problem in the system, it is even more difficult to maintain it again. Therefore, SSH framework can make developers write programs as consistent as possible, which can reduce the maintenance complexity caused by different working habits. 
 
+<a id="5" />
 
+# References
 
+1. https://www.cnblogs.com/xiaobaizhiqian/p/7616453.html
+2. https://www.codejava.net/frameworks/struts/introduction-to-struts-2-framework#WhatisStruts
+3. https://www.techopedia.com/definition/3984/struts-framework
 
 [1]:http://docs.spring.io/spring-framework/docs/current/spring-framework-reference/html/beans.html#beans-introduction
