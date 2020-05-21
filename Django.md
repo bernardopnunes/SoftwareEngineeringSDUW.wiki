@@ -16,7 +16,6 @@
 * <a href="#Version_better"> Which Django version is better </a>
 * <a href="#Hello"> "Hello World" in Django </a>
 * <a href="#Forms"> Django forms </a>
-* <a href="#version> Version </a>
 * <a href="#reference"> Reference</a>
 
 <a id="Whatis" />
