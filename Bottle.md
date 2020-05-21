@@ -342,6 +342,27 @@ def do_upload():
     return 'OK'
 ```
 
+# Server:
+Bottle has a built-in HTTP development server, and supports paste, fapws3, bjoern, Google App Engine, Cherrypy or any other WSGI HTTP server.
+### 1. Deployment
+Bottle runs on the built-in wsgiref WSGIServer by default. This threadless server is no better for development, but it is not the best choice for growing applications or for actual deployment.
+###2. Multi-threaded server
+The fastest way to improve efficiency is to deploy the application to a multi-threaded server or a server similar to Asynchronous WSGI, such as paste or cherrypy, and tell Bottle to start with these servers instead of its own built-in server.
+```
+bottle.run(server='paste')
+```
+Bottle supports many servers, such as the ones listed below:
+
+It can be seen that the web server that bottle adapts is very rich. The working mode is also very comprehensive, there are multi-threaded (such as paste), multi-process mode (such as gunicorn), and coroutine-based (such as gevent). The specific choice of web server depends on the characteristics of the application, such as CPU bound or IO bound.
+
+The full server name can be obtained using the server_names variable, and you can manually start the bottle using your server:
+```
+from paste import httpserver
+httpserver.serve(bottle.default_app(), host='0.0.0.0', port = 80)
+```
+###3.Multi-server process
+A Python process can only use one CPU, even if the server hardware has multiple CPUs, you can start multiple applications on different ports, each application uses a CPU, and then use the offload server to offload access, such as Apache mod_wsgi Nginx can be used as a front-end distribution server.
+
 # Conclusion
 Bottle is a very delicate，simple and efficient WSGI framework, which provides the basic support needed in Python web development: URL routing, request / response object encapsulation, template support, and WSGI server integration support. The whole framework has about 2000 lines of code. The core part of the framework has no other dependencies. It can run as long as there is a python environment. We can compare bottle to a mini flask because it is more compact and concise than other "micro frames". Due to its minimal footprint, bottle is ideal for inclusion in other projects or for small projects such as rapid delivery of rest APIs.
 
