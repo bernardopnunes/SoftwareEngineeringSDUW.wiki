@@ -13,6 +13,7 @@
 * <a href="#References"> References </a>
 * <a href="#Division of work"> Division of work </a>
 
+<a id="Brief Introduction" />
 # Brief Introduction
 
 <br>
@@ -36,6 +37,7 @@ The Bottle framework can be roughly divided into the following parts:<br>
 * support multiple WSGI-based default services by a built-in HTTP development server
 <br>
 
+<a id="“Hello World” in a bottle" />
 # “Hello World” in a bottle
 
 ```
@@ -48,7 +50,7 @@ run(host='localhost', port=8080)
 Run this script, visit http://localhost:8080/hello and you will see “Hello World!” <br><br>
 
 
-
+<a id="Install" />
 # Install
 Because Bottle is a  micro Web framework, this framework consists of only one .py file, it does not depend on other libraries, so you can download the bottle.py file directly into the project folder.
 
@@ -78,7 +80,7 @@ from bottle import Bottle
 then you can use it 
 <br><br>
 
-
+<a id="Routing" />
 # Routing
 ### 1、Overview
 When a program receives a request, it would look for the corresponding view function according to URL, and the function could generate a  page that should be sent to the client. And besides, each differnet URL corresponds to different view functions, so that a mapping relationship exsits between them. Routing is the function that handles this kind of mapping relationship.<br><br>
@@ -206,7 +208,7 @@ The DELETE request method is used to delete the specified resource.
 The OPTIONS method is used to get the communication options supported by the destination resource.<br><br>
 
 
-
+<a id="Templates" />
 # Templates
 ### 1. What is Templates
 Bottle comes with a fast, powerful and easy to learn built-in template engine called _SimpleTemplate_ or _stpl_ for short. The template system is used to render both HTML and custom values to get a string, which is then returned to the client. 
@@ -314,7 +316,7 @@ For example:
 Templates are caching in memory after compilation. Modifications made to the template files will have no affect until you clear the template cache. Call bottle.TEMPLATES.clear()
 to do so. Caching is disabled in debug mode.
 
-
+<a id="Accessing Request Data" />
 # Accessing Request Data 
 Cookies, HTTP headers, HTML < form > Fields and other request data can be obtained through the global request object, which saves the current request data at any time. As long as it is accessed in a routing callback function, it can even work in a multi-threaded environment.
 ### 1、HTTP  Header
@@ -365,7 +367,7 @@ def do_upload():
     upload.save(save_path) # appends upload.filename automatically
     return 'OK'
 ```
-
+<a id="Server" />
 # Server
 Bottle has a built-in HTTP development server, and supports paste, fapws3, bjoern, Google App Engine, Cherrypy or any other WSGI HTTP server.
 ### 1. Deployment
@@ -384,9 +386,6 @@ Bottle supports many servers, such as the ones listed below:
 |gae|http://code.google.com/appengine/docs/python/overview.html|Google App Engine deployment|
 |wsgiref|http://docs.python.org/library/wsgiref.html|The default is a single-threaded server|
 |cherrypy|http://www.cherrypy.org/|Multi-threaded server|
-|paste|http://pythonpaste.org/|Multi-threaded, stable, tried and tested|
-|gunicorn|http://pypi.python.org/pypi/gunicorn|Pre-forked, partly written in C|
-|gevent|http://www.gevent.org/|Asynchronous (greenlets)|
 
 It can be seen that the web server that bottle adapts is very rich. The working mode is also very comprehensive, there are multi-threaded (such as paste), multi-process mode (such as gunicorn), and coroutine-based (such as gevent). The specific choice of web server depends on the characteristics of the application, such as CPU bound or IO bound.
 
@@ -398,10 +397,11 @@ httpserver.serve(bottle.default_app(), host='0.0.0.0', port = 80)
 ### 3. Multi-server process
 A Python process can only use one CPU, even if the server hardware has multiple CPUs, you can start multiple applications on different ports, each application uses a CPU, and then use the offload server to offload access, such as Apache mod_wsgi Nginx can be used as a front-end distribution server.
 
+<a id="Conclusion" />
 # Conclusion
 Bottle is a very delicate，simple and efficient WSGI framework, which provides the basic support needed in Python web development: URL routing, request / response object encapsulation, template support, and WSGI server integration support. The whole framework has about 2000 lines of code. The core part of the framework has no other dependencies. It can run as long as there is a python environment. We can compare bottle to a mini flask because it is more compact and concise than other "micro frames". Due to its minimal footprint, bottle is ideal for inclusion in other projects or for small projects such as rapid delivery of rest APIs.
 
-
+<a id="References" />
 # References
 
 https://blog.csdn.net/happyteafriends/article/details/42552093
