@@ -29,5 +29,5 @@ Spring web MVC is a lightweight web framework based on Java that implements the 
 7. Powerful data validation, format and binding mechanism;
 8. The mock object provided by spring can be used for simple unit test of web layer;
 9. The support of localization and theme resolution makes it easier for us to switch between internationalization and theme.
-10. Powerful JSP tag library makes JSP writing easier.
+10. Powerful JSP tag library makes JSP writing easier.<br>
 ……………… For example, restful style support, simple file upload, contractual programming support with convention greater than configuration, zero configuration support based on annotation, etc.
