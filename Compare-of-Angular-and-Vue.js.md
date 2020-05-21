@@ -6,7 +6,7 @@
 * <a href="#vs"> Comparison </a>
 * <a href="#code"> Analysis of Usage and Code </a>
 * <a href="#sum"> Summary </a>
-
+* <a href="#reference"> References </a>
 
 <a id="angular" />
 
@@ -27,3 +27,6 @@
 <a id="sum" />
 
 ## Summary
+
+<a id="reference" />
+## References
