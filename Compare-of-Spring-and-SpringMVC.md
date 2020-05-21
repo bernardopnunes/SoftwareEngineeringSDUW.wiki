@@ -64,3 +64,6 @@ Spring is the container framework of IOC and AOP. SpringMVC is a web framework a
 Spring is like an engine,and Spring MVC is an MVC framework based on Spring.Spring's two core AOP and IOC can be used independently for any application, including integration with MVC frameworks such as struts and ORM frameworks such as hibernate. At present, many companies use spring + struts (2) + Hibernate as their so-called lightweight development. Spring MVC is an MVC framework. Spring MVC annotation type development is more convenient than struts 2, and can directly replace the above struts (of course, as a very mature MVC, the function of struts is better than spring, but spring MVC is enough). Of course, the execution efficiency of spring MVC is higher than that of struts, because the value stack of struts affects the efficiency.
 
 <h1 id="7">References</h1>
+[https://www.cnblogs.com/rainbow70626/p/9784938.html](https://www.cnblogs.com/rainbow70626/p/9784938.html)
+[https://blog.csdn.net/qq_35251019/article/details/74963347](https://blog.csdn.net/qq_35251019/article/details/74963347)
+[https://www.cnblogs.com/hafiz/p/5875740.html](https://www.cnblogs.com/hafiz/p/5875740.html)
