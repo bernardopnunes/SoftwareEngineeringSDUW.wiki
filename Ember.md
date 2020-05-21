@@ -235,8 +235,8 @@ https://www.w3cschool.cn/emberjs/emberjs_overview.html
 
 ### Group: dsNo1
 
-* Zijun Wang(@ZijunWang810): history and overview 
-* Yangbohan Miao(@S1mp13): design philosophy 
-* Jiaming Gu(@olivergu6657688): core concepts->components  
-* Tianhao Sun (@stickice): core concepts->Routing and core concepts->Services  
-* Kaixun Jiang (@deep-kaixun): core concepts->Ember Data and future development  
+* Zijun Wang(@ZijunWang810): HISTORY and OVERVIEW 
+* Yangbohan Miao(@S1mp13): DESIGN PHILOSOPHY 
+* Jiaming Gu(@olivergu6657688): CORE CONCEPTS->Components  
+* Tianhao Sun (@stickice): CORE CONCEPTS->Routing and CORE CONCEPTS->Services  
+* Kaixun Jiang (@deep-kaixun): CORE CONCEPTS->Ember Data and FUTURE DEVELOPMENT 
