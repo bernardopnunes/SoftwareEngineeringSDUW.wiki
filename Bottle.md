@@ -85,7 +85,7 @@ def counter():
    count=int(request.COOKIES.get(‘counter’,’0’))
    count+=1
    response.set_cookie(‘counter’,str(count))
-   return ‘You visited this page {} times’.format(count)
+   return 'You visited this page %d times' % count
 ```
 
 ### FILE UPLOADS
