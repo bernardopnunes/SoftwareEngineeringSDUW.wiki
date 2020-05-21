@@ -6,6 +6,7 @@
 <br>
 The bottle is a fast, simple, and lightweight WSGI micro web-framework for Python. It is distributed as a single file module and has no dependencies other than the Python Standard Library.<p>
 The Bottle framework can be roughly divided into the following parts:<br>
+
 ### 1、Routing: <br>
 * handle different requests with some designated functions;<br>
 * support for clean and dynamic URLs;<br>
@@ -32,7 +33,7 @@ def index(name='World'):
     return '<b>Hello %s!</b>' % name
 run(host='localhost', port=8080)
 ```
-Run this script, visit http://localhost:8080/hello and you will see “Hello World!” 
+Run this script, visit http://localhost:8080/hello and you will see “Hello World!” <br><br>
 
 
 
@@ -63,7 +64,7 @@ Now you just add it to your .py file
 from bottle import Bottle
 ```
 then you can use it 
-
+<br><br>
 
 
 # Routing
@@ -90,10 +91,11 @@ The code above is static routing. If you run it, then you can visit http://127.0
 And if you want to quit it, just hit ctrl-c;
 
 The route() decorator associates a URL address with a callback function(index()), each time you request a URL, the corresponding callback function will run a few, and the return value of the callback function will be sent to the browser, so you can add as many routers as you want in your application via the route() function.
+<br>
 
 
+### 3、Dynamic Routes
 
-###3、 Dynamic Routes
 
 In the last kind of the routing, we present a very simple web application with a single route. However, it is very unconvenient that an application just links with one route, actually we can bind more than one route to a single callback, and we can access them through keyword argurment by adding wildcards to URLs. <br>
 Here is a simple example transformed from "Hello World":<br>
@@ -142,7 +144,7 @@ def server_static(path):
     return static_file(path, root='/path/to/your/static/files')
 ```
 
-### 5、HTTP REQUEST METHODS
+### 5、HTTP Request methods
 
 The HTTP protocol defines several request methods for different tasks to indicate the action to be performed on the given resource.
 
@@ -193,56 +195,6 @@ The OPTIONS method is used to get the communication options supported by the des
 
 
 
-## Accessing Request Data 
-Cookies, HTTP headers, HTML < form > Fields and other request data can be obtained through the global request object, which saves the current request data at any time. As long as it is accessed in a routing callback function, it can even work in a multi-threaded environment.
-### HTTP  Header
-All HTTP headers sent by clients (such as referer, agent or accept language) are saved in a WSGIHeaderDict, which can be accessed through BaseRequest.headers  property to get. WSGIHeaderDict is dictionary based and its keys are not case sensitive:
-```
-from bottle import route,request
-@route(‘js_ajax’)
-def is_ajax():
-   if request.header.get(‘X-Requested-With’)==’XMLHttpRequest’:
-      return ‘This is an AJAX request’
-   else:
-      return ‘This is a normal request’
-``````
-
-### Cookies
-Cookies are small pieces of text stored in the client browser, and each request will return them to the server. They can be used to store some state information of multiple requests (HTTP itself is stateless), but they cannot be used to store security related things. They are easily tampered with by the client.
-All cookies sent back by clients can be sent through BaseRequest.cookies   to get. The following example shows a simple cookie based traffic counter:
-```
-from bottle import route,request,response
-@route(‘/counter’)
-def counter():
-   count=int(request.COOKIES.get(‘counter’,’0’))
-   count+=1
-   response.set_cookie(‘counter’,str(count))
-   return 'You visited this page %d times' % count
-```
-
-### FILE UPLOADS
-To support file uploads, we have to change the <form> tag a bit. First, we tell the browser to encode the form data in a different way by adding an enctype="multipart/form-data" attribute to the <form> tag. Then, we add <input type="file" /> tags to allow the user to select a file. Here is an example:
-```
-<form action="/upload" method="post" enctype="multipart/form-data">
-  Category:      <input type="text" name="category" />
-  Select a file: <input type="file" name="upload" />
-  <input type="submit" value="Start upload" />
-</form>
-```
-Bottle stores file uploads in BaseRequest.files as FileUpload instances, along with some metadata about the upload. Let us assume you just want to save the file to disk:
-```
-@route('/upload', method='POST')
-def do_upload():
-    category   = request.forms.get('category')
-    upload     = request.files.get('upload')
-    name, ext = os.path.splitext(upload.filename)
-    if ext not in ('.png','.jpg','.jpeg'):
-        return 'File extension not allowed.'
-
-    save_path = get_save_path_for_category(category)
-    upload.save(save_path) # appends upload.filename automatically
-    return 'OK'
-```
 # Templates:
 ### 1. What is Templates?
 Bottle comes with a fast, powerful and easy to learn built-in template engine called _SimpleTemplate_ or _stpl_ for short. The template system is used to render both HTML and custom values to get a string, which is then returned to the client. 
@@ -315,6 +267,59 @@ Page Content
 Check whether the current variable has been defined, true defined, false undefined.
 #### (4)get(name, default=None)
 Gets the value of a variable. If it does not exist, set it the default value.
+
+
+
+## Accessing Request Data 
+Cookies, HTTP headers, HTML < form > Fields and other request data can be obtained through the global request object, which saves the current request data at any time. As long as it is accessed in a routing callback function, it can even work in a multi-threaded environment.
+### 1、HTTP  Header
+All HTTP headers sent by clients (such as referer, agent or accept language) are saved in a WSGIHeaderDict, which can be accessed through BaseRequest.headers  property to get. WSGIHeaderDict is dictionary based and its keys are not case sensitive:
+```
+from bottle import route,request
+@route(‘js_ajax’)
+def is_ajax():
+   if request.header.get(‘X-Requested-With’)==’XMLHttpRequest’:
+      return ‘This is an AJAX request’
+   else:
+      return ‘This is a normal request’
+``````
+
+### 2、Cookies
+Cookies are small pieces of text stored in the client browser, and each request will return them to the server. They can be used to store some state information of multiple requests (HTTP itself is stateless), but they cannot be used to store security related things. They are easily tampered with by the client.
+All cookies sent back by clients can be sent through BaseRequest.cookies   to get. The following example shows a simple cookie based traffic counter:
+```
+from bottle import route,request,response
+@route(‘/counter’)
+def counter():
+   count=int(request.COOKIES.get(‘counter’,’0’))
+   count+=1
+   response.set_cookie(‘counter’,str(count))
+   return 'You visited this page %d times' % count
+```
+
+### 3、File uploads
+To support file uploads, we have to change the <form> tag a bit. First, we tell the browser to encode the form data in a different way by adding an enctype="multipart/form-data" attribute to the <form> tag. Then, we add <input type="file" /> tags to allow the user to select a file. Here is an example:
+```
+<form action="/upload" method="post" enctype="multipart/form-data">
+  Category:      <input type="text" name="category" />
+  Select a file: <input type="file" name="upload" />
+  <input type="submit" value="Start upload" />
+</form>
+```
+Bottle stores file uploads in BaseRequest.files as FileUpload instances, along with some metadata about the upload. Let us assume you just want to save the file to disk:
+```
+@route('/upload', method='POST')
+def do_upload():
+    category   = request.forms.get('category')
+    upload     = request.files.get('upload')
+    name, ext = os.path.splitext(upload.filename)
+    if ext not in ('.png','.jpg','.jpeg'):
+        return 'File extension not allowed.'
+
+    save_path = get_save_path_for_category(category)
+    upload.save(save_path) # appends upload.filename automatically
+    return 'OK'
+```
 
 # Conclusion
 Bottle is a very delicate，simple and efficient WSGI framework, which provides the basic support needed in Python web development: URL routing, request / response object encapsulation, template support, and WSGI server integration support. The whole framework has about 2000 lines of code. The core part of the framework has no other dependencies. It can run as long as there is a python environment. We can compare bottle to a mini flask because it is more compact and concise than other "micro frames". Due to its minimal footprint, bottle is ideal for inclusion in other projects or for small projects such as rapid delivery of rest APIs.
