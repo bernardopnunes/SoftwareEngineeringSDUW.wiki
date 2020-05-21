@@ -38,6 +38,23 @@ Among them, WAC is the ApplicationContext created by disptcherservlet, while par
 
 ***
 
+3. Configuration of Spring container and SpringMVC container
+* Configuration of Spring container
+The spring root container is responsible for the registration of all other non controller beans:
+>     <context:component-scan base-package="cn.edu.tju.rico">
+>     <context:exclude-filter type="annotation" expression="org.springframework.stereotype.Controller" />
+>     </context:component-scan>
+
+* Configuration of SpringMVC container
+SpringMVC is only responsible for the registration of controller related beans, where @controlleradvise is used to enhance the controller, and is often used to implement global exception handling classes:
+>    <context:component-scan base-package="cn.edu.tju.rico"
+>        use-default-filters="false">
+>        <context:include-filter type="annotation"
+>            expression="org.springframework.stereotype.Controller" />
+>        <context:include-filter type="annotation"
+>            expression="org.springframework.web.bind.annotation.ControllerAdvice" />
+>    </context:component-scan>
+
 
 <h1 id="6">Summary</h1>
 
