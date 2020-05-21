@@ -5,6 +5,7 @@
 * [Advantage of Spring](#2)
 * [Element in Spring](#3)
 * [Three ways to create spring objects](#4)
+* [Design pattern](#5)
 
 # <h2 id='1'>What is Spring</h2>
 Spring is an open source framework. Spring is a lightweight java development framework that emerged in 2003. It is derived from some concepts and prototypes that rod Johnson elaborated in his book expert one on one J2EE development and design. It is created to solve the complexity of enterprise application development. One of the main advantages of the framework is its layered architecture, which allows users to choose which component to use, and provides an integrated framework for J2EE application development. Spring uses basic JavaBeans to do things that were previously only possible with EJBs. However, spring's use is not limited to server-side development. Any Java application can benefit from spring in terms of simplicity, testability, and loose coupling. The core of spring is inversion of control (IOC) and aspect oriented (AOP). In short, spring is a layered Java Se / EE full stack (one-stop) lightweight open source framework.
@@ -40,3 +41,9 @@ id:as like as two peas name attribute, the name is not repeatable, and no specia
 <bean name="user2" factory-bean="userFactory" factory-method="createUser"></bean>
 <bean name=“userFactory” class=“cn.itcats.UserFactory”></bean>
 ```
+# <h2 id='5'>Design pattern</h2>
+1.Factory mode: Beanfactory is the embodiment of simple factory mode, which is used to create instances of objects
+2.Singleton mode: Bean defaults to singleton mode
+3.Proxy mode: Spring's AOP function uses JDK's dynamic proxy and CGLIB bytecode generation technology
+4.Template method: used to solve the problem of code duplication. For example. Resttemplate, Jmstemtemplate, Jpatemplate
+5.Observer pattern: define an object key as a one to many dependency. When the state of an object changes, all objects that depend on it will be notified to be braked and updated, such as the implementation of listener in Spring -- Applicationlistener
