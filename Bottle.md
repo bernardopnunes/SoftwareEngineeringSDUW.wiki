@@ -60,6 +60,41 @@ Now you just add it to your .py file
 from bottle import Bottle
 ```
 then you can use it ~
+# Routing
+### 1、Static Route
+Static routing is as simple as the path part of the URL (minus the hostname and get parameter parts) matching the routing rule exactly.
+```
+from bottle import Bottle
+app = Bottle()
+@app.route("/route/test")
+def index():
+    return "hello world !"
+app.run(host="127.0.0.1", port=8000, reloader=True, debug=True)
+```
+The code above is static routing. If you run it, then you can visit http://127.0.0.1:8000/route/test to see hello world!
+And if you want to quit it, just hit ctrl-c;
+
+The route() decorator associates a URL address with a callback function(index()), each time you request a URL, the corresponding callback function will run a few, and the return value of the callback function will be sent to the browser, so you can add as many routers as you want in your application via the route() function.
+### 4、Routing static files
+To develop the WEB, you need to involve related static resources, such as CSS, JS, images, fonts, and so on.
+There's a corresponding function `static_file()` used to provide static file services. 
+```
+static_file(filename,root=images_path)
+```
+
+Set the static resource access route, to set the route. Then call the bottle static file() method, the program will follow this route to find the relevant file and display it in the browser.
+```
+images_path = './images'
+@app.route('/images/<filename:re:.*\.jpg>')
+def server_static(filename):
+    return static_file(filename, root=images_path)
+```
+But the wildcard for filename cannot contain '/', so if you want to access a subdirectory under that directory, we can use a formatted wildcard.
+```
+@app.route('/static/:path#.+#')
+def server_static(path):
+    return static_file(path, root='/path/to/your/static/files')
+```
 ## Request Routing:
 ## Accessing Request Data 
 Cookies, HTTP headers, HTML < form > Fields and other request data can be obtained through the global request object, which saves the current request data at any time. As long as it is accessed in a routing callback function, it can even work in a multi-threaded environment.
