@@ -6,10 +6,14 @@ Group:The Beauties
 * <a href="#DisadvantagesBottle"> Disadvantages of Bottle </a>
 * <a href="#AdvantagesDjango"> Advantages of Django </a>
 * <a href="#AdvantagesBottle"> Advantages of Bottle </a>
+* <a href="#Comparision"> Comparision </a>
 * <a href="#Summary"> Summary </a>
 
+<a id="Django" />
 
 # Django
+
+<a id="Bottle" />
 
 # Bottle
 Bottle is a fast, simple and lightweight WSGI micro web-framework for Python. It is distributed as a single file module and has no dependencies other than the Python Standard Library.
@@ -30,11 +34,11 @@ Compared with the performance of C and C + +, Django has low performance. Of cou
 Django's template realizes complete separation of code and style, and does not allow Python code in the template, which reduces the modifiability of the template. For some programmers, flexibility may not be enough.            
 
 
-
+<a id="DisdvantagesBottle" />
 
 # Disadvantage of Bottle
 
-
+One consequence of bottle minimalism is that some functions don’t exist at all. Form validation, including CRSF protection, is not supported. If you want to build web applications that support a high level of user interaction, you need to add them yourself.
 
 <a id="AdvantagesDjango" />
 
@@ -57,7 +61,15 @@ Some of the busiest sites on the planet use Django’s ability to quickly and fl
 ## Incredibly versatile
 Companies, organizations and governments have used Django to build all sorts of things — from content management systems to social networks to scientific computing platforms.
 
+<a id="AdvantagesBottle" />
+
 # Advantage of Bottle
+Bottle can be considered as a mini flask because it is more compact and concise than other micro web-framework. Bottle is suitable for inclusion in other projects or for small projects such as REST API and so on.
+Bottle is a fast, simple and lightweight WSGI micro web-framework for Python. It is distributed as a single file module and has no dependencies other than the Python Standard Library.
+Bottle does not depend on any external libraries. We can just download bottle.py int our project directory and start coding. If you want a more stable environment, you can install via pip.
+In pure WSGI, the range of types you may return form your application is very limited. Applications must return an iterable yielding byte strings. You may return a string but this causes most servers to transmit your content char by char. Unicode strings are not allowed at all. This is not very practical. Bottle is much more flexible and supports a wide range of types. It even adds a Content-Length header if possible and encodes Unicode automatically, so you don’t have to.
+
+<a id="Comparision" />
 
 # Comparison
 
