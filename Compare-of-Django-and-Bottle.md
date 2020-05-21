@@ -59,6 +59,20 @@ Companies, organizations and governments have used Django to build all sorts of 
 
 # Advantage of Bottle
 
+# Comparison
+
+|Characteristic|Django|Bottle|
+|:--------|:--------|:--------|
+|Type| | |
+|Author| | |
+|Flexibility| | |
+|RDBMS support I |
+|REST support| | |
+|Security| | |
+|Popularity| | |
+|Performance| | |
+|Ease of Learning| | |
+
 # Summary
 In fact, bottle is lighter, smaller, easier to get started and accepted by beginners. Bottle does not depend on any third-party python module and is easy to deploy. It has high performance and built-in basic needs for web development request, etc.).
 In contrast, Django is more suitable for larger projects, which require a lot of back-end and front-end support, or when time plays a key role,for Django provides a large number of ready-made components.
