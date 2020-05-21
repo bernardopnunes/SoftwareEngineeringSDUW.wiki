@@ -90,8 +90,6 @@ A minimal footprint offers short load time, meaning higher speed for users and b
 
 7. Core team supported libraries
 
-Although Vue's ecosystem is by no means as vast as React's, the key libraries are maintained by Vue core-team members and get updates along with parent library.
-
 ![library](https://selleo.com/uploads/vue.png)
 
 ### WHY IS VUE.JS SPECIAL?
