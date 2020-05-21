@@ -11,6 +11,11 @@ Bootstrap, originally named Twitter Blueprint, was developed by Mark Otto and Ja
 
 After a few months of development by a small group, many developers at Twitter began to contribute to the project as a part of Hack Week, a hackathon-style week for the Twitter development team. It was renamed from Twitter Blueprint to Bootstrap and released as an open-source project on August 19, 2011. It has continued to be maintained by Mark Otto, Jacob Thornton, and a small group of core developers, as well as a large community of contributors.
 
+## Bootstrap 2 and 3
+On January 31, 2012, Bootstrap 2 was released, which added built-in support for Glyphicons, several new components, as well as changes to many of the existing components. This version supports responsive web design. This means the layout of web pages adjusts dynamically, taking into account the characteristics of the device used (desktop, tablet, mobile phone). 
+
+The next major version, Bootstrap 3, was released on August 19, 2013. It redesigned components to use flat design, and a mobile first approach.
+
 # Contribution
 
 Bootstrap is compatible with the latest versions of Google Chrome, Firefox, Internet Explorer, Opera, and Safari, although some browsers do not support all operating systems.
