@@ -2,16 +2,16 @@
 1. The beauties
 ## Catalogue
 
-* <a href="# Brief Introduction"> Brief Introduction </a>
-* <a href="# “Hello World” in a bottle"> “Hello World” in a bottle </a>
-* <a href="# Install"> Install </a>
-* <a href="# Routing"> Routing </a>
-* <a href="# Templates"> Templates </a>
-* <a href="# Accessing Request Data "> Accessing Request Data </a>
-* <a href="# Server"> Server </a>
-* <a href="# Conclusion"> Conclusion </a>
-* <a href="# References"> References </a>
-* <a href="# Division of work"> Division of work </a>
+* <a href="#Brief Introduction"> Brief Introduction </a>
+* <a href="#“Hello World” in a bottle"> “Hello World” in a bottle </a>
+* <a href="#Install"> Install </a>
+* <a href="#Routing"> Routing </a>
+* <a href="#Templates"> Templates </a>
+* <a href="#Accessing Request Data "> Accessing Request Data </a>
+* <a href="#Server"> Server </a>
+* <a href="#Conclusion"> Conclusion </a>
+* <a href="#References"> References </a>
+* <a href="#Division of work"> Division of work </a>
 
 # Brief Introduction
 
