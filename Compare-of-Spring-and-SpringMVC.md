@@ -24,13 +24,19 @@ EDG
 
 The creation of spring container in contextloaderlistener is mainly used for some components that the whole web application needs to share, such as Dao, connectionfactory of database, etc.; while the container of spring MVC created by dispatcher servlet is mainly used for some components related to the servlet, such as controller, viewresolver, etc. The relationship between them is as follows:
 
+***
+
 1. Range
 The child container (spring MVC container) can access the bean of the parent container (spring container), and the parent container (spring container) cannot access the bean of the child container (spring MVC container). That is to say, when getBean is in spring MVC container, if the corresponding bean cannot be found in its own container, it will go to the parent container, which also explains why the controller created by spring MVC container can get the service component created by spring container.
 
+***
+
 2. Specific implementation
 In the specific implementation of spring, both the child container and the parent container are put into the ServletContext through the setAttribute method of ServletContext. However, contextloaderlistener will create ApplicationContext before dispatcher servlet. When dispatcher servlet creates ApplicationContext, it will first find ApplicationContext created by contextloaderlistener, and then pass the latter ApplicationContext as a parameter to the setparent() method of ApplicationContext of dispatcher servlet. In other words, the creation of a child container depends on the creation of the parent container, which is created before the child container. In spring source code, you can FrameServlet.Java Find the following code in:
-> wac.setParent(parent);
+>     wac.setParent(parent);
+Among them, WAC is the ApplicationContext created by disptcherservlet, while parent is the ApplicationContext created by contextloaderlistener. After that, the framework will call setAttribute () method of ServletContext to add WAC to ServletContext.
 
+***
 
 
 <h1 id="6">Summary</h1>
