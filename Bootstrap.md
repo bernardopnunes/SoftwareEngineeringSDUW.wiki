@@ -18,3 +18,13 @@ Bootstrap is compatible with the latest versions of Google Chrome, Firefox, Inte
 Starting with version 2.0, Bootstrap supports responsive web design (RWD). Page layouts can be dynamically adjusted based on the device (desktop, tablet, phone) on which the web page is displayed.
 
 Since version 3.0, Bootstrap has prioritized mobile devices as a design guideline, with a greater emphasis on responsive design.
+# Why use Bootstrap?
+Mobile-first: Since Bootstrap 3, the framework includes mobile-first styles throughout the library.
+Browser support: All major browsers support Bootstrap.
+     
+Easy to get started: As long as you have basic knowledge of HTML and CSS, you can start learning Bootstrap.
+Responsive design: Bootstrap's responsive CSS can be adapted to desktops, tablets and mobile phones.
+It provides a concise and unified solution for developers to create interfaces.
+It contains powerful built-in components and is easy to customize.
+It also provides Web-based customization.
+It is open source.
