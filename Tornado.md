@@ -11,6 +11,7 @@ Below are quick links for different part of this page:
 * <a href="#Pros and Cons"> Pros and Cons </a>
 * <a href="#Conclusion"> Conclusion </a>
 * <a href="#Reference"> Reference </a>
+* <a href="#Contribution"> Contribution </a>
 
 <a id="Introduction" />
 
@@ -125,5 +126,6 @@ In general, tornado is a lightweight framework with high performance and high sp
 <a id="Contribution" />
 
 ## Contribution
-Ao Gao (@LeuE):Part-- 'Introduction','Components','Code examples' and 'Reference'.
-Jiarui Song (@BY-sjr)：Part-- 'The design model of Tornado','The network model of Tornado','More about Tornado','Pros and Cons' and 'Conclusion'.
+* Ao Gao (@LeuE):Part-- 'Introduction','Components','Code examples' and 'Reference'.
+
+* Jiarui Song (@BY-sjr)：Part-- 'The design model of Tornado','The network model of Tornado','More about Tornado','Pros and Cons' and 'Conclusion'.
