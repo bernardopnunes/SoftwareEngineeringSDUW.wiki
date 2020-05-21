@@ -9,7 +9,7 @@ Right Light Team
 * <a href="#Tornado"> Tornado </a>
 * <a href="#Summary"> Summary </a>
 * <a href="#Reference"> Reference </a>
-* <a href="#Editor"> Editor </a>
+* <a href="#Editors"> Editor </a>
 
 <a id="Django" />
 
@@ -124,7 +124,7 @@ In summary:
 
 <a id="Editor" />
 
-## Editor
+## Editors
 
 Yucheng Liu (@MapleSea777)
 
