@@ -8,7 +8,7 @@ Below are quick links for different part of this page:
 * <a href="#The design model of Tornado"> The design model of Tornado </a>
 * <a href="#The network model of Tornado"> The network model of Tornado </a>
 * <a href="#More about Tornado"> More about Tornado </a>
-* <a href="#Advantages"> Advantages </a>
+* <a href="#Pros and Cons"> Pros and Cons </a>
 * <a href="#Conclusion"> Conclusion </a>
 * <a href="#Reference"> Reference </a>
 
@@ -76,9 +76,9 @@ Tornado adopts the mode of "multi process + non blocking + epoll"
 
 
 
-<a id="Advantages" />
+<a id="Pros and Cons" />
 
-## Advantages
+## Pros
 
 Tornado is suitable for highly customized websites with large number of visits and many asynchronous situations
 
@@ -97,6 +97,10 @@ Tornado is suitable for highly customized websites with large number of visits a
 * A single thread asynchronous network program, which runs multiple instances according to the number of CPUs when it is started by default (taking advantage of the multi-core CPU)
 
 * Modules can be customized[3]
+
+## Cons
+
+* There are many third-party modules for template and database, which is not conducive to encapsulation as a functional module
 
 <a id="Conclusion" />
 
