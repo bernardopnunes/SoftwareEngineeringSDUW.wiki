@@ -346,7 +346,7 @@ def do_upload():
 Bottle has a built-in HTTP development server, and supports paste, fapws3, bjoern, Google App Engine, Cherrypy or any other WSGI HTTP server.
 ### 1. Deployment
 Bottle runs on the built-in wsgiref WSGIServer by default. This threadless server is no better for development, but it is not the best choice for growing applications or for actual deployment.
-###2. Multi-threaded server
+### 2. Multi-threaded server
 The fastest way to improve efficiency is to deploy the application to a multi-threaded server or a server similar to Asynchronous WSGI, such as paste or cherrypy, and tell Bottle to start with these servers instead of its own built-in server.
 ```
 bottle.run(server='paste')
@@ -360,7 +360,7 @@ The full server name can be obtained using the server_names variable, and you ca
 from paste import httpserver
 httpserver.serve(bottle.default_app(), host='0.0.0.0', port = 80)
 ```
-###3.Multi-server process
+### 3. Multi-server process
 A Python process can only use one CPU, even if the server hardware has multiple CPUs, you can start multiple applications on different ports, each application uses a CPU, and then use the offload server to offload access, such as Apache mod_wsgi Nginx can be used as a front-end distribution server.
 
 # Conclusion
