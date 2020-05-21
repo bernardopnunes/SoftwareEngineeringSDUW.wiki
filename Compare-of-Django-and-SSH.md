@@ -1,3 +1,0 @@
-## Group
-Seven Dwarves
-## Django
