@@ -106,9 +106,9 @@ In Django, the part of the controller that accepts user input is handled by the 
 
 SpringMVC is a member of the Spring family. And Spring is a framework that combines the components that are popular in development now! It is used in the development layer based on MVC, similar to struts2 framework.
 
-## Spring MVC core component 
-  
 ![](https://github.com/California3/Web-Frameworks/blob/master/001.png)
+
+## Spring MVC core component 
 
 1.dispatcher servlet: front-end controller, core role: receive request, response results, equivalent to forwarder, central processor, reducing the coupling between components. The user sends the request to dispatcherservlet, which is the center of the whole process control. The dispatcherservlet calls other components to process the user request and distributes it to the specific corresponding controller, so as to obtain the required business data model, which is then passed to view through dispatcherservlet to complete the page presentation; the existence of dispatcherservlet reduces the coupling between components 。   
 
