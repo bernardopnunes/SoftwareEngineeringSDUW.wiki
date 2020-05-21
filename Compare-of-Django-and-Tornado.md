@@ -127,5 +127,7 @@ In summary:
 ## Editor
 
 Yucheng Liu (@MapleSea777)
+
 Kangdao Liu (@JackLiu-Zbc)
-Shihao Wang (@pppfl-y
+
+Shihao Wang (@pppfl-y)
