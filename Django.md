@@ -1,3 +1,12 @@
+Groups:
+
+1. Wiki Master
+2. right light team
+3. California
+4. The Beauties
+5. The Hateful Eight
+6. Seven Dwarves
+
 * <a href="#Whatis"> What is Django </a>
 * <a href="#DesignDjango"> Design of Django </a>
 * <a href="#Designphilosophy"> Design philosophy </a>
