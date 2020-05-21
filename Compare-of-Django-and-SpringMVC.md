@@ -72,3 +72,29 @@ SpringMVC is a member of the Spring family. And Spring is a framework that combi
 * Django has a powerful database access component. Django's Model layer comes with a database ORM component, so that developers can operate the database without learning the SQL language.
 
 * Django comes with its own platform management system admin: only a few lines of configuration and code are needed to achieve a complete background data management control and the platform Django debug information is exhaustive, it is easy to find out where the code is wrong.
+
+# Experience and Conclusion
+
+Along with the rising of Python, Django has become popular too. Thanks to some superficial development experience, I would like to share my superficial views on some common problems in development by Django.
+
+### Structure
+
+the relative definition of Java can be their own constraints and configuration, can completely according to their own company's structure and habits to write, so there is no such thing as flexibility. Django is also relatively similar, for static directory through the system's OS, path and setting configuration can specify the corresponding directory as a static directory or file upload directory and similar functions. In terms of system function planning, the working directory generated through Django will provide basic programs, including the initial **wsgi, setting, url and other basic project files**. In addition, Django manager startapp will generate the corresponding app directory structure in the same directory. Generally speaking, the file structure is generally fixed. It is worth mentioning that Python's **TAB spacing habit** makes the code clear at a glance, which improves the readability of the code.
+
+![Experience](https://www.6zgm.com/usr/uploads/2020/05/636088940.png)
+
+### Common development scenarios
+
+Django can build projects from scaffolding, build modules, create databases from models, and **create database migration tasks**.
+
+### Development processes and templates
+
+Django can generate module code by command, while Java can’t. Some common ListView, DetailView, and TemplateView are also encapsulated in the development of Django to reduce the amount of code being developed. After generating the module code, Django can register with admin.py in app via @through the definition of the built-in Model layer to enter the background management of the system. The web interface can manage data without any development. This, I believe, is one of the most powerful and maligned aspects of Django. The advantage is that the model can be injected into the management platform without any code development. Only need to configure the fields of the model to achieve the CURD of the model, List page filter search. 
+
+The disadvantage is that the management platform is very rigid and difficult to modify, such as modifying the template style in the background and adding some common processing to template variables (such as replacing {{temp}} from 1 to "male", which requires writing code to achieve). You can't use Python's functionality in a template; you need to **conform to the template's Api syntax**.
+
+### Related plugins and so on
+
+Java's strength is in the system architecture, such as: workflow module, system permission module, data cache, sharding, microservices and other architecture levels. As a result, Django is more approachable for everyday business code development, and it is more advantageous for developing **mid-to-low scale systems**.
+
+
