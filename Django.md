@@ -7,6 +7,7 @@
 * <a href="#Version_better"> Which Django version is better </a>
 * <a href="#Hello"> "Hello World" in Django </a>
 * <a href="#Forms"> Django forms </a>
+* <a href="#reference"> Reference</a>
 
 <a id="Whatis" />
 
@@ -634,5 +635,9 @@ The disadvantage is that the management platform is very rigid and difficult to 
 
 Java's strength is in the system architecture, such as: workflow module, system permission module, data cache, sharding, microservices and other architecture levels. As a result, Django is more approachable for everyday business code development, and it is more advantageous for developing **mid-to-low scale systems**.
 
+<a id="reference" />
 
+# Reference
+* Baike.baidu.com. 2020. Django（Python Web Frame）_Baidu. [online] Available at: <https://baike.baidu.com/item/Django/61531> [Accessed 21 May 2020].
+* Wiki.hk.xileso.top. 2020. Django - Wikipedia【 Wikipedia Web】. [online] Available at: <https://wiki.hk.xileso.top/wiki/Django> [Accessed 21 May 2020].
 
