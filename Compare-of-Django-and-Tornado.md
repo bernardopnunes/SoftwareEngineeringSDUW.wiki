@@ -9,6 +9,7 @@ Right Light Team
 * <a href="#Tornado"> Tornado </a>
 * <a href="#Summary"> Summary </a>
 * <a href="#Reference"> Reference </a>
+* <a href="#Editor"> Editor </a>
 
 <a id="Django" />
 
@@ -120,3 +121,11 @@ In summary:
 <https://www.cnblogs.com/zhumengke/articles/11297303.html/>.
 1. Pros and cons of Django and Tornado [online] Available at: <https://blog.csdn.net/qq_42672770/article/details/82666487>.
 1. Performance analysis of Django, Flask and Tornado [online] Available at: <https://blog.csdn.net/qq_42672770/article/details/82666487>.
+
+<a id="Editor" />
+
+## Editor
+
+Yucheng Liu (@MapleSea777)
+Kangdao Liu (@JackLiu-Zbc)
+Shihao Wang (@pppfl-y
