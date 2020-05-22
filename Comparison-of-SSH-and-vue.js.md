@@ -121,6 +121,9 @@ SSM is the mainstream Java EE enterprise framework after SSH, which is suitable 
 1. Hibernate database portability is good, MyBatis database portability is not good, different databases need to write different SQL .
 
 <a id="Hibernate and MyBatis (comparison of two ORM frameworks)" />
+
+##Hibernate and MyBatis (comparison of two ORM frameworks) 
+
 |                                               | Hibernate     | MyBatis       |
 | :-------------------------------------------- |:-------------:| -------------:|
 | Support for JDBC and JTA transactions         | √             | √             |
