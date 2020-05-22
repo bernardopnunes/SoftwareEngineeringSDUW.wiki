@@ -39,16 +39,21 @@ The functionality of the Spring framework can be used in any J2EE server, and mo
 
 <h2 id="2">advantages and disadvantages</h2>
 
-### advantages
-  
-1.It is convenient to decouple and develop. Spring supports AOP programming. Spring is a big factory, which can give all object creation and dependency maintenance to Spring management. Spring won't let you waste no effort to do repetitive work. It really makes use of some existing technologies, such as ORM framework, log framework, JEE, Quartz and JDK timer, and other view technologies.   
-2.Spring's web framework is a well-designed web MVC framework, which provides a good alternative for such as Structs or other engineering or less popular web frameworks. The MVC pattern separates different aspects of the application (input logic, business logic, and UI logic) while providing loose coupling between these elements.   
-(1) The Model encapsulates the application data, which usually consists of POJO classes.
-(2) View is responsible for rendering model data. Generally speaking, it generates client browser to interpret HTML output.
-(3) Controller is responsible for handling user requests, building the appropriate model, and passing it to the view for rendering.
+### advantages  
+1. It provides a method of managing objects, which can effectively organize the objects in the middle layer. A perfect frame "glue".  
+2. Use Spring's IOC container to transfer the dependency between objects to Spring, reduce the coupling between components, and let us focus on application logic.  
+3. The hierarchical structure is adopted, which can be added to the project incrementally.  
+4. AOP is well supported, and convenient face-to-face programming is conducive to the cultivation of interface oriented programming habits.  
+5. Spring is of low intrusion and low code pollution. The dependence of application on Spring API can be minimized.  
+6. Provide good integration support for mainstream frameworks, such as Hibernate, Struts 2, JPA, etc.  
+7. Spring DI mechanism reduces the complexity of business object replacement.  
+8. Spring is highly open and does not rely on spring. Developers are free to choose part or all of Spring.  
 
 ### disadvantages
-
+1. Interrupt the logic of the application program, making the code incomplete and not intuitive. At this time, only from the Source can not fully grasp all the behaviors of the application.  
+2. Configure the logic that should have been coded, increasing the chance of error and additional burden.  
+3. Time goes backwards and the support of IDE is lost. In the era of IDE's increasingly powerful functions, the past code refactoring and other headaches are more and more easy. Moreover, IDE also provides many powerful auxiliary functions, which reduces the threshold of programming. Generally speaking, it is much easier to maintain the code than to maintain the configuration file, or the mixture of configuration file and code.  
+4. The debugging stage is not intuitive, and the corresponding stage of later bugs is not easy to judge the problem. 
 
 
 # SpringMVC
