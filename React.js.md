@@ -420,9 +420,9 @@ Now we can see a constantly changing time on the browser page：
 
 ## Reference
 
-1.En.wikipedia.org. 2020. React (Web Framework). [online] Available at: <https://en.wikipedia.org/wiki/React_(web_framework)> [Accessed 21 May 2020].
-2. Baijiahao.baidu.com. 2020. React.Js会在2019年继续占据主导地位吗？. [online] Available at: <https://baijiahao.baidu.com/s?id=1623170597316218984&wfr=spider&for=pc> [Accessed 21 May 2020].
-3. Blog.csdn.net. 2020. React工作原理_Javascript_浅夏晴空的博客-CSDN博客. [online] Available at: <https://blog.csdn.net/gongch0604/article/details/80166433> [Accessed 21 May 2020].
+*1.En.wikipedia.org. 2020. React (Web Framework). [online] Available at: <https://en.wikipedia.org/wiki/React_(web_framework)> [Accessed 21 May 2020].
+*2. Baijiahao.baidu.com. 2020. React.Js会在2019年继续占据主导地位吗？. [online] Available at: <https://baijiahao.baidu.com/s?id=1623170597316218984&wfr=spider&for=pc> [Accessed 21 May 2020].
+*3. Blog.csdn.net. 2020. React工作原理_Javascript_浅夏晴空的博客-CSDN博客. [online] Available at: <https://blog.csdn.net/gongch0604/article/details/80166433> [Accessed 21 May 2020].
 4. 简书. 2020. Reactjs历史时间轴一览. [online] Available at: <https://www.jianshu.com/p/ad533d71f79e> [Accessed 21 May 2020].
 5. React.docschina.org. 2020. React – 用于构建用户界面的 Javascript 库. [online] Available at: <https://react.docschina.org/> [Accessed 21 May 2020].
 6. En.wikipedia.org. 2020. React (Web Framework). [online] Available at: <https://en.wikipedia.org/wiki/React_(web_framework)> [Accessed 21 May 2020].
