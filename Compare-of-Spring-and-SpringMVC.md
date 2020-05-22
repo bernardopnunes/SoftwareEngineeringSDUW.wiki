@@ -51,7 +51,28 @@ The functionality of the Spring framework can be used in any J2EE server, and mo
 
 # SpringMVC
 1. <h2 id="3">introduction</h2>
+Spring MVC is a module of spring framework. Spring MVC and spring do not need to be integrated through the middle integration layer.
+Spring MVC is a web framework based on MVC.
+Spring MVC presentation layer: convenient for front and back end data transmission
+Spring MVC has a controller, which is similar to struts. It receives external requests and parses parameters to the service layer
+MVC refers to the design concept of C control layer, m module layer and V display layer. Spring MVC is the MVC framework in SSM framework, which helps (in a sense, it can also be understood as constraints) to develop web projects according to the design of MVC. Spring, the other two frameworks, is mainly used as IOC, For other design principles such as AOF, mybatis is used to operate the database conveniently, so they are all in the MV. As for V, it refers to the display part, and generally refers to JSP
 2. <h2 id="4">advantages and disadvantages</h2> 
+advantage
+Package code, low maintenance cost and low coupling
+In MVC mode, each layer performs its own functions, so once the requirements of one layer change, only the code in the corresponding layer needs to be changed without affecting the code in other layers.
+It is conducive to the division of labor in development and improves development efficiency
+In MVC mode, because the system is separated by layers, the division of labor in development can be better realized.
+Component reuse is conducive to code reuse and high reusability
+After layering, it is more conducive to the reuse of components.
+shortcoming
+Not suitable for small, medium-sized applications
+Spending a lot of time Applying MVC to applications that are not very large often pays off.
+Increase the complexity of system structure and Implementation
+For a simple interface, strictly follow MVC to separate the model, view and controller, which will increase the complexity of the structure, and may produce too many update operations, reducing the operating efficiency.
+Too close connection between view and controller
+View and controller are separated from each other, but they are closely related components. View has no controller, and its application is very limited.
+View inefficient access to model data
+Depending on the model operation interface, views may need to be called multiple times to get enough display data. Unnecessary frequent access to unchanging data will also compromise operational performance.
 
 <h1 id="5">Comparison</h1>
 
