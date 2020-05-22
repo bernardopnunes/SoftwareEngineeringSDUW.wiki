@@ -420,7 +420,7 @@ Now we can see a constantly changing time on the browser page：
 
 ## Reference
 
-1.En.wikipedia.org. 2020. React (Web Framework). [online] Available at: <https://en.wikipedia.org/wiki/React_(web_framework)> [Accessed 21 May 2020].
+1. En.wikipedia.org. 2020. React (Web Framework). [online] Available at: <https://en.wikipedia.org/wiki/React_(web_framework)> [Accessed 21 May 2020].
 
 2. Baijiahao.baidu.com. 2020. React.Js会在2019年继续占据主导地位吗？. [online] Available at: <https://baijiahao.baidu.com/s?id=1623170597316218984&wfr=spider&for=pc> [Accessed 21 May 2020].
 
@@ -433,12 +433,12 @@ Now we can see a constantly changing time on the browser page：
 9. Segmentfault.com. 2020. Javascript - React适用于哪些应用场景 - Segmentfault 思否. [online] Available at: <https://segmentfault.com/q/1010000003854305> [Accessed 21 May 2020].
 10. 2020. [online] Available at: <https://medium.com/js-dojo/react-or-vue-which-javascript-ui-library-should-you-be-using-543a383608d%23.dgeudmjmb> [Accessed 21 May 2020].
 11. React.docschina.org. 2020. 入门教程: 认识 React – React. [online] Available at: <https://react.docschina.org/tutorial/tutorial.html> [Accessed 21 May 2020].
-12. React.docschina.org. 2020. 入门教程: 认识 React – React. [online] Available at: <https://react.docschina.org/tutorial/tutorial.html> [Accessed 21 May 2020].
-13. 2020. [online] Available at: <https://www.zybuluo.com/zhongjianxin/note/832918> [Accessed 21 May 2020].
-14. Reactjs.org. 2020. Hello World – React. [online] Available at: <https://reactjs.org/docs/hello-world.html> [Accessed 21 May 2020].
-15. Runoob.com. 2020. React 安装 | 菜鸟教程. [online] Available at: <https://www.runoob.com/react/react-install.html> [Accessed 21 May 2020].
-16. Runoob.com. 2020. React 元素渲染 | 菜鸟教程. [online] Available at: <https://www.runoob.com/react/react-rendering-elements.html> [Accessed 21 May 2020].
-17. 2020. [online] Available at: <https://www.cnblogs.com/sunyangkai123/p/10840390.html> [Accessed 21 May 2020].
-18. React 中文. 2020. Reactjs学习体验. [online] Available at: <http://react-china.org/t/reactjs/943> [Accessed 21 May 2020].
+
+12. 2020. [online] Available at: <https://www.zybuluo.com/zhongjianxin/note/832918> [Accessed 21 May 2020].
+13. Reactjs.org. 2020. Hello World – React. [online] Available at: <https://reactjs.org/docs/hello-world.html> [Accessed 21 May 2020].
+14. Runoob.com. 2020. React 安装 | 菜鸟教程. [online] Available at: <https://www.runoob.com/react/react-install.html> [Accessed 21 May 2020].
+15. Runoob.com. 2020. React 元素渲染 | 菜鸟教程. [online] Available at: <https://www.runoob.com/react/react-rendering-elements.html> [Accessed 21 May 2020].
+16. 2020. [online] Available at: <https://www.cnblogs.com/sunyangkai123/p/10840390.html> [Accessed 21 May 2020].
+17. React 中文. 2020. Reactjs学习体验. [online] Available at: <http://react-china.org/t/reactjs/943> [Accessed 21 May 2020].
 
 
