@@ -36,7 +36,7 @@ Team Wang
 
  
 
-[[192.168.31.27/images/wps1.jpg|width=600px]]
+[[images/wps1.jpg|width=600px]]
 
 
  
@@ -232,7 +232,7 @@ Virtual DOM not only brings the simple UI development logic, but also brings the
 
 The component logic is written in JavaScript rather than templates, so you can easily pass data through your application and keep the state separate from the DOM.
 
-![img](192.168.31.27/image/wps2.jpg) 
+[[images/wps2.jpg|width=600px]]
 
  
 <a id="Components" />
@@ -254,7 +254,7 @@ The component accepts certain props, such as the attributes that we need to make
 
  
 
-<img src="file:///C:\Users\asus\AppData\Local\Temp\ksohtml5324\wps3.jpg" alt="img" /><img src="file:///C:\Users\asus\AppData\Local\Temp\ksohtml5324\wps4.jpg" alt="img"  />
+[[images/wps3.jpg|width=600px]][[images/wps4.jpg|width=600px]]
 
  
 <a id="Characteristic" />
@@ -339,7 +339,7 @@ ReactDOM.render(
 ```
 
 It displays a heading saying “Hello, world!” on the page.
-<img src="file:///C:\Users\asus\AppData\Local\Temp\ksohtml5324\wps5.jpg" alt="img"  />
+[[images/wps5.jpg|width=600px]]
 
 In the example, we introduced three libraries: `react.min.js`, `react-dom.min.js` and `babel.min.js`:
 
@@ -403,7 +403,7 @@ setInterval(tick, 1000);
 
 Now we can see a constantly changing time on the browser page：
 
-> !<img src="file:///C:\Users\asus\AppData\Local\Temp\ksohtml5324\wps6.jpg" alt="img"  />
+> [[images/wps6.png|width=600px]]
 
 <a id="Exp" />
 ##Usage Experience
