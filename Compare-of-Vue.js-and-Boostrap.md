@@ -110,3 +110,19 @@ According to the StackShare community, Bootstrap has a broader approval, being m
 And here are some market share data of Bootstrap and Vue.js
 ![market share1](https://s1.ax1x.com/2020/05/21/YqxKnP.png)
 ![market share2](https://s1.ax1x.com/2020/05/21/Yqx5ND.png)
+
+# Summary
+Bootstrap is a simple, intuitive and powerful front-end development framework based on HTML, CSS and JavaScript developed by Mark Otto and Jacob Thornton, designers of American twitter company, which makes web development faster.
+
+Vue is a set of progressive JavaScript framework for building user interface. Unlike other large frameworks, Vue is designed to be applied layer by layer from bottom to top. Vue's core library only focuses on visual layers, which facilitates integration with third-party libraries or existing projects.
+
+BootStrap:            
+It is characterized by grid system, simple to use and easy to use. It is specially produced for responsive pages. A set of code can adapt to tablet and PC.
+The disadvantage is that there is a lack of a set of powerful and systematic components. When you actually use it, there may be a problem of scope conflict. If you don't sort out a complete set of components, the development is very tired            
+Vue:            
+The characteristic is that standing on the shoulder of react, many aspects are better            
+The disadvantage is that it is difficult to start, and large-scale development requires systematic development accumulation
+            
+In the long run, Vue is recommended. In the short run, bootstrap is a good choice.
+
+# Reference
