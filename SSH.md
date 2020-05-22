@@ -149,9 +149,6 @@ There are many other advantages of Spring that we won't talk about.
 Hibernate is a framework of ORM(object-relation Mapping) solution in Java language, which realizes the data persistence function.
 Hibernate can map the JOPO entities represented by the object model into the relational model structure based on SQL, which maximizes the object encapsulation of JDBC, enabling programmers to manipulate the database through object-oriented programming thinking.
 
-### The core composition of Hibernate
-
-![](https://img-blog.csdn.net/20180426095929633)
 
 |   Contain  |            introduce                |
 |:---------:|:--------------------------------------------|
