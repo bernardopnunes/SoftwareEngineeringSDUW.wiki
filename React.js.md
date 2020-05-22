@@ -1,8 +1,8 @@
 # Group： Team Wang
 
-Frameworks: `Vue.js` and `React.js`
-Group Members:
->* Li Yang 
+# Frameworks: `Vue.js` and `React.js`
+# Group Members:
+* Li Yang 
 * Nie Jiayu ((@NYYY0421)
 * Liang Yuhua (@monicastu)
 * Sun Weimiao (@Frost2020)
