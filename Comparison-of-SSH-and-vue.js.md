@@ -65,12 +65,15 @@ A good measure of their popularity is the number of stars their GitHub repositor
 In terms of work use, the trend toward the end of 2018 is that roughly the same number of jobs require Angular or React, while Vue work is still only a fraction of that number (about 20%).The list is certainly not exhaustive, but it is a good reflection of the tech industry as a whole.If you're looking at the current job market, your best bet is to study Angular or X.However, given the popularity of Vue over the past three years, it may take a while for projects that use Vue to match the other two
 ![](https://s3.tproger.ru/uploads/2018/12/1_a8ANIeKV-H8uTXaXOcfPEQ1.png)
 
-### 举起对比
+### Detailed comparison
 ![](https://dzone.com/storage/temp/10880637-inforgrafic-react-angular-vue.jpg)
 
 <a id="Which Framework to Choose" />
 
 ## Which Framework to Choose
+1. Angular is the most mature framework, well supported by contributors, and a complete package.However, the learning curve is steep, and Angular's development concepts can be daunting to new developers.Angular is a good choice for companies with large teams and developers who already use TypeScript.
+1. React is just old enough to have a lot of contributions from the community.It is widely recognized.The React job market is pretty good, and the future of the framework looks bright.React is a good option for developers who are just starting out with front-end JavaScript frameworks, startups, and developers who like flexibility.The ability to seamlessly integrate with other frameworks provides a huge advantage for those who want some flexibility in their code.
+1. Vue is the latest product in the field and is not supported by big companies.However, over the past few years, it has done so well that it has become a strong competitor to Angular and React.This may be related to the fact that many Chinese giants such as alibaba and baidu have chosen Vue as their main front-end JavaScript framework.However, its future performance remains to be seen, and there are reasons for caution.If you prefer simplicity, but also flexibility, then Vue should be your choice.
 
 <a id="Summary" />
 
