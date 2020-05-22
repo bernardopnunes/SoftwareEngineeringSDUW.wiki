@@ -286,9 +286,22 @@ Application framework is more inclined to software reuse for professional fields
 
 # Division of work
 ## The division of Seven Dwarves
-Jifeng Li,Jiawei Du,Bowei Wang finished the work of SSH.
+Jifeng Li,Jiawei Du,Bowei Wang finished the work of SSH.  
 
-**The following is our group's contribution to this wiki：**
+**The following is our group's contribution to this wiki：**  
+
+**1.SSH framework**  
+
+**2.The specific description of the core composition of Spring**
+
+**3.The history of Struts*** 
+
+***4.The features of Struts***  
+
+***5.The history of hibernate***  
+
+***6.The sample code of SSH framework***
+
 
 ## The division of Seven Dwarves
 Song Zekai,Guan Hongzheng,Zhang Yaqing and Zhu Hongrui finished the work of SSH.
