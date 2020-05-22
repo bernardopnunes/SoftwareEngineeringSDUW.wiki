@@ -99,7 +99,6 @@ SSM is the mainstream Java EE enterprise framework after SSH, which is suitable 
 * same   
 1. Spring Dependency Injection (DI) manages the components of each layer, 
 1. using AOP aspect programming to manage transactions, logs, permissions, and more.
-differences: 
 
 * difference
 1. Struts2 and SpringMVC controller control view and model interaction in different ways.
