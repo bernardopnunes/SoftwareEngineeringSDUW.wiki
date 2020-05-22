@@ -282,7 +282,7 @@ Application framework is more inclined to software reuse for professional fields
 <a id="7" />
 
 # Division of work
-## The division of Seven Dwarves
+## The division of 9-up
 Jifeng Li,Jiawei Du,Bowei Wang finished the work of SSH.  
 
 **The following is our group's contribution to this wiki：**  
