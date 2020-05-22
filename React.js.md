@@ -36,7 +36,7 @@ Team Wang
 
  
 
-![[images/wps1.jpg|width=600px]]
+[[images/wps1.jpg|width=600px]]
 
 
  
