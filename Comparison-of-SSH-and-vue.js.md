@@ -19,29 +19,37 @@
 
 # introduction
 
-As is known to all, Vue. Js is a **_JavaScript framework (front frame)_**, and SSH is **_a framework of Java (back-end framework)_**, so there is no comparable.
+As is known to all, Vue. Js is a **_JavaScript framework (Front-end JavaScript Frameworks)_**, and SSH is **_a framework of Java (back-end framework)_**, so there is no comparable.
 
 Of course, we can use Vue+SSH for web development.
 
 So our group chose to compare Vue and Angular and React , SSH and SSM
 
 <a id="Angular vs React vs Vue" />
-Vue、Angular and React are the most popular JS framework
+
 
 # Angular vs React vs Vue
+**Vue、Angular and React are the most popular JS framework**
+
 ![](https://iotvnaw69daj.i.optimole.com/6LNb4wA-93aahUJQ/w:509/h:259/q:90/dpr:1.5/https://mk0codeinwp10tp0961a.kinstacdn.com/wp-content/uploads/2019/01/angular-vs-vue-vs-react.jpg)
 
 <a id="Angular" />
 
 ## Angular
+![](https://iotvnaw69daj.i.optimole.com/6LNb4wA-ChEhJxtw/w:141/h:146/q:90/dpr:1.5/https://mk0codeinwp10tp0961a.kinstacdn.com/wp-content/uploads/2019/01/angular-logo.png)
+AngularJS is a JavaScript-based open-source front-end web framework mainly maintained by Google and by a community of individuals and corporations to address many of the challenges encountered in developing single-page applications. It aims to simplify both the development and the testing of such applications by providing a framework for client-side model–view–controller and model–view–viewmodel architectures, along with components commonly used in rich Internet applications.
 
 <a id="React" />
 
 ## React
+![](https://iotvnaw69daj.i.optimole.com/6LNb4wA-th3lj9kg/w:141/h:132/q:90/dpr:1.5/https://mk0codeinwp10tp0961a.kinstacdn.com/wp-content/uploads/2019/01/react-logo.png)
 
 <a id="Vue" />
 
 ## Vue
+![](https://iotvnaw69daj.i.optimole.com/6LNb4wA-PBnphd4f/w:141/h:122/q:90/dpr:1.5/https://mk0codeinwp10tp0961a.kinstacdn.com/wp-content/uploads/2019/01/vue-logo.png)
+VueJS is an open source progressive JavaScript framework used to develop interactive web interfaces. It is one of the famous frameworks used to simplify web development. VueJS focusses on the view layer. It can be easily integrated into big projects for front-end development without any issues.
+The installation for VueJS is very easy to start with. Any developer can easily understand and build interactive web interfaces in a matter of time. VueJS is created by Evan You, an ex-employee from Google. The first version of VueJS was released in Feb 2014.
 
 <a id="Summary" />
 
