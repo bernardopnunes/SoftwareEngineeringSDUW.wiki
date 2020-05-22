@@ -232,7 +232,7 @@ Virtual DOM not only brings the simple UI development logic, but also brings the
 
 The component logic is written in JavaScript rather than templates, so you can easily pass data through your application and keep the state separate from the DOM.
 
-[[images/wps2.jpg|width=600px]]
+[[images/wps2.jpg]]
 
  
 <a id="Components" />
@@ -254,7 +254,7 @@ The component accepts certain props, such as the attributes that we need to make
 
  
 
-[[images/wps3.jpg|width=600px]][[images/wps4.jpg|width=600px]]
+[[images/wps3.jpg]][[images/wps4.jpg]]
 
  
 <a id="Characteristic" />
@@ -339,7 +339,8 @@ ReactDOM.render(
 ```
 
 It displays a heading saying “Hello, world!” on the page.
-> [[images/wps5.jpg|width=600px]]
+
+ [[images/wps5.jpg]]
 
 In the example, we introduced three libraries: `react.min.js`, `react-dom.min.js` and `babel.min.js`:
 
@@ -403,9 +404,10 @@ setInterval(tick, 1000);
 
 Now we can see a constantly changing time on the browser page：
 
-> [[images/wps6.png|width=600px]]
+> [[images/wps6.png]]
 
 <a id="Exp" />
+
 ##Usage Experience
 
 >* l React is more suitable for experienced teams, because react is not a complete framework but has a huge ecological environment. If you and your team are sophisticated enough, you can build a framework suitable for your own project as you like, which is very flexible, and the application built is also highly compatible with the current project.
