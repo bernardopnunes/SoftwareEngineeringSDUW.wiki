@@ -106,6 +106,27 @@ Virtual DOM, in short, is a kind of computing that can be done through JavaScrip
   * The ecosystem is not complete.
   * Less scalability.
 ***
+
+1. **Less Plugins/Components**
+
+Common plugins are useful as they work with various other tools to make development easy. Vue.js does not have most of the common plugins, and that is the drawbacks of Vue.js.
+
+2. **Vue.js Evolving Fast**
+
+What is working in Vue today may be outdated tomorrow. This is the most significant drawbacks of Vue as developers find it is rather complicated, and they have to learn the framework quite frequently.
+
+3. **Issues with iOS & Safari**
+
+If you are using Vue.js app on older version iOS and Safari, then you are supposed to get some problems, though they are fixable.
+
+4. **Small Community**
+
+Vue was initially launched in 2014, and therefore it is still new and evolving very fast. As a result, it is not so popular compared to other frameworks such as React and Angular. Besides, as a Chinese company has created the framework, most of the code has been written in the Chinese language, which creates some issues for English speaking users. Most of the members in the community are non-English speakers that too in small numbers which may not be supportive.
+
+5. **More Flexible than Needed**
+
+Flexibility is excellent, but it’s not always good as when you are working on some more significant projects in which developers are involved, then it will create some issues. Over-flexibility causes more errors and irregularity within the code. More errors and irregularity means, projects will get delayed.
+
 <a id="lifecycle" />
 
 ## Lifecycle
