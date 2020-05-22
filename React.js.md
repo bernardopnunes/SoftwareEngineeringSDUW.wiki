@@ -254,7 +254,9 @@ The component accepts certain props, such as the attributes that we need to make
 
  
 
-[[images/wps3.jpg]][[images/wps4.jpg]]
+[[images/wps3.jpg]]
+
+[[images/wps4.jpg]]
 
  
 <a id="Characteristic" />
@@ -340,7 +342,7 @@ ReactDOM.render(
 
 It displays a heading saying “Hello, world!” on the page.
 
- [[images/wps5.jpg]]
+ [[images/wps5.png]]
 
 In the example, we introduced three libraries: `react.min.js`, `react-dom.min.js` and `babel.min.js`:
 
@@ -404,7 +406,7 @@ setInterval(tick, 1000);
 
 Now we can see a constantly changing time on the browser page：
 
-> [[images/wps6.png]]
+[[images/wps6.png]]
 
 <a id="Exp" />
 
