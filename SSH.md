@@ -12,7 +12,7 @@
 * <a href="#3"> The advantages of the SSH framework </a>
 * <a href="#8"> The disadvantages of the SSH framework </a>
 * <a href="#4"> The significance of the SSH framework </a>
-* <a href="#9"> The core code of SSH framework </a>
+
 * <a href="#5"> References </a>
 * <a href="#7"> Division of work </a>
 
@@ -187,6 +187,11 @@ In October 2018, Hibernate ORM 5.3 Final was released. It featured Java Persiste
 
 In December 2018, Hibernate ORM 5.4.0 Final was released.
 
+<a id="9" />
+
+# The core code of SSH framework
+![](https://img-blog.csdn.net/20180426095929633)
+
 <a id="3" />
 
 # The advantages of SSH framework
@@ -202,7 +207,8 @@ In December 2018, Hibernate ORM 5.4.0 Final was released.
 <a id="8" />
 
 # The disadvantages of SSH framework
-1.Hibernate has weaknesses in batch data processing, and it is suitable for Hibernate for simple addition, deletion and modification of single objects, but for batch modification and deletion, it is not suitable for Hibernate, which is also a weakness of the OR framework; to use the specific optimization mechanism of the database Is not suitable for use Improper application of Hibernate optimization strategy will cause a lot of resource consumption.  
+1.Hibernate has weaknesses in batch data processing, and it is suitable for Hibernate for simple addition, deletion and modification of single objects, but for batch modification and deletion, it is not suitable for Hibernate, which is also a weakness of the OR framework; to use the specific optimization mechanism of the database Is not suitable for use Improper application of Hibernate optimization strategy will cause a lot of resource consumption.   
+ 
 2.Spring relies on reflection, which affects performance. Reflection requires several times more code instructions than pure code.And Spring over relies on Design Patterns.And there are many configurations. XML configuration management is difficult and complicated. With the accumulation of time, all kinds of XML configurations appear in the system, which cannot be maintained by unified management. Updating and upgrading the application configuration must be re launched. Test efficiency starts slowly with the increase of configuration items.
 
 <a id="4" />  
@@ -213,11 +219,7 @@ The use of the framework can greatly shorten the development cycle of large-scal
 
 Application framework is more inclined to software reuse for professional fields. With the continuous development of software industry, various systems become more complex, and the fields involved are more and more broad. If every new system is received and re developed, it will be a very long process, reducing the work efficiency. If the staff in the team write their own, due to the different working styles of each person and the different ways of writing code, the project will become disorderly, and if there is a problem in the system, it is even more difficult to maintain it again. Therefore, SSH framework can make developers write programs as consistent as possible, which can reduce the maintenance complexity caused by different working habits. 
 
-<a id="9" />
 
-#The core code of SSH framework
-
-[[images/spring.jpg]]
 
 <a id="5" />
 
