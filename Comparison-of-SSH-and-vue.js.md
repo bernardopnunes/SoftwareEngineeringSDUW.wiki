@@ -72,7 +72,7 @@ In terms of work use, the trend toward the end of 2018 is that roughly the same 
 
 ## Which Framework to Choose
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTbjzll5t5Vs4tW90RIoraGtjIb_BgLil1oB0ADNO_DvpSbjIUg&usqp=CAU)
-
+![](https://cdn.spec-india.com/wp-content/uploads/2018/08/React-vs-Angular-vs-Vue-JS-Comparison-Detailed-Guide.jpg)
 1. Angular is the most mature framework, well supported by contributors, and a complete package.However, the learning curve is steep, and Angular's development concepts can be daunting to new developers.Angular is a good choice for companies with large teams and developers who already use TypeScript.
 1. React is just old enough to have a lot of contributions from the community.It is widely recognized.The React job market is pretty good, and the future of the framework looks bright.React is a good option for developers who are just starting out with front-end JavaScript frameworks, startups, and developers who like flexibility.The ability to seamlessly integrate with other frameworks provides a huge advantage for those who want some flexibility in their code.
 1. Vue is the latest product in the field and is not supported by big companies.However, over the past few years, it has done so well that it has become a strong competitor to Angular and React.This may be related to the fact that many Chinese giants such as alibaba and baidu have chosen Vue as their main front-end JavaScript framework.However, its future performance remains to be seen, and there are reasons for caution.If you prefer simplicity, but also flexibility, then Vue should be your choice.
