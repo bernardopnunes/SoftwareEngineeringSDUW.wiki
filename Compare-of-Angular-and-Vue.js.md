@@ -195,14 +195,12 @@ Angular’s learning curve is much steeper. The API surface of the framework is 
 
 ### Structure Comparasion
 
-![mvc](https://upload-images.jianshu.io/upload_images/15226743-7b9ec190c760b7a8.png?imageMogr2/auto-orient/strip|imageView2/2/w/601/format/webp)
-
-![mvvm](https://upload-images.jianshu.io/upload_images/15226743-1b2adc4a66e12c6e.png?imageMogr2/auto-orient/strip|imageView2/2/w/715/format/webp)
-
 * MVC = model, controller, view = essentially one-way communication = poor interactivity
 * MVVM = model, controller, cache, view = two-way communication = rich interactivity
  
 MVC:
+
+![mvc](https://upload-images.jianshu.io/upload_images/15226743-7b9ec190c760b7a8.png?imageMogr2/auto-orient/strip|imageView2/2/w/601/format/webp)
 
 Traditional MVC is where there is a
 * Model: Acts as the model for data
@@ -210,6 +208,8 @@ Traditional MVC is where there is a
 * Controller: Controls the interaction between Model and View, where view calls the controller to update model. View can call multiple controllers if needed.
 
 MVVM (Model View View Model)
+
+![mvvm](https://upload-images.jianshu.io/upload_images/15226743-1b2adc4a66e12c6e.png?imageMogr2/auto-orient/strip|imageView2/2/w/715/format/webp)
 
 ViewModel:
 * It is the representation of the state of the view.
