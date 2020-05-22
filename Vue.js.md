@@ -181,10 +181,6 @@ Called before the instance is destroyed. In this function, the instance is still
 Called after the Vue instance is destroyed. After calling this function, everything indicated by the Vue instance will be unbound, all event listeners will be removed, and all child instances will also be 
 destroyed.
 
-
-
-Below is a diagram for the instance lifecycle.
-![]https://raw.githubusercontent.com/wiki/Yuchen1108/Vue.js/1.png
 ***
 
 <a id="reasons" />
