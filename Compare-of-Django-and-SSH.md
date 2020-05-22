@@ -148,12 +148,10 @@ There is a lot of code to write in JSP, the controller is too flexible, and it l
 <a id="7" />
 
 # A comparison between the SSH framework and the Django framework
+* The Django framework is much more popular than the SSH framework
+
 ![](https://static.geekinsta.com/2019/12/mvc-architecture.jpg)
 ![](https://static.geekinsta.com/2019/12/mvt-architecture.jpg)
-  The SSH framework uses the MVC design pattern, and the Django framework uses the MVT design pattern.But MVT is yet another design pattern similar to MVC. It is also used for implementing web interfaces and applications but in contrast to MVC, the controller part is taken care for us by the framework itself.
+  * The SSH framework uses the MVC design pattern, and the Django framework uses the MVT design pattern.But MVT is yet another design pattern similar to MVC. It is also used for implementing web interfaces and applications but in contrast to MVC, the controller part is taken care for us by the framework itself.
 
-  Django has a powerful database access component. Django's Model layer comes with a database ORM component, so that developers can operate the database without learning the SQL language. But SSH requires a high level of familiarity with database statements.
-
-|Characteristic|Django|Bottle|
-|:--------|:--------|:--------|
-|Type|||
+  * Django has a powerful database access component. Django's Model layer comes with a database ORM component, so that developers can operate the database without learning the SQL language. But SSH requires a high level of familiarity with database statements.
