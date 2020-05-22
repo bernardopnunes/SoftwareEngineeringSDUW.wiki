@@ -14,8 +14,9 @@ The Hateful Eight
 * Reference
 
 ***
-<a id="a" />
 ## Django
+<a id="a" />
+
 
 ### Interview
 Django, pronounced [` d ʒ æ ŋ ɡ goes ʊ], is written in python open source web development framework, and follow the MVC design.
