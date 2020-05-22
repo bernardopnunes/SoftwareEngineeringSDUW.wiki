@@ -124,11 +124,11 @@ SSM is the mainstream Java EE enterprise framework after SSH, which is suitable 
 
 * same   
 1. Spring Dependency Injection (DI) manages the components of each layer, 
-1. using AOP aspect programming to manage transactions, logs, permissions, and more.
+   using AOP aspect programming to manage transactions, logs, permissions, and more.
 
 * difference
 1. Struts2 and SpringMVC controller control view and model interaction in different ways.
-1. Strtus2 is the Action class level, and SpringMVC is the method level, and it is easier to implement RESTful style.
+   Strtus2 is the Action class level, and SpringMVC is the method level, and it is easier to implement RESTful style.
 
 * Compare Struct and spring-mvc
 1. Struct  and spring-mvc are both responsible for fetching and forwarding, but there is a big difference between the two requests. Struct requests **_an Action class_**, that is, an Action class corresponds to a request, so the class intercepts and the data class of the request is Shared.However, spring-mvc is aimed at the request of **_method level_**, that is, a method corresponds to a request, which belongs to method interception, and the data method of the request is not Shared.
@@ -145,8 +145,6 @@ SSM is the mainstream Java EE enterprise framework after SSH, which is suitable 
 1. MyBitas is fast to get started, and Hibernate is relatively difficult to master.
 1. For advanced query, Mybatis needs to manually write the SQL statement, as well as the ResultMap.Hibernate has a good mapping mechanism that allows developers to focus more on business processes without having to worry about SQL generation and result mapping.
 1. Hibernate database portability is good, MyBatis database portability is not good, different databases need to write different SQL .
-
-<a id="Hibernate and MyBatis (comparison of two ORM frameworks)" />
 
 ## Hibernate and MyBatis (comparison of two ORM frameworks) 
 
