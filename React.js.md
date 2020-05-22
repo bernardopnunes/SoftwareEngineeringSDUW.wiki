@@ -232,7 +232,7 @@ Virtual DOM not only brings the simple UI development logic, but also brings the
 
 The component logic is written in JavaScript rather than templates, so you can easily pass data through your application and keep the state separate from the DOM.
 
-![img](file:///C:\Users\asus\AppData\Local\Temp\ksohtml19420\wps2.jpg) 
+![img](192.168.31.27/image/wps2.jpg) 
 
  
 <a id="Components" />
