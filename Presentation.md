@@ -5,11 +5,33 @@
 You can also put the link of your poster downside your group in [groups wiki page](Groups)
 
 ### Class 1
-* Team Wang
-* The Hateful Eight
-* 9-up
-* goodgood
-* The right light team
+1. The right light team
+
+Poster link:
+
+1. goodgood
+
+Poster link:
+
+1. 9-up
+
+Poster link:
+
+1. Petty and Low Group
+
+Poster link:
+
+1. The Hateful Eight
+
+Poster link:
+
+1. Team Wang
+
+Poster link:
+
+1. California
+
+Poster link:
 
 ### Class 2
 
