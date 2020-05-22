@@ -9,27 +9,27 @@ You can also put the link of your poster downside your group in [groups wiki pag
 
 Poster link:
 
-1. goodgood
+2. goodgood
 
 Poster link:
 
-1. 9-up
+3. 9-up
 
 Poster link:
 
-1. Petty and Low Group
+4. Petty and Low Group
 
 Poster link:
 
-1. The Hateful Eight
+5. The Hateful Eight
 
 Poster link:
 
-1. Team Wang
+6. Team Wang
 
 Poster link:
 
-1. California
+7. California
 
 Poster link:
 
