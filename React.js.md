@@ -1,10 +1,9 @@
-# Group： Team Wang
+## Group： Team Wang
 
-# Frameworks: `Vue.js` and `React.js`
-# Group Members:
-* Li Yang 
-* Nie Jiayu ((@NYYY0421)
+## Group Members:
 * Liang Yuhua (@monicastu)
+* Nie Jiayu ((@NYYY0421)
+*  Li Yang 
 * Sun Weimiao (@Frost2020)
 * Deng Wanli (@dengwanli7)
 * Pang Yuntian (@KP71)
@@ -16,8 +15,19 @@
 [TOC]
 
 
+## Catalog
+* <a href="#Over"> Overview </a>
+* <a href="#History">  Development History </a>
+* <a href="#Design"> Design philosophy and principle </a>
+* <a href="#Components"> Components Assembly </a>
+* <a href="#Characteristic"> Characteristic and Application Scenario </a>
+* <a href="#Adv"> Advantages and Disadvantages </a>
+* <a href="#Exa"> Simple Example </a>
+* <a href="#Exp"> Usage Experience </a>
+* <a href="#reference"> Reference </a>
 
-# 1. Overview
+<a id="Over" />
+## Overview
 
 ### What is `React.js`
 
@@ -35,7 +45,7 @@ Over the past few years, `react.js` has become one of the most popular tools for
 
 
 
-# 2. Development History
+## Development History
 
 ### `React.js` history timeline
 
@@ -198,8 +208,9 @@ It helped to improve overall efficiency and marked the birth of `reactjs`.
 >* March 29: React 16.3.0 is released
 
 
+<a id="Design" />
 
-# 3. `React.js's` Design philosophy and principle
+## Design philosophy and principle
 
 ### declarative
 
@@ -222,8 +233,9 @@ The component logic is written in JavaScript rather than templates, so you can e
 ![img](file:///C:\Users\asus\AppData\Local\Temp\ksohtml19420\wps1.jpg) 
 
  
+<a id="Components" />
 
-# 4. Components Assembly
+## Components Assembly
 
 Components are the building blocks of React applications. It’s almost impossible to build a React application and not make use of components. It’s widespread to the point that some third-party packages provide you with components you can use to integrate functionality into your application.
 
@@ -243,8 +255,9 @@ The component accepts certain props, such as the attributes that we need to make
 <img src="file:///C:\Users\asus\AppData\Local\Temp\ksohtml5324\wps1.jpg" alt="img" /><img src="file:///C:\Users\asus\AppData\Local\Temp\ksohtml5324\wps1.jpg" alt="img"  /><img src="file:///C:\Users\asus\AppData\Local\Temp\ksohtml5324\wps1.jpg" alt="img" /><img src="file:///C:\Users\asus\AppData\Local\Temp\ksohtml5324\wps1.jpg" alt="img"  /> 
 
  
+<a id="Characteristic" />
 
-# 5. Characteristic and Application Scenario
+## Characteristic and Application Scenario
 
 ###### Characteristic
 
@@ -269,14 +282,10 @@ The component accepts certain props, such as the attributes that we need to make
 > * If you want a library that is adaptable for both web nd native apps, go with React.It brings all kinds of elements that developers can't find in the web development framework for many years.
 
 
+<a id="Adv" />
+## Advantages and Disadvantages
 
-# 6. Advantage and Disadvantage of `react.js`
-
-### Weak point of react.js
-
-As `react.js` becomes a popular type of Java framework, its shortage comes into being. First of all, eact is a UI component, which can be used in combination with other frameworks. As a consequence, it is not suitable for a complete framework or front-end development at present. Second, there is just a small amount of third-party components designed for react, which is obviously fewer than other java framework like angular. Moreover, react is a little bit complex and requires deep knowledge, because you have to learn HTML and CSS before using it. last, react is still evolving and not widely used in large project development. The most famous development made by react is Yahoo Email. So there will be a lot of errors and problems that developers never meet. 
-
-### Advantage of `react.js`
+### Advantages of `react.js`
 
 >* Declarative design - React adopts declarative paradigm, which can easily describe applications. React makes it easy to create an interactive UI. Design a simple view for each state of your application. When the data changes, React can effectively update and correctly render components. Writing the UI in a declarative way can make your code more reliable and easy to debug.
 >
@@ -290,9 +299,13 @@ As `react.js` becomes a popular type of Java framework, its shortage comes into 
 >
 >* Learn once, write anywhere - no matter what technology stack you are using now, you can always introduce React to develop new features without rewriting existing code. React can also use node for server rendering, or use React native to develop native mobile applications.
 
+### Disadvantages of react.js
 
+As `react.js` becomes a popular type of Java framework, its shortage comes into being. First of all, eact is a UI component, which can be used in combination with other frameworks. As a consequence, it is not suitable for a complete framework or front-end development at present. Second, there is just a small amount of third-party components designed for react, which is obviously fewer than other java framework like angular. Moreover, react is a little bit complex and requires deep knowledge, because you have to learn HTML and CSS before using it. last, react is still evolving and not widely used in large project development. The most famous development made by react is Yahoo Email. So there will be a lot of errors and problems that developers never meet. 
 
-# 7. Simple Example
+<a id="Exa" />
+
+## Simple Example
 
 ### hello world:
 
@@ -388,7 +401,8 @@ Now we can see a constantly changing time on the browser page：
 
 > ![image-20200522070912055](C:\Users\asus\AppData\Roaming\Typora\typora-user-images\image-20200522070912055.png)
 
-# 8. Experience of `react.js`
+<a id="Exp" />
+##Usage Experience
 
 >* l React is more suitable for experienced teams, because react is not a complete framework but has a huge ecological environment. If you and your team are sophisticated enough, you can build a framework suitable for your own project as you like, which is very flexible, and the application built is also highly compatible with the current project.
 >
@@ -399,8 +413,9 @@ Now we can see a constantly changing time on the browser page：
 >* l Reactjs is an interesting and expressive JavaScript library, which has its applicable scenarios, many precautions and errors. Generally speaking, learning it won't make people regret
 
 
+<a id="#reference" />
 
-# 9. Reference
+## Reference
 
 1. [En.wikipedia.org. 2020. React (Web Framework). [online][Accessed 21 May 2020]. ](https://en.wikipedia.org/wiki/React_(web_framework))
 
@@ -416,7 +431,6 @@ Now we can see a constantly changing time on the browser page：
 7. [Components Assembly 2]( https://css-tricks.com/advanced-tooling-for-web-components/)
 8. [Weak point of react.js 1]([https://blog.csdn.net/weixin_30300523/article/details/98063466#%E5%A4%A7%E5%A4%9A%E6%95%B0%E5%9D%91%E6%B2%A1%E8%B8%A9%E5%87%BA%E6%9D%A5](#大多数坑没踩出来))
 9. [Weak point of react.js 2](https://www.zhihu.com/question/263638712)
-
 10. [advantage of react.js](https://react.docschina.org/tutorial/tutorial.html)
 11. [advantage of react.js](https://www.zybuluo.com/zhongjianxin/note/832918)
 12. [simple example 1](https://reactjs.org/docs/hello-world.html)
