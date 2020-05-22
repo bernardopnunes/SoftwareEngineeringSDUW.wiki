@@ -45,7 +45,7 @@ AngularJS is a JavaScript-based open-source front-end web framework mainly maint
 
 ## React
 ![](https://iotvnaw69daj.i.optimole.com/6LNb4wA-th3lj9kg/w:141/h:132/q:90/dpr:1.5/https://mk0codeinwp10tp0961a.kinstacdn.com/wp-content/uploads/2019/01/react-logo.png)
-
+React, developed by Facebook, was initially released in 2013. Facebook uses React extensively in their products (Facebook, Instagram, and WhatsApp). The current stable version is 16.X, released in November 2018 (with smaller incremental updates since then).
 <a id="Vue" />
 
 ## Vue
@@ -71,7 +71,7 @@ In terms of work use, the trend toward the end of 2018 is that roughly the same 
 <a id="Which Framework to Choose" />
 
 ## Which Framework to Choose
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTcwOL-wBD0zQ4pEtD1Fzsk5hDLhYxnoNE4s7AtaAvttobthKix&usqp=CAU)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTbjzll5t5Vs4tW90RIoraGtjIb_BgLil1oB0ADNO_DvpSbjIUg&usqp=CAU)
 
 1. Angular is the most mature framework, well supported by contributors, and a complete package.However, the learning curve is steep, and Angular's development concepts can be daunting to new developers.Angular is a good choice for companies with large teams and developers who already use TypeScript.
 1. React is just old enough to have a lot of contributions from the community.It is widely recognized.The React job market is pretty good, and the future of the framework looks bright.React is a good option for developers who are just starting out with front-end JavaScript frameworks, startups, and developers who like flexibility.The ability to seamlessly integrate with other frameworks provides a huge advantage for those who want some flexibility in their code.
