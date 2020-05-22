@@ -13,6 +13,7 @@
 * <a href="#code"> Helloworld in Vue.js </a>
 * <a href="#using"> Who is using Vue.js </a>
 * <a href="#integrated"> Vue.js Frontend with a Spring Boot Backend </a>
+* <a href="#reference"> Reference </a>
 
 <a id="Over" />
 
@@ -161,3 +162,6 @@ More than 700 companies are using Vue.js. Some of the most important are: Xiaomi
 
 #### Friendly Recommends
 [We fairly recommend you to have a glance about another most popular modern JavaScript frameworks(as you metioned in Overview): Angular](https://github.com/bernardopnunes/SoftwareEngineeringSDUW/wiki/Angular)
+
+<a id="reference" />
+* 2020. 1.2.3 Vue.Js的发展历史. [online] Available at: <https://book.51cto.com/art/201610/519257.htm> [Accessed 22 May 2020].
