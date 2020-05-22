@@ -8,6 +8,7 @@ Group:Seven Dwarves
 * <a href="#5"> The disadvantages of Django </a>
 * <a href="#6"> The disadvantages of SSH </a>
 * <a href="#7"> A comparison between the SSH framework and the Django framework </a>
+* <a href="#8"> Reference </a>
 
 <a id="1" />
 
@@ -155,3 +156,11 @@ There is a lot of code to write in JSP, the controller is too flexible, and it l
   * The SSH framework uses the MVC design pattern, and the Django framework uses the MVT design pattern.But MVT is yet another design pattern similar to MVC. It is also used for implementing web interfaces and applications but in contrast to MVC, the controller part is taken care for us by the framework itself.
 
   * Django has a powerful database access component. Django's Model layer comes with a database ORM component, so that developers can operate the database without learning the SQL language. But SSH requires a high level of familiarity with database statements.
+
+<a id="8" />
+
+# Reference
+1. [https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django)
+2. [https://realpython.com/tutorials/django/](https://realpython.com/tutorials/django/)
+3. [https://blog.csdn.net/ycclydy/article/details/80451571](https://blog.csdn.net/ycclydy/article/details/80451571)
+4. [https://www.cnblogs.com/wuxiang/archive/2014/03/01/3574980.html](https://www.cnblogs.com/wuxiang/archive/2014/03/01/3574980.html)
