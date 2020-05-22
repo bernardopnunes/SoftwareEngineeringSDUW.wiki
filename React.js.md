@@ -339,7 +339,7 @@ ReactDOM.render(
 ```
 
 It displays a heading saying “Hello, world!” on the page.
-[[images/wps5.jpg|width=600px]]
+> [[images/wps5.jpg|width=600px]]
 
 In the example, we introduced three libraries: `react.min.js`, `react-dom.min.js` and `babel.min.js`:
 
