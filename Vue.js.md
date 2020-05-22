@@ -9,7 +9,11 @@
 * <a href="#whatis"> what is Vue.js </a>
 * <a href="#History"> The development history of Vue. js </a>
 * <a href="#advan"> Advantage of Vue.js </a>
+* <a href="#disadvan"> Disadvantage of Vue.js </a>
+* <a href="#lifecycle"> Lifecycle of Vue.js </a>
 * <a href="#reasons"> 3 reasons to use Vue.js </a>
+* <a href="#syntax"> Template syntax of Vue.js </a>
+* <a href="#method"> Common Method of Vue.js </a>
 * <a href="#code"> Helloworld in Vue.js </a>
 * <a href="#using"> Who is using Vue.js </a>
 * <a href="#integrated"> Vue.js Frontend with a Spring Boot Backend </a>
