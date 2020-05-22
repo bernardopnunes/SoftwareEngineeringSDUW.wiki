@@ -1,0 +1,133 @@
+# Groups:
+9-up
+
+# Catalog
+* <a href="#Introduction"> Introduction </a>
+* <a href="#Angular vs React vs Vue"> Angular vs React vs Vue </a>
+    * <a href="#Angular"> Angular </a>
+    * <a href="#React"> React </a>
+    * <a href="#Vue"> Vue </a>
+    * <a href="#Summary"> Summary </a>
+* <a href="#SSH vs SSM"> SSH vs SSM </a>
+    * <a href="#SSH"> SSH </a>
+    * <a href="#SSM"> SSM </a>
+    * <a href="#Comparison of SSH and SSM"> Comparison of SSH and SSM </a>
+    * <a href="#Summary"> Summary </a>
+* <a href="#Reference"> Reference </a>
+
+<a id="Introduction" />
+
+# introduction
+
+As is known to all, Vue. Js is a **_JavaScript framework (front frame)_**, and SSH is **_a framework of Java (back-end framework)_**, so there is no comparable.
+
+Of course, we can use Vue+SSH for web development.
+
+So our group chose to compare Vue and Angular and React , SSH and SSM
+
+<a id="Angular vs React vs Vue" />
+Vue、Angular and React are the most popular JS framework
+
+# Angular vs React vs Vue
+![](https://iotvnaw69daj.i.optimole.com/6LNb4wA-93aahUJQ/w:509/h:259/q:90/dpr:1.5/https://mk0codeinwp10tp0961a.kinstacdn.com/wp-content/uploads/2019/01/angular-vs-vue-vs-react.jpg)
+
+<a id="Angular" />
+
+## Angular
+
+<a id="React" />
+
+## React
+
+<a id="Vue" />
+
+## Vue
+
+<a id="Summary" />
+
+## Summary
+
+<a id="SSH vs SSM" />
+
+# SSH vs SSM
+
+**SSH and SSM are the popular MVC open source framework for enterprise-level development.**
+
+<a id="SSH" />
+
+## SSH
+SSH is an integrated framework of Struts + Spring + Hibernate, and is a web application framework.
+
+SSH integrated framework for the system from the responsibilities divided into four layers: express layer,  data persistence layer and domain model layer, to help developers build a clear structure in the short term, good reusability, maintenance convenient web applications. The use of Struts as the system’s overall infrastructure, responsible for the MVC separation, in the Struts framework of the model, control business jump, provide support to the persistence layer using Hibernate framework, Spring to do management.
+
+**SSH usually uses Struts2 as the controller, spring as the transaction layer, and hibernate as the persistence layer.**
+
+![](http://img.blog.csdn.net/20140827172242775?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvaml1cWl5dWxpYW5n/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
+
+<a id="SSM" />
+
+## SSM
+SSM , which is the abbreviation of Spring + Spring MVC + MyBatis, relies on injection DI to manage the components of each layer, and USES aspect-oriented programming AOP to manage things, logs, permissions, etc.SpringMVC represents the Model View Controller, which receives external requests, distributes and processes them.Mybatis is a jdbc-based framework that is mainly used to operate databases and associate business entities with data tables.
+SSM is the mainstream Java EE enterprise framework after SSH, which is suitable for building various large enterprise application systems.
+
+**SSM usually uses springMVC as the controller, spring as the transaction layer, and MyBatis as the persistence layer .**
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSG4HFleuta-xURGT_8Uc5crRuuxKXdociYprE9D_eJ3Zl19ha8&usqp=CAU)
+
+<a id="Comparison of SSH and SSM" />
+
+## Comparison of SSH and SSM
+* overview
+
+|               | SSH           | SSM           |
+| :------------ |:-------------:| -------------:|
+| View          | JSP           | JSP           |
+| Controller    | struts2       | SpringMVC     |
+| Service       | Java          | Java          |
+| DAO           | Hibernate     | MyBatis       |
+| DB            | Mysql/Oracle  | Mysql/Oracle  |
+| Bean          | Spring        | Spring        |
+
+* same   
+1. Spring Dependency Injection (DI) manages the components of each layer, 
+1. using AOP aspect programming to manage transactions, logs, permissions, and more.
+differences: 
+
+* difference
+1. Struts2 and SpringMVC controller control view and model interaction in different ways.
+1. Strtus2 is the Action class level, and SpringMVC is the method level, and it is easier to implement RESTful style.
+
+* Compare Struct and spring-mvc
+1. Struct  and spring-mvc are both responsible for fetching and forwarding, but there is a big difference between the two requests. Struct requests **_an Action class_**, that is, an Action class corresponds to a request, so the class intercepts and the data class of the request is Shared.However, spring-mvc is aimed at the request of **_method level_**, that is, a method corresponds to a request, which belongs to method interception, and the data method of the request is not Shared.
+1. spring-mvc configuration files are relatively few, easy to get started, can speed up the speed of software development, personal experience is effective.
+1. The entry of spring-mvc is at the **Servlet** level while the Struct is at the **Filter** level.
+
+![A working diagram of Struct](http://p3.pstatp.com/large/f740001068a5c16f544)
+![A working diagram of spring-mvc](http://p1.pstatp.com/large/f7500089dc67ac93a17)
+
+* The differences between Hibernate and MyBitas for operating on persistent layer
+
+1. Hibernate  is an O/R relationship, that is to complete the mapping between the database table and the persistence class, and MyBitas is for sql-maping, personal understanding is a Hibernate to encapsulate the database, you can call the corresponding database operation statement HQL, and MyBitas is the original database operation statement.
+1. Based on the reasons in 1, Hibernate optimization is relatively difficult to MyBitas.
+1. MyBitas is fast to get started, and Hibernate is relatively difficult to master.
+1. For advanced query, Mybatis needs to manually write the SQL statement, as well as the ResultMap.Hibernate has a good mapping mechanism that allows developers to focus more on business processes without having to worry about SQL generation and result mapping.
+1. Hibernate database portability is good, MyBatis database portability is not good, different databases need to write different SQL .
+
+
+<a id="Summary" />
+
+## Summary
+
+SSM and SSH are mainly different in the way of implementation of MVC and the persistence of ORM(Hiibernate and Mybatis)
+SSM is becoming more and more lightweight, making annotation development to the extreme. And ORM implementation is more flexible, and SQL optimization is easier.SSH pays more attention to configuration development. Hiibernate is more object-oriented to the complete encapsulation of JDBC, and the data maintenance of additions, deletions and changes is more automated, but the SQL optimization is weaker and the entry threshold is slightly higher. 
+
+(Here's a personal opinion: Although SSH is very heavy, it is good for understanding MVC model and even IOC, and quite suitable for practicing. However, SSM makes people feel fast when used. No matter OOP or AOP oriented programming, it gives people a kind of transparent pleasure.)
+
+<a id="Reference" />
+
+# Reference
+Huang, Y. and Liu, X, 2020. [online] Blog.csdn.net. Available at: <https://blog.csdn.net/HAH159/article/details/81211880> [Accessed 20 May 2020].
+
+Huang, Y. and Liu, X., 2020. [online] Available at: <https://zhuanlan.zhihu.com/p/44149566> [Accessed 21 May 2020].
+
+Liu, X. and Huang, Y., 2020. [online] Available at: <https://www.jianshu.com/p/ae1b0287cd0a> [Accessed 21 May 2020].
