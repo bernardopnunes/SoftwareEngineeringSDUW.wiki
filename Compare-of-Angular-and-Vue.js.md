@@ -191,7 +191,34 @@ Recent versions of Angular, with AOT compilation and tree-shaking, have been abl
 
 To get started with Vue, all you need is familiarity with HTML and ES5 JavaScript (i.e. plain JavaScript). With these basic skills, you can start building non-trivial applications within less than a day of reading the guide.
 
-Angular’s learning curve is much steeper. The API surface of the framework is huge and as a user you will need to familiarize yourself with a lot more concepts before getting productive. 
+Angular’s learning curve is much steeper. The API surface of the framework is huge and as a user you will need to familiarize yourself with a lot more concepts before getting productive.
+
+### Structure Comparasion
+
+![mvc](https://upload-images.jianshu.io/upload_images/15226743-7b9ec190c760b7a8.png?imageMogr2/auto-orient/strip|imageView2/2/w/601/format/webp)
+
+![mvvm](https://upload-images.jianshu.io/upload_images/15226743-1b2adc4a66e12c6e.png?imageMogr2/auto-orient/strip|imageView2/2/w/715/format/webp)
+
+* MVC = model, controller, view = essentially one-way communication = poor interactivity
+* MVVM = model, controller, cache, view = two-way communication = rich interactivity
+ 
+MVC:
+
+Traditional MVC is where there is a
+* Model: Acts as the model for data
+* View : Deals with the view to the user which can be the UI
+* Controller: Controls the interaction between Model and View, where view calls the controller to update model. View can call multiple controllers if needed.
+
+MVVM (Model View View Model)
+
+ViewModel:
+* It is the representation of the state of the view.
+* It holds the data that’s displayed in the view.
+* Responds to view events, aka presentation logic.
+* Calls other functionalities for business logic processing.
+* Never directly asks the view to display anything.
+
+
 
 <a id="code" />
 
