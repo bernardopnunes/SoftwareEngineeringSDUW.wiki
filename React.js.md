@@ -3,8 +3,8 @@ Team Wang
 
 ## Group Members:
 * Liang Yuhua (@monicastu)
-* Nie Jiayu ((@NYYY0421)
-* Li Yang 
+* Nie Jiayu (@NYYY0421)
+* Li Yang (@kuba-ly)
 * Sun Weimiao (@Frost2020)
 * Deng Wanli (@dengwanli7)
 * Pang Yuntian (@KP71)
