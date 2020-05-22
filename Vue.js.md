@@ -184,7 +184,7 @@ destroyed.
 
 
 Below is a diagram for the instance lifecycle.
-
+![]https://raw.githubusercontent.com/wiki/Yuchen1108/Vue.js/1.png
 ***
 
 <a id="reasons" />
@@ -201,6 +201,66 @@ Vue.js includes the core module that allows you to build components as we discov
 Vue.js is only ~30 KB gzipped with the core module, the router and Vuex.
 A minimal footprint offers short load time, meaning higher speed for users and better ranking on the speed criterium for Google crawler
 
+<a id="syntax" />
+
+## Template syntax of Vue.js
+* Vue.js uses HTML-based template syntax, allowing developers to declaratively bind dom to the data of the underlying vue instance.
+*  All vue.js templates are legal HTML, so they can be parsed by standard browsers and HTML parsers.
+
+* In the underlying implementation, vue compiles the template into a virtual dom rendering function. Combined with the response system, vue can calculate the minimum number of components that need to be re-rendered and reduce the number of dom operations. This can increase the efficiency of JavaScript.
+
+<a id="method" />
+
+## Common method     
+       
+1. Take DOM element
+  ```ref="aaa"   this.$refs.aaa```
+
+2. element-ui
+
+  main.js
+```
+import Element from 'element-ui'
+
+Vue.use(Element)
+Page
+<el-carousel :interval="3000">
+    <el-carousel-item v-for="(list,ind) in Imgs" :key="ind">
+        <img :src="list.picUrl" class="img_res">
+    </el-carousel-item>
+</el-carousel>
+
+style
+ @import url('element-ui/lib/theme-chalk/index.css');
+```
+
+***
+
+3. mock
+Download the bag：
+    mock-axios-adapter
+
+
+***
+
+```
+import mockjs from 'mockjs';
+import axios from 'axios';
+import axiosAdapter from 'mock-axios-adapter'  
+
+
+const mock = new axiosAdapter(axios);
+
+mock.onGet('address').reply(200,{
+    errCode:0,
+    errMsg:'',
+    result:[{
+        url:'./static/img/banner.jpg'
+    }]
+})
+```
+
+***
 
 
 <a id="code" />
@@ -229,6 +289,8 @@ A minimal footprint offers short load time, meaning higher speed for users and b
    })
 
 ```
+
+***
 
 <a id="using" />
 
