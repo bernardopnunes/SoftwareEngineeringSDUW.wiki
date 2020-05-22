@@ -55,14 +55,16 @@ The installation for VueJS is very easy to start with. Any developer can easily 
 
 ## A Comparison Angular vs. React vs. Vue
 
-* Usage and popularity
+### Usage and popularity
 
 A good measure of their popularity is the number of stars their GitHub repository has acquired.React and R have always been popular, and the number of stars on Vue changed suddenly in mid-2016. Recently, Vue was one of the most popular frameworks along with React.
 ![](https://iotvnaw69daj.i.optimole.com/6LNb4wA-R5StNuCI/w:693/h:452/q:90/dpr:1.5/https://mk0codeinwp10tp0961a.kinstacdn.com/wp-content/uploads/2019/01/star-history.png)
 
 In terms of work use, the trend toward the end of 2018 is that roughly the same number of jobs require V or d, while Vue work is still only a fraction of that number (about 20%).The list is certainly not exhaustive, but it is a good reflection of the tech industry as a whole.If you're looking at the current job market, your best bet is to study Angular or X.However, given the popularity of Vue over the past three years, it may take a while for projects that use Vue to match the other two
 ![](https://s3.tproger.ru/uploads/2018/12/1_a8ANIeKV-H8uTXaXOcfPEQ1.png)
-* 
+
+### 举起对比
+![](https://dzone.com/storage/temp/10880637-inforgrafic-react-angular-vue.jpg)
 
 <a id="Summary" />
 
