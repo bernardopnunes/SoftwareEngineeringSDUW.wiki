@@ -443,3 +443,4 @@ Vue.js is very popular when it comes to creating rich User Interface and Single 
 *  Pros and Cons of the Vue.js Framework [https://medium.com/@ronak8036/pros-and-cons-of-the-vue-js-framework-8015dcbc05ef](https://medium.com/@ronak8036/pros-and-cons-of-the-vue-js-framework-8015dcbc05ef)
 *  Blog.csdn.net. 2020. Vue.Js 的 介绍_Javascript_LHQ的博客-CSDN博客. [online] Available at: <https://blog.csdn.net/qq_40415721/article/details/81778643> [Accessed 22 May 2020].
 *   Cnblogs.com. 2020. Vue 组件系统 - 与鹿逐秋 - 博客园. [online] Available at: <https://www.cnblogs.com/wangyueping/p/11445766.html> [Accessed 22 May 2020].
+* 简书. 2020. Github Markdown语法--图文详解. [online] Available at: <https://www.jianshu.com/p/8d7325f54ce4> [Accessed 22 May 2020].
