@@ -423,7 +423,7 @@ Now we can see a constantly changing time on the browser page：
 
 2. [Baijiahao.baidu.com. 2020. **React.Js会在2019年继续占据主导地位吗？** [Accessed 21 May 2020].](https://baijiahao.baidu.com/s?id=1623170597316218984&wfr=spider&for=pc)
 
-3. [`react.js`'s history ](\1. https://www.jianshu.com/p/ad533d71f79e)
+3. [`react.js`'s history ]( https://www.jianshu.com/p/ad533d71f79e)
 
 4. [`react.js`'s design philosophy and principle 1](https://react.docschina.org/)
 
@@ -431,7 +431,7 @@ Now we can see a constantly changing time on the browser page：
 
 6. [Components Assembly 1](https://css-tricks.com/demonstrating-reusable-react-components-in-a-form/)
 7. [Components Assembly 2]( https://css-tricks.com/advanced-tooling-for-web-components/)
-8. [Weak point of react.js 1( https://blog.csdn.net/weixin_30300523/article/details/98063466#%E5%A4%A7%E5%A4%9A%E6%95%B0%E5%9D%91%E6%B2%A1%E8%B8%A9%E5%87%BA%E6%9D%A5/)
+8. [Weak point of react.js 1]( https://blog.csdn.net/weixin_30300523/article/details/98063466#%E5%A4%A7%E5%A4%9A%E6%95%B0%E5%9D%91%E6%B2%A1%E8%B8%A9%E5%87%BA%E6%9D%A5/)
 9. [Weak point of react.js 2](https://www.zhihu.com/question/263638712)
 10. [advantage of react.js](https://react.docschina.org/tutorial/tutorial.html)
 11. [advantage of react.js](https://www.zybuluo.com/zhongjianxin/note/832918)
