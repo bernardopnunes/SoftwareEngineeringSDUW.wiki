@@ -28,11 +28,11 @@ Team Wang
 
 ## Brief Introduction
 ### What is React.js
-![icon of vue](https://image.baidu.com/search/detail?ct=503316480&z=0&ipn=d&word=vue&step_word=&hs=0&pn=0&spn=0&di=85800&pi=0&rn=1&tn=baiduimagedetail&is=0%2C0&istype=0&ie=utf-8&oe=utf-8&in=&cl=2&lm=-1&st=undefined&cs=4033928386%2C170588045&os=1986517744%2C877216740&simid=91904665%2C678950132&adpicid=0&lpn=0&ln=1741&fr=&fmq=1590125022945_R&fm=&ic=undefined&s=undefined&hd=undefined&latest=undefined&copyright=undefined&se=&sme=&tab=0&width=undefined&height=undefined&face=undefined&ist=&jit=&cg=&bdtype=0&oriquery=&objurl=http%3A%2F%2Fzbjquan.zbjimg.com%2Fforum%2F7niu%2F201809%2F28%2F175317az6j6wxrjsej171j.jpg&fromurl=ippr_z2C%24qAzdH3FAzdH3Fq7wg_z%26e3Bzk3_z%26e3Bv54AzdH3Fu5674_z%26e3Brir%3F451%3Detjopi6jw1%26pt1%3D809al&gsm=1&rpstart=0&rpnum=0&islist=&querylist=&force=undefined)
+![icon of react](//5b0988e595225.cdn.sohucs.com/q_70,c_zoom,w_640/images/20171227/b7e5c603f92f4f5f9e0a820d134809d3.webp)
 React.js (also known as React) is a JavaScript library for building user interfaces. It is an open source JavaScript framework that aims to create compelling and rich Web applications that can run efficiently with minimal coding. React.js focuses on the functionality of individual components, and developers find their newly developed web pages render faster.In addition to having the flexibility to cover extensive usage test exceptions, it also has a large tutorial base and a large developer community that can provide solutions for new developers as well as experienced developers.
 
 ### What is Vue.js
-![icon of react](https://image.baidu.com/search/detail?ct=503316480&z=0&ipn=d&word=react&step_word=&hs=0&pn=0&spn=0&di=168190&pi=0&rn=1&tn=baiduimagedetail&is=0%2C0&istype=2&ie=utf-8&oe=utf-8&in=&cl=2&lm=-1&st=-1&cs=2035944494%2C3453366933&os=901036186%2C2282530677&simid=3461204265%2C361676678&adpicid=0&lpn=0&ln=1664&fr=&fmq=1590126015899_R&fm=result&ic=&s=undefined&hd=&latest=&copyright=&se=&sme=&tab=0&width=&height=&face=undefined&ist=&jit=&cg=&bdtype=0&oriquery=&objurl=http%3A%2F%2Fimage109.360doc.com%2FDownloadImg%2F2018%2F07%2F2513%2F139447063_3_2018072501134013.png&fromurl=ippr_z2C%24qAzdH3FAzdH3Fooo_z%26e3Bnma15v_z%26e3Bv54AzdH3Fv5gpjgpAzdH3F8bAzdH3Fa0dcAzdH3F8nAzdH3F09d0cbc_00nal0mdl_z%26e3Bfip4s&gsm=1&rpstart=0&rpnum=0&islist=&querylist=&force=undefined)
+![icon of vue](//5b0988e595225.cdn.sohucs.com/q_70,c_zoom,w_640/images/20171227/0cffdcd8dd984d7a84baa36ab4e9a58a.webp)
 Vue.js is a set of progressive JavaScript frameworks for building user interfaces.Unlike other large frameworks, Vue is designed to be applied layer by layer from the bottom up.The core Vue libraries focus only on the view layer and are very easy to learn and integrate with other libraries or existing projects.On the other hand, Vue is fully capable of driving complex single-page applications developed using single-file components and libraries supported by the Vue ecosystem.The goal of vue. js is to achieve responsive data binding and composite view components through the simplest possible API.
 
 <a id="adv" />
@@ -129,9 +129,9 @@ Vue.js is a set of progressive JavaScript frameworks for building user interface
 <a id="app" />
 
 ## Application scenarios
-### Vue
+### Vue.js
 
-`Vue` is suitable for mobile UI frameworks.Vue is a lightweight, high-performance, componentized MVVM library with a concise API that is easy to use. 
+`Vue.js` is suitable for mobile UI frameworks.Vue is a lightweight, high-performance, componentized MVVM library with a concise API that is easy to use. 
 
 Here are some examples of excellent Vue UI component libraries.
 
@@ -145,7 +145,7 @@ Here are some examples of excellent Vue UI component libraries.
 
 ### React
 
-It is a powerful UI library that can be used to build projects suitable for small and medium-sized organizations, even large organizations.
+`React.js` is a powerful UI library that can be used to build projects suitable for small and medium-sized organizations, even large organizations.
 
 Here are some project areas where react.js should be used:
 
@@ -209,7 +209,7 @@ In summary, react is currently more popular than Vue because it has a stronger t
 | Model                      | Virtual DOM(Document Object Model)                           | Virtual DOM HTML-based templates                             |
 | Function                   | Can be used as a base in the development of single-page or mobile applications | Web application framework capable of powering advanced single-page applications |
 | Simplicity                 | React is more complex than Vue                               | Vue is simpler than React                                    |
-| Notable feature            | *One-way data binding with props *Stateful components *Virtual DOM *Lifecycle methods *JSX (JavaScript XML) *Architecture beyond HTML | *HTML-based template *Reactivity *Components (divide the whole app into small, self-contained, and   reusable components) *Transitions *Routing *Integrations |
+| Notable feature            | One-way data binding with props Stateful components Virtual DOM Lifecycle methods JSX (JavaScript XML) Architecture beyond HTML | HTML-based template Reactivity Components (divide the whole app into small, self-contained, and   reusable components) Transitions *Routing *Integrations |
 | Boots trap application     | CRA (Create React App)                                       | Vue-cli                                                      |
 | Rendering mechanism        | All subcomponents are re rendered                            | Trace the dependencies of each component without re rendering the entire component tree |
 | Data binding               | One way data flow                                            | Two way binding                                              |
@@ -242,15 +242,15 @@ Counters **implemented** with React and Vue
 
 Let's deconstruct the code step by step:
 
-• there are some import statements at the top of all three frameworks
+• There are some import statements at the top of all three frameworks
 
 • React prefers the object-oriented paradigm, which is to create a counter component class. Vue follows a similar paradigm by creating an instance of a new Vue class and passing information to it.
 
 • In terms of the count variable, React instantiates the component within its constructor, while Vue sets these properties in its data and state.
 
-• you may notice that React and Vue have the same way of interacting with the count variable. React use inherited from React.Component  To modify its state, Vue modifies it directly this.count 。
+• You may notice that React and Vue have the same way of interacting with the count variable. React use inherited from React.Component  To modify its state, Vue modifies it directly this.count.
 
-• finally, all the frameworks are mounted on the app element. Each framework has a slightly different syntax, while Vue uses the most direct syntax, providing maximum versatility by using element selectors instead of elements.
+• Finally, all the frameworks are mounted on the app element. Each framework has a slightly different syntax, while Vue uses the most direct syntax, providing maximum versatility by using element selectors instead of elements.
 
 • Vue's code seems shorter in absolute length, and the way element selectors are mounted is a good enhancement. React looks like the most code, but that doesn't mean it's hard to understand.
 
@@ -327,7 +327,7 @@ In Vue, you don't need to use methods such as setstate() to change its state. In
 
 ## Summary
 
-| ***\*Characteristics\**** | **********\*React.js\***********                       | ***\*Vue.js\****                                             |
+|     Characteristics       |            React.js                                          |        Vue.js                                               |
 | ------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | Type                      | JavaScript Library                                           | JavaScript Library                                           |
 | Popularity                | Popular                                                      | Popular ,Slowly gaining places                               |
