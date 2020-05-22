@@ -160,7 +160,7 @@ SpringMVC is a member of the Spring family. And Spring is a framework that combi
 
 * Django debug has detailed information: it is easy to find out where the code error is.
 
-# coding experience and Conclusion
+# Coding experience and Conclusion
 
 * In terms of program structure, the relative definition of Java can be their own constraints and configuration, and can completely according to our own company's structure and habits to write. Django is also relatively similar, for static directory through the system's OS, path and setting configuration can specify the corresponding directory as a static directory or file upload directory and similar functions. 
 
