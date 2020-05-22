@@ -7,6 +7,8 @@
     * <a href="#Angular"> Angular </a>
     * <a href="#React"> React </a>
     * <a href="#Vue"> Vue </a>
+    * <a href="#A  Comparison Angular vs. React vs. Vue"> A  Comparison Angular vs. React vs. Vue</a>
+    * <a href="#Which Framework to Choose"> Which Framework to Choose </a>
     * <a href="#Summary"> Summary </a>
 * <a href="#SSH vs SSM"> SSH vs SSM </a>
     * <a href="#SSH"> SSH </a>
