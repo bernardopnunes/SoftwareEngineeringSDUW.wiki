@@ -227,7 +227,7 @@ When developing based on React, all DOM construction is done through virtual DOM
 
 ### component-based
 
-Virtual DOM not only brings the simple UI development logic, but also brings the idea of componentized development. The so-called components are the encapsulated UI parts with independent `functions.By` creating components that have their own states, which then make up a more complex UI.
+Virtual DOM not only brings the simple UI development logic, but also brings the idea of componentized development. The so-called components are the encapsulated UI parts with independent functions. By creating components that have their own states, which then make up a more complex UI.
 
 The component logic is written in JavaScript rather than templates, so you can easily pass data through your application and keep the state separate from the DOM.
 
