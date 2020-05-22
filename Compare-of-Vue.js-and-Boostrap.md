@@ -1,12 +1,31 @@
 # Group: 
 Petty and Low Group
+
+# Catalog
+* <a href="#Bootstrap"> Bootstrap </a>
+* <a href="#prosbt"> Pros of Bootstrap </a>
+* <a href="#consbt"> Cons of Bootstrap </a>
+* <a href="#Vue.js"> Vue.js </a>
+* <a href="#prosVue"> Pros of Vue.js </a>
+* <a href="#consVue"> Cons of Vue.js </a>
+* <a href="#feature"> Features </a>
+* <a href="#market"> Analysis of market share and popularity </a>
+* <a href="#Summary"> Summary </a>
+* <a href="#reference"> Reference </a>
+
 # Vue.js vs Boostrap
 ![banner](https://s1.ax1x.com/2020/05/21/Yqqt6f.png)
+
 # Overview
+
+<a id="Bootstrap" />
+
 ## Bootstrap
 Simple and flexible HTML, CSS, and JS for popular UI components and interactions. Bootstrap is the most popular HTML, CSS, and JS framework for developing responsive, mobile first projects on the web;
 
 Bootstrap can be classified as a tool in the "Front-End Frameworks" category.
+
+<a id="prosbt" />
 
 ### Pros of Bootstrap 
 
@@ -23,6 +42,8 @@ BT pre-defines a lot of CSS classes. When you use it, you can directly assign th
 BT's JavaScript plug-in is very rich, it can be used with existing or self-expanding. BT provides an integrated version of BT.js, which can be used directly or imported into * .js individually.
 The good thing about the JS plugin is that even developers who do n’t understand JS can use it, as long as it is written in the format provided by the official documentation, such as the modal box, as long as the class, data-toggle, data-target are set as required But, there is no need to write a sentence of JS, which is very convenient
 
+<a id="consbt" />
+
 ### Cons of Bootstrap
  
 1. Insufficient compatibility
@@ -31,10 +52,14 @@ BT sets all element box models to border-box, which is a box model in IE promisc
 2. The style is more fixed
 Because BT defines a lot of CSS classes in advance, you can directly assign the corresponding class name to the class when you use it, so if you have your own special needs, you need to re-customize the style. If there are a lot of non-bootstrap "styles" in a website Styles exist, then you need to do a lot of css rewriting, so you lose the meaning of using frames.
 
+<a id="Vue.js" />
+
 ## Vue.js
 Reactive Components for Modern Web Interfaces. Vue.js is a library for building interactive web interfaces. It provides data-reactive components with a simple and flexible API.
 
 Vue.js is grouped under "Javascript UI Libraries".
+
+<a id="prosVue" />
 
 ### Pros of Vue.js
 
@@ -59,6 +84,8 @@ Vue.js uses the virtual Dom technology. The virtual Dom technology calculates th
 4. **Rich resources and fast learning**
 
 The Vue community is very popular, with all kinds of UI components, animation effects, and ready-made Demos, which can be used directly to achieve rapid project development.
+
+<a id="consVue" />
 
 ### Cons of Vue.js
 
@@ -88,6 +115,8 @@ Vue was initially launched in 2014, and therefore it is still new and evolving v
 
 Flexibility is excellent, but it’s not always good as when you are working on some more significant projects in which developers are involved, then it will create some issues. Over-flexibility causes more errors and irregularity within the code. More errors and irregularity means, projects will get delayed.
 
+<a id="feature" />
+
 # Features
 ## Bootstrap
 * Preprocessors: Bootstrap ships with vanilla CSS, but its source code utilizes the two most popular CSS preprocessors, Less and Sass. Quickly get started with precompiled CSS or build on the source.
@@ -111,6 +140,8 @@ And here are some market share data of Bootstrap and Vue.js
 ![market share1](https://s1.ax1x.com/2020/05/21/YqxKnP.png)
 ![market share2](https://s1.ax1x.com/2020/05/21/Yqx5ND.png)
 
+<a id="Summary" />
+
 # Summary
 Bootstrap is a simple, intuitive and powerful front-end development framework based on HTML, CSS and JavaScript developed by Mark Otto and Jacob Thornton, designers of American twitter company, which makes web development faster.
 
@@ -124,6 +155,8 @@ The characteristic is that standing on the shoulder of react, many aspects are b
 The disadvantage is that it is difficult to start, and large-scale development requires systematic development accumulation
             
 In the long run, Vue is recommended. In the short run, bootstrap is a good choice.
+
+<a id="reference" />
 
 # Reference
 https://github.com/twbs/bootstrap
