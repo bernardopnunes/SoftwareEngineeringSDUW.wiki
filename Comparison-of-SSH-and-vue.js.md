@@ -172,6 +172,12 @@ SSM is becoming more and more lightweight, making annotation development to the 
 <a id="Reference" />
 
 # Reference
+Chen, J., 2020. React Vs. Angular Vs. Vue.Js: A Complete Comparison Guide - Dzone Web Dev. [online] dzone.com. Available at: <https://dzone.com/articles/react-vs-angular-vs-vuejs-a-complete-comparison-gu> [Accessed 22 May 2020].
+
+Chen, J. and Liu, X., 2020. Angular Vs React Vs Vue: Which Framework To Choose In 2020. [online] CodeinWP. Available at: <https://www.codeinwp.com/blog/angular-vs-vue-vs-react/> [Accessed 22 May 2020].
+
+Liu, X. and Chen, J., 2020. Vue Vs React Vs Angular - Best Front-End Javascript Frameworks - Clockwise Software. [online] Clockwise.software. Available at: <https://clockwise.software/blog/angular-vs-react-vs-vue/> [Accessed 22 May 2020].
+
 Huang, Y. and Liu, X, 2020. [online] Blog.csdn.net. Available at: <https://blog.csdn.net/HAH159/article/details/81211880> [Accessed 20 May 2020].
 
 Huang, Y. and Liu, X., 2020. [online] Available at: <https://zhuanlan.zhihu.com/p/44149566> [Accessed 21 May 2020].
