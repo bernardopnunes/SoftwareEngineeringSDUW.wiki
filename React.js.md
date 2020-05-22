@@ -36,7 +36,8 @@ Team Wang
 
  
 
-![img](file:///C:\Users\asus\AppData\Local\Temp\ksohtml10712\wps1.jpg) 
+![[images/wps1.jpg|width=600px]]
+
 
  
 
