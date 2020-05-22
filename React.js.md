@@ -420,7 +420,7 @@ Now we can see a constantly changing time on the browser page：
 
 ## Reference
 
-1. [En.wikipedia.org. 2020. React (Web Framework). [online][Accessed 21 May 2020]. ](https://en.wikipedia.org/wiki/React_(web_framework))
+1..En.wikipedia.org. 2020. React (Web Framework). [online] Available at: <https://en.wikipedia.org/wiki/React_(web_framework)> [Accessed 21 May 2020]. [En.wikipedia.org. 2020. React (Web Framework). [online][Accessed 21 May 2020]. ](https://en.wikipedia.org/wiki/React_(web_framework))
 
 2. [Baijiahao.baidu.com. 2020. **React.Js会在2019年继续占据主导地位吗？** [Accessed 21 May 2020].](https://baijiahao.baidu.com/s?id=1623170597316218984&wfr=spider&for=pc)
 
