@@ -12,6 +12,7 @@
 * <a href="#3"> The advantages of the SSH framework </a>
 * <a href="#8"> The disadvantages of the SSH framework </a>
 * <a href="#4"> The significance of the SSH framework </a>
+* <a href="#9"> The core code of SSH framework </a>
 * <a href="#5"> References </a>
 * <a href="#7"> Division of work </a>
 
@@ -108,6 +109,7 @@ Struts inherits the features of MVC and makes corresponding changes and extensio
 In addition, struts has the function of page navigation, which makes the context of the system clearer.
 Through a configuration file, can grasp the whole system between the various parts of the connection, which has great benefits for the later maintenance.
 This is especially true when another group of developers takes over the project.
+
 
 ## Spring
 
@@ -210,6 +212,12 @@ In December 2018, Hibernate ORM 5.4.0 Final was released.
 The use of the framework can greatly shorten the development cycle of large-scale systems and improve the development quality. For traditional Java programming, comparing the object-oriented technology based on the class library, the framework has sealed these codes for us. In the development process, as long as we can call these already written classes or interfaces to implement the methods, or rewrite the methods to make them Our work services can save our development cycle. Make the work more efficient and orderly.
 
 Application framework is more inclined to software reuse for professional fields. With the continuous development of software industry, various systems become more complex, and the fields involved are more and more broad. If every new system is received and re developed, it will be a very long process, reducing the work efficiency. If the staff in the team write their own, due to the different working styles of each person and the different ways of writing code, the project will become disorderly, and if there is a problem in the system, it is even more difficult to maintain it again. Therefore, SSH framework can make developers write programs as consistent as possible, which can reduce the maintenance complexity caused by different working habits. 
+
+<a id="9" />
+
+#The core code of SSH framework
+
+[[images/spring.jpg]]
 
 <a id="5" />
 
