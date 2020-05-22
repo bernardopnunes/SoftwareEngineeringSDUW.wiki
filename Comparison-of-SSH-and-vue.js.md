@@ -66,15 +66,14 @@ In terms of work use, the trend toward the end of 2018 is that roughly the same 
 ### 举起对比
 ![](https://dzone.com/storage/temp/10880637-inforgrafic-react-angular-vue.jpg)
 
-<a id="Which Framework to Choose />
+<a id="Which Framework to Choose" />
 
 ## Which Framework to Choose
 
 <a id="Summary" />
 
 ## Summary
-**_
-The answer to the Angular vs React vs Vue debate is that there is no right choice, and each framework has its own strengths and weaknesses.Depending on the project you're working on and your personal needs, one will be more appropriate than the other._**
+**_The answer to the Angular vs React vs Vue debate is that there is no right choice, and each framework has its own strengths and weaknesses.Depending on the project you're working on and your personal needs, one will be more appropriate than the other._**
 
 <a id="SSH vs SSM" />
 
