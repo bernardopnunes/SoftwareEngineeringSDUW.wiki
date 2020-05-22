@@ -18,6 +18,7 @@
 * <a href="#using"> Who is using Vue.js </a>
 * <a href="#integrated"> Vue.js Frontend with a Spring Boot Backend </a>
 * <a href="#ecosystem"> Vue.js and the Ecosystem </a>
+* <a href="#conclusion"> Conclusion </a>
 * <a href="#reference"> Reference </a>
 
 <a id="Over" />
@@ -268,8 +269,17 @@ The core library comes with tools and libraries both developed by the core team 
 * **Vue Router** - The official router for Vue.js
 * **Vuex** - Flux-inspired Centralized State Management for Vue.js
 * **Vue Server Renderer** - Server-Side Rendering for Vue.js
+
+<a id="conclusion" />
+
+## Conclusion
+
+Vue.js is very popular when it comes to creating rich User Interface and Single Page Applications. However, there are plenty of other frameworks which are capable of building fast and interactive UI (User Interface) and SPAs (Single Page Applications). However, as the situation arises, you need to choose the frameworks smartly so that you may not get regretted at the end of the projects. Vue is good if it is demanded according to the projects. According to some expert developers, Vue.js is good choice for small scale projects. That means if you have some large projects in hand, you need to reconsider the selection of frameworks.
+
 <a id="reference" />
 
 ## Reference
 
-### 2020. 1.2.3 Vue.Js的发展历史. [online] Available at: <https://book.51cto.com/art/201610/519257.htm> [Accessed 22 May 2020].
+* ### 2020. 1.2.3 Vue.Js的发展历史. [online] Available at: <https://book.51cto.com/art/201610/519257.htm> [Accessed 22 May 2020].
+* ### the official document of Vue.js [https://vuejs.org/v2/guide/index.html](https://vuejs.org/v2/guide/index.html)
+* ### Pros and Cons of the Vue.js Framework [https://medium.com/@ronak8036/pros-and-cons-of-the-vue-js-framework-8015dcbc05ef](https://medium.com/@ronak8036/pros-and-cons-of-the-vue-js-framework-8015dcbc05ef)
