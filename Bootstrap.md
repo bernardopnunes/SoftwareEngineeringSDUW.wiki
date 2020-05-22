@@ -5,6 +5,7 @@
 * <a href="#Overview"> Overview </a>
 * <a href="#History"> History </a>
 * <a href="#Why"> Why use Bootstrap </a>
+* <a href="#Some"> Some shortcomings </a>
 * <a href="#What"> What's in the Bootstrap </a>
 * <a href="#example"> Simple Bootstrap example </a>
 
@@ -44,6 +45,15 @@ If you have had some experience with any front-end framework, you might be wonde
 * **Easy to use** — Bootstrap is very easy to use. Anybody with the basic working knowledge of HTML, CSS and JavaScript can start development with Bootstrap.
 * **Compatible with browsers** — Bootstrap is created with modern web browsers in mind and it is compatible with all modern browsers such as Chrome, Firefox, Safari, Internet Explorer, etc.
 * **Open Source** — And the best part is, it is completely free to download and use.
+
+<a id="Some" />
+
+## Some shortcomings
+* If you have your own special needs, you need to re-customize the style. If there are a lot of non-bootstrap "style" styles in a website, then you need to do a lot of css rewriting, so you lose the meaning of using the framework.
+* There is also a big problem with IE compatibility. BT sets all element box models to border-box. This is the box model in IE promiscuous mode. This makes it incompatible with IE. In addition, a large number of H5 tags and CSS3 syntax are also used. There are also many problems in the compatibility of these syntax tags. Of course, there are many Internet-compatible methods, but other files need to be introduced, and some are not small, which will inevitably cause the loading speed to change slow and affect user experience.
+BT's compatibility with IE6 and 7 is definitely not good, and support for IE8 also requires some additional files.
+IE8's media query needs the cooperation of response.js to achieve
+
 
 <a id="What" />
 
