@@ -7,6 +7,7 @@
 * <a href="#Why"> Why use Bootstrap </a>
 * <a href="#Some"> Some shortcomings </a>
 * <a href="#What"> What's in the Bootstrap </a>
+* <a href="#Who"> Who uses Bootstrap </a>
 * <a href="#example"> Simple Bootstrap example </a>
 * <a href="#reference"> Reference </a>
 
@@ -68,6 +69,27 @@ IE8's media query needs the cooperation of response.js to achieve
 * **JavaScript plugins**: Bootstrap contains a dozen custom jQuery plugins. You can include all plug-ins directly, or you can include them one by one. This will be explained in detail in the Bootstrap plugin section.
 
 * **Customization**: You can customize Bootstrap's components, LESS variables and jQuery plugins to get your own version.
+
+<a id="Who" />
+
+# Who uses Bootstrap
+
+Thousands of companies and millions of startups use Bootstrap. Here is a list containing some of the names of the companies using Bootstrap:
+
+| index | company            |
+| ----- | ------------------ |
+| 1     | Spotify            |
+| 2     | Twitter            |
+| 3     | Intel              |
+| 4     | Walmart            |
+| 5     | Alibaba            |
+| 6     | Udemy              |
+| 7     | Mint               |
+| 8     | Coursera           |
+| 9     | Vine               |
+| 10    | Docker             |
+| 11    | Indeed             |
+| 12    | Bloomberg Business |
 
 <a id="example" />
 
@@ -145,3 +167,5 @@ This is body part
 * https://en.wikipedia.org/wiki/Bootstrap_(front-end_framework)
 
 * https://getbootstrap.com/docs/4.5/getting-started/introduction/
+
+* https://www.quora.com/What-companies-use-the-Bootstrap-framework
