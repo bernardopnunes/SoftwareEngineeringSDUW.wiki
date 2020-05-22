@@ -9,9 +9,9 @@ The Hateful Eight
 
 ## Guide
 * <a href="#a">Django</a>
-*  Turbogears
-* Compare
-* Reference
+* <a href="#b">Turbogears</a>
+* <a href="#c">Compare</a>
+* <a href="#d">Reference</a>
 
 ***
 ## Django
@@ -47,7 +47,7 @@ Template issues: django's templates allow for a complete separation of code and 
 ***
 
 ## Turbogears
-
+<a id="b" />
 ### Interview
 TurboGears is a great Web site development framework for the Python programming language. It is made up of a number of subprojects that help us bring together many important components to provide an integrated Web development framework for front-end to back-end Web development.
 ### Advantage
@@ -61,6 +61,7 @@ TurboGears is a great Web site development framework for the Python programming 
 TurboGears is made up of multiple projects, using multiple licenses. SQLObject (ORM tool) is protected with the LGPL (Lesser General Public License), which means that any direct modifications to SQLObject need to be contributed back to the project. This license does not require applications that use it to be open source. However, some companies will ban lgpl-protected software.
 ***
 ## Compare
+<a id="c" />
 Django and TurboGears are MVC style frameworks that developers can use to quickly develop Web sites in the Python language. To choose the technology that best suits your needs, consider the following differences:
 
 
@@ -107,6 +108,7 @@ Because Django was created from scratch, the entire project used an open source 
 
 See resources for a list of known sites driven by Django and TurboGears. These actual applications show what we can do with each tool.
 ***
+<a id="d" />
 ## Reference
 
 https://blog.csdn.net/Yaxing_Wang/article/details/82108434
