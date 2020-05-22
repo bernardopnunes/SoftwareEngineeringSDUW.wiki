@@ -40,7 +40,7 @@ Team Wang
 
  
 
-### Why `React.js` is popular?
+#### Why `React.js` is popular?
 
 Over the past few years, `react.js` has become one of the most popular tools for building Web applications. The main reason React is popular is that it doesn't require any extra effort or developer `rework.With` the flexibility and robustness it provides, developers can build complex modules faster and more easily and reuse as much code as possible in other modules, ensuring that faster applications can be easily rendered in different browsers with very little load `time.This` makes it a perfect choice for developers who are passionate about cross-browser compatibility.
 
@@ -48,13 +48,13 @@ Over the past few years, `react.js` has become one of the most popular tools for
 
 ## Development History
 
-### `React.js` history timeline
+#### `React.js` history timeline
 
 The emergence of `Reactjs` dramatically expands the opportunity for front-end engineers to create user optimized interfaces.
 
  
 
-### High quality code requirements
+#### High quality code requirements
 
 In 2011, Facebook engineers began to face problems with code maintenance.
 
@@ -74,9 +74,9 @@ It helped to improve overall efficiency and marked the birth of `reactjs`.
 
  
 
-### A look at the historical timeline
+#### A look at the historical timeline
 
->##### 2010 - Initial signs of react
+>###### 2010 - Initial signs of react
 >
 >* FB introduced XHP into PHP code, open source the same year.
 >
@@ -84,7 +84,7 @@ It helped to improve overall efficiency and marked the birth of `reactjs`.
 >
 > 
 >
->##### 2011 - early prototypes
+>###### 2011 - early prototypes
 >
 >* Jordan Walke created an early prototype of FaxJs, react, and supported a set of FB search components.
 >
