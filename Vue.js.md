@@ -38,6 +38,19 @@ Vue has a reputation of being fairly easy to grasp and as straightforward as it 
 * Vue.js is a progressive framework for building user interfaces. Unlike other heavyweight frameworks, Vue uses a bottom-up incremental development design. Vue's core library only focuses on the view layer, and is very easy to learn and integrate with other libraries or existing projects. On the other hand, Vue is fully capable of driving complex single-page applications developed with single-file components and libraries supported by the Vue ecosystem. Data-driven + componentized front-end development.
 
 In short: Vue.js is a progressive framework for building data-driven web interfaces. The goal of Vue.js is to implement responsive data binding and combined view components through the simplest possible API. The core is a responsive data binding system.
+
+## Progressive framework
+Whether it is a single page or multiple pages. The first is to declare each field through declarative rendering, which is a basic requirement.
+
+The basic requirement is that no matter what page or function, declarative rendering will be used to render our fields, because we need to display some information and some functions, then we must pass rendering. Usually we will extract the common head and tail to make a component. At this time, you need to use the component system.
+
+Single-page applications often require routing. At this time, we need to pull in the vue-router to do routing. If our project is complex enough, a large number of components are used and it is difficult to manage the state of the component. Vue-resource is centralized to manage our state. After the project is completed, we need build tools to build our system to improve our effect, and finally form the completed project.
+
+With Vue, you can use it to implement one or two components on the original large system as jQuery. It can also be developed with the whole part of vue as an angular.
+You can also use its view to match the whole lower layer of your own design. You can use OO and design patterns in the underlying data logic.
+It can also be functional. It's just a lightweight view, only doing what it should do, not doing what it shouldn't do, that's all. You don't have to use all the part of Vue from the beginning. According to the scene, the official provides a convenient framework for you to use.
+
+
 ## References to MVVM
 MVVM: MVVM is to change the Controller in MVC and Presenter in MVP to ViewModel. Model + View + ViewModel.
         View changes will be automatically updated to ViewModel, ViewModel changes will be automatically synchronized to the View to display.
