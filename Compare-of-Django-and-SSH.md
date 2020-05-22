@@ -1,13 +1,30 @@
 Group:Seven Dwarves
 
+# Overview
+* <a href="#1"> Django </a>
+* <a href="#2"> SSH </a>
+* <a href="#3"> The advantages of Django </a>
+* <a href="#4"> The advantages of SSH </a>
+* <a href="#5"> The disadvantages of Django </a>
+* <a href="#6"> The disadvantages of SSH </a>
+* <a href="#7"> A comparison between the SSH framework and the Django framework </a>
+
+<a id="1" />
+
 # Django
 Django is an open-source framework for Web development. And the underlying code was written in Python. In 2005 July, Django was published in the permission of Berkley Software Distribution (BSD). Also, Django is aiming to develop a database-driven website in a simple, sharp, and agile way. What is important to Django is code-reuse. Many components can serve the whole frame with the form of plug. At the same time, Django has tons of powerful third-party plugs you can use. 
 ![](http://blog.nsfocus.net/wp-content/uploads/2015/09/django.png)
+
+<a id="2" />
+
 # SSH
 SSH is an integrated framework of struts+spring+hibernate, and it is a kind of framework set that will be used in most software design process now.
 This framework is based on the development of MVC, and MVC pattern has become a common pattern in modern J2EE development, and more and more developers like JSP and PHP welcome it.
 MVC pattern, Model, View, Controller.
 ![](http://www.charttics.com/wp-content/uploads/2016/12/java-banner.jpg)
+
+<a id="3" />
+
 # The advantages of Django
 
 ## Powerful database 
@@ -24,6 +41,8 @@ Django works with memcached, redis, or other caching systems to speed up page lo
 It's hard not to go international with something this good.Want the page to display in different languages, such as Chinese, English, and many other languages.You just need to change it a little bit in the Settings of a file.The page will be dressed in a variety of languages.
 ## Django has a good App concept
 App pluggable, is a rare idea.Do not need, can be deleted directly, the impact on the system is not big.How's that？Is Django as powerful as you can imagine?But don't get too excited.Because the code still needs to be written, it's just faster and more convenient to use Django to develop your website
+
+<a id="4" />
 
 # The advantages of SSH
 
@@ -66,6 +85,9 @@ You can choose to implement the business interface in POJOs or local EJBs withou
 
 4. Excellent decoupling, few software products demand is completely right from the start of a fixed customer software requirements, is with the deepening of the software development process, keep clear, therefore, often meet with software development to a certain extent, because the customer changed demand for software, making the realization of the software had to change the SSH three-tier architecture, control depends on the business logic layer, but not with any specific business logic component coupling, only with the interface coupling;Similarly, the business logic layer relies on the DAO layer and is not coupled to any specific DAO components, but is interface-oriented programming that implements the software in this way, even if one part of the software changes, the rest does not.
 
+
+<a id="5" />
+
 # The disadvantages of Django
 
 ## High integration 
@@ -76,6 +98,8 @@ Django encapsulates many classes and methods. It can't see the internal code dir
 Compared with the performance of C and C + +, Django has low performance. Of course, this is the impact of Python language. Other Python frameworks will have the same problem when the traffic increases to a large enough size.            
 ## Template problem
 Django's template realizes complete separation of code and style, and does not allow Python code in the template, which reduces the modifiability of the template. For some programmers, flexibility may not be enough.    
+
+<a id="6" />
 
 # The disadvantages of SSH
 
@@ -121,7 +145,7 @@ There is a lot of code to write in JSP, the controller is too flexible, and it l
 
 3. It is not suitable for batch operation of data (add, delete, look and change for a single object).
 
-
+<a id="7" />
 
 # A comparison between the SSH framework and the Django framework
 ![](https://static.geekinsta.com/2019/12/mvc-architecture.jpg)
