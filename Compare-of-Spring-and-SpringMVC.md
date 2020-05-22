@@ -39,6 +39,7 @@ The functionality of the Spring framework can be used in any J2EE server, and mo
 
 <h2 id="2">advantages and disadvantages</h2>
 ### advantages
+
 1.It is convenient to decouple and develop. Spring supports AOP programming. Spring is a big factory, which can give all object creation and dependency maintenance to Spring management. Spring won't let you waste no effort to do repetitive work. It really makes use of some existing technologies, such as ORM framework, log framework, JEE, Quartz and JDK timer, and other view technologies.   
 2.Spring's web framework is a well-designed web MVC framework, which provides a good alternative for such as Structs or other engineering or less popular web frameworks. The MVC pattern separates different aspects of the application (input logic, business logic, and UI logic) while providing loose coupling between these elements.   
 (1) The Model encapsulates the application data, which usually consists of POJO classes.
