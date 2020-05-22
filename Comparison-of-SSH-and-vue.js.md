@@ -120,6 +120,16 @@ SSM is the mainstream Java EE enterprise framework after SSH, which is suitable 
 1. For advanced query, Mybatis needs to manually write the SQL statement, as well as the ResultMap.Hibernate has a good mapping mechanism that allows developers to focus more on business processes without having to worry about SQL generation and result mapping.
 1. Hibernate database portability is good, MyBatis database portability is not good, different databases need to write different SQL .
 
+<a id="Hibernate and MyBatis (comparison of two ORM frameworks)" />
+|                                               | Hibernate     | MyBatis       |
+| :-------------------------------------------- |:-------------:| -------------:|
+| Support for JDBC and JTA transactions         | √             | √             |
+| More detailed and easier SQL optimization     | ×             | √             |
+| Easier to grasp                               | ×             | √             |
+| Simpler development of DAO layer              | √             | ×             |
+| Better maintenance and caching of objects     | √             | ×             |
+| Better portability of database                | √             | ×             |
+| Better encapsulation                          | √             | ×             |
 
 <a id="Summary" />
 
