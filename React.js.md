@@ -1,9 +1,10 @@
-## Group： Team Wang
+## Group： 
+Team Wang
 
 ## Group Members:
 * Liang Yuhua (@monicastu)
 * Nie Jiayu ((@NYYY0421)
-*  Li Yang 
+* Li Yang 
 * Sun Weimiao (@Frost2020)
 * Deng Wanli (@dengwanli7)
 * Pang Yuntian (@KP71)
@@ -12,10 +13,9 @@
 * Chen Yiming (@schalker-cn)
 * Sun Yuze (@Fury1004)
 
-[TOC]
 
 
-## Catalog
+## Catalogue
 * <a href="#Over"> Overview </a>
 * <a href="#History">  Development History </a>
 * <a href="#Design"> Design philosophy and principle </a>
@@ -27,6 +27,7 @@
 * <a href="#reference"> Reference </a>
 
 <a id="Over" />
+
 ## Overview
 
 ### What is `React.js`
