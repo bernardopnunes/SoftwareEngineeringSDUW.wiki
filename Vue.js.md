@@ -57,6 +57,7 @@ A more stable version of 1.0.24 is currently recommended.
 
 
 <a id="advan" />
+
 ## Advantage of Vue.js
 1. Two-way data binding
 
