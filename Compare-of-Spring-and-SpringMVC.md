@@ -58,14 +58,14 @@ Spring MVC presentation layer: convenient for front and back end data transmissi
 Spring MVC has a controller, which is similar to struts. It receives external requests and parses parameters to the service layer
 MVC refers to the design concept of C control layer, m module layer and V display layer. Spring MVC is the MVC framework in SSM framework, which helps (in a sense, it can also be understood as constraints) to develop web projects according to the design of MVC. Spring, the other two frameworks, is mainly used as IOC, For other design principles such as AOF, mybatis is used to operate the database conveniently, so they are all in the MV. As for V, it refers to the display part, and generally refers to JSP
 2. <h2 id="4">advantages and disadvantages</h2> 
-advantage
+Advantage
 Package code, low maintenance cost and low coupling
 In MVC mode, each layer performs its own functions, so once the requirements of one layer change, only the code in the corresponding layer needs to be changed without affecting the code in other layers.
 It is conducive to the division of labor in development and improves development efficiency
 In MVC mode, because the system is separated by layers, the division of labor in development can be better realized.
 Component reuse is conducive to code reuse and high reusability
 After layering, it is more conducive to the reuse of components.
-shortcoming
+Disadvantage
 Not suitable for small, medium-sized applications
 Spending a lot of time Applying MVC to applications that are not very large often pays off.
 Increase the complexity of system structure and Implementation
