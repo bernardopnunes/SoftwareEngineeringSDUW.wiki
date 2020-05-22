@@ -327,7 +327,7 @@ In Vue, you don't need to use methods such as setstate() to change its state. In
 
 ## Summary
 
-| ***\*Characteristics\**** | ***\*React\*******\*.\*******\*js\****                       | ***\*Vue.js\****                                             |
+| ***\*Characteristics\**** | **********\*React.js\***********                       | ***\*Vue.js\****                                             |
 | ------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | Type                      | JavaScript Library                                           | JavaScript Library                                           |
 | Popularity                | Popular                                                      | Popular ,Slowly gaining places                               |
@@ -339,22 +339,21 @@ In Vue, you don't need to use methods such as setstate() to change its state. In
 
  
 
-**React.js is better than Vue.js:**
+**React.js is better than Vue.js in the following scenarios:**
 
 
-1、Need to build mobile applications.
-
-2、Professional and excellent community support to solve any problems.
-
-3、Need to build large applications.
-
-4、Lightweight, easy version migration.
-
- 
-
-Vue is better than React.js in the following scenarios:
+> 1、Need to build mobile applications.
+> 
+> 2、Professional and excellent community support to solve any problems.
+> 
+> 3、Need to build large applications.
+> 
+> 4、Lightweight, easy version migration.
 
  
+
+
+ **Vue.js is better than React.js in the following scenarios:**
 
 > 1、Latest documentation and simpler syntax.
 >
