@@ -59,7 +59,7 @@ TurboGears is a great Web site development framework for the Python programming 
 4. Support Ajax, I18N
 5. Less development work
 6. Python language, fast installation and layout
-### DisAdvantage
+## DisAdvantage
 TurboGears is made up of multiple projects, using multiple licenses. SQLObject (ORM tool) is protected with the LGPL (Lesser General Public License), which means that any direct modifications to SQLObject need to be contributed back to the project. This license does not require applications that use it to be open source. However, some companies will ban lgpl-protected software.
 ***
 
