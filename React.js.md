@@ -231,7 +231,7 @@ Virtual DOM not only brings the simple UI development logic, but also brings the
 
 The component logic is written in JavaScript rather than templates, so you can easily pass data through your application and keep the state separate from the DOM.
 
-![img](file:///C:\Users\asus\AppData\Local\Temp\ksohtml19420\wps1.jpg) 
+![img](file:///C:\Users\asus\AppData\Local\Temp\ksohtml19420\wps2.jpg) 
 
  
 <a id="Components" />
@@ -253,7 +253,7 @@ The component accepts certain props, such as the attributes that we need to make
 
  
 
-<img src="file:///C:\Users\asus\AppData\Local\Temp\ksohtml5324\wps1.jpg" alt="img" /><img src="file:///C:\Users\asus\AppData\Local\Temp\ksohtml5324\wps1.jpg" alt="img"  /><img src="file:///C:\Users\asus\AppData\Local\Temp\ksohtml5324\wps1.jpg" alt="img" /><img src="file:///C:\Users\asus\AppData\Local\Temp\ksohtml5324\wps1.jpg" alt="img"  /> 
+<img src="file:///C:\Users\asus\AppData\Local\Temp\ksohtml5324\wps3.jpg" alt="img" /><img src="file:///C:\Users\asus\AppData\Local\Temp\ksohtml5324\wps4.jpg" alt="img"  />
 
  
 <a id="Characteristic" />
@@ -338,6 +338,7 @@ ReactDOM.render(
 ```
 
 It displays a heading saying “Hello, world!” on the page.
+<img src="file:///C:\Users\asus\AppData\Local\Temp\ksohtml5324\wps5.jpg" alt="img"  />
 
 In the example, we introduced three libraries: `react.min.js`, `react-dom.min.js` and `babel.min.js`:
 
@@ -401,7 +402,7 @@ setInterval(tick, 1000);
 
 Now we can see a constantly changing time on the browser page：
 
-> ![image-20200522070912055](C:\Users\asus\AppData\Roaming\Typora\typora-user-images\image-20200522070912055.png)
+> !<img src="file:///C:\Users\asus\AppData\Local\Temp\ksohtml5324\wps6.jpg" alt="img"  />
 
 <a id="Exp" />
 ##Usage Experience
