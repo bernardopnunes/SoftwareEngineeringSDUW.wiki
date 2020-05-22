@@ -53,8 +53,10 @@ On October 27, 2015, 1.0.0 was officially released.
 Preview 2.0 will be released on April 27, 2016.
 A more stable version of 1.0.24 is currently recommended.
 
+
+
 <a id="advan" />
-## Advantage of vue.js
+## Advantage of Vue.js
 1. Two-way data binding
 
 This is the so-called responsive data binding. Responsive here is not a responsive layout in @media Query, but it means that vue.js will automatically respond to changes in certain data on the page. This is the biggest advantage of vue.js. The two-way binding of data is realized through the idea of MVVM, so that developers no longer need to manipulate dom objects and have more time to think about business logic.
@@ -95,7 +97,7 @@ A minimal footprint offers short load time, meaning higher speed for users and b
 
 <a id="code" />
 
-## Helloworld in vue.js
+## Helloworld in Vue.js
 
 ```
    <div id="vueFirst">        
