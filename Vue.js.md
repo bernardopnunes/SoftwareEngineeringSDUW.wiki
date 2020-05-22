@@ -7,9 +7,10 @@
 ## Catalog
 * <a href="#Over"> Overview </a>
 * <a href="#whatis"> what is Vue.js </a>
-* <a href="#advan"> Advantage of vue.js </a>
+* <a href="#History"> The development history of Vue. js </a>
+* <a href="#advan"> Advantage of Vue.js </a>
 * <a href="#reasons"> 3 reasons to use Vue.js </a>
-* <a href="#code"> Helloworld in vue.js </a>
+* <a href="#code"> Helloworld in Vue.js </a>
 * <a href="#using"> Who is using Vue.js </a>
 * <a href="#integrated"> Vue.js Frontend with a Spring Boot Backend </a>
 
@@ -36,6 +37,22 @@ MVVM: MVVM is to change the Controller in MVC and Presenter in MVP to ViewModel.
 View is a js template for HTML text
 ViewModel is the business logic layer (all js visual business logic, such as form button submission, custom event registration and processing logic are responsible for monitoring the data on both sides in the viewmodel)
 Model data layer Processing of data (such as addition, deletion, and modification)
+<a id="History" />
+
+## The development history of Vue. js
+Vue.js was officially released in February 2014. For the current Vue. js:
+In terms of number of developers, it covers more than 70 contributors.
+In terms of popularity, GitHub has more than 20,000 stars.
+From scaffolding, construction, plug-in, componentization, to editor tools, browser plug-in, etc., basically covered from development to testing and other aspects.
+The development milestones of Vue. js are as follows:
+On December 24, 2013, 0.7.0 was released.
+On January 27, 2014, it released 0.8.0.
+On February 25, 2014, it released 0.9.0.
+On March 24, 2014, it released 0.10.0.
+On October 27, 2015, 1.0.0 was officially released.
+Preview 2.0 will be released on April 27, 2016.
+A more stable version of 1.0.24 is currently recommended.
+
 <a id="advan" />
 ## Advantage of vue.js
 1. Two-way data binding
