@@ -36,7 +36,7 @@ Team Wang
 
  
 
-[[images/wps1.jpg|width=600px]]
+[[192.168.31.27/images/wps1.jpg|width=600px]]
 
 
  
