@@ -4,59 +4,80 @@
 
 You can also put the link of your poster downside your group in [groups wiki page](Groups)
 
-### Class 1
-1. The right light team
-
-Poster link:
-
-2. goodgood
-
-Poster link:
-
-3. 9-up
-
-Poster link:
-
-4. Petty and Low Group
-
-Poster link:
-
-5. The Hateful Eight
-
-Poster link:
-
-6. Team Wang
-
-Poster link:
-
-7. California
-
-Poster link:
-
-### Class 2
+Presentation order:
 
 1. Beauty and the beast
 
 Poster link:
 
+2. The right light team
+
+Poster link:
+
+3. dsNo1
+
+Poster link:
+
+4. goodgood
+
+Poster link:
+
+5. seven Dwarves
+
+Poster link:
+
+6. 9-up
+
+Poster link:
+
+7. the beauties
+
+Poster link:
+
+8. Petty and Low Group
+
+Poster link:
+
+9. EDG
+
+Poster link:
+
+10. The Hateful Eight
+
+Poster link:
+
+11. wiki master
+
+Poster link:
+
+12. Team Wang
+
+Poster link:
+
+13. California
+
+Poster link:
+
+### Class 1
+1. The right light team
+2. goodgood
+3. 9-up
+4. Petty and Low Group
+5. The Hateful Eight
+6. Team Wang
+
+7. California
+
+### Class 2
+
+1. Beauty and the beast
+
 2. dsNo1
 
-Poster link:
-
 3. seven Dwarves
-
-Poster link:
-
 4. the beauties
-
-Poster link:
-
 5. EDG
 
-Poster link:
-
 6. wiki master
-
-Poster link:
 
 
