@@ -8,6 +8,7 @@
 * <a href="#Over"> Overview </a>
 * <a href="#whatis"> what is Vue.js </a>
 * <a href="#progressive"> Progressive framework </a>
+* <a href="#comp"> Components System of Vue.js </a>
 * <a href="#History"> The development history of Vue. js </a>
 * <a href="#advan"> Advantage of Vue.js </a>
 * <a href="#disadvan"> Disadvantage of Vue.js </a>
@@ -59,6 +60,90 @@ MVVM: MVVM is to change the Controller in MVC and Presenter in MVP to ViewModel.
 View is a js template for HTML text
 ViewModel is the business logic layer (all js visual business logic, such as form button submission, custom event registration and processing logic are responsible for monitoring the data on both sides in the viewmodel)
 Model data layer Processing of data (such as addition, deletion, and modification)
+
+
+<a id="comp" />
+
+##Components System of Vue.js
+One of the most powerful features of Vue.js are Components. Components can extend HTML elements and encapsulate reusable code. At a higher level, components are custom elements, Vue.js The compiler for adds special features to it. In some cases, components can also be represented as native HTML elements extended with the is feature.
+
+The component system uses Vue.js Build the foundation for large-scale applications. Large applications can be built with independent reusable small components. Almost any type of application interface can be abstracted as a component tree.
+
+The emergence of components is to solve a series of problems such as page layout. There are two kinds of components in Vue: global component and local component.
+
+### Registration of global components
+After creating a global component Vue.component (), we can use this component as a custom element in a root instance of Vue created by new Vue.
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <script src="../statics/vue.min.js"></script>
+</head>
+<body>
+<div id="app">
+    <!--use-->
+    <global_component></global_component>
+</div>
+<script>
+    // register
+    Vue.component("global_component", {
+        template: `
+        <div>
+            <h2>Hello Vue</h2>
+        </div>
+      `
+    });
+
+    new Vue({
+        el: "#app",
+    });
+</script>
+</body>
+</html>
+```
+### Registration of local components
+Global registration is sometimes not ideal. For example, if you use a build system like webpack, global registration of all components means that even if you no longer use one component, it will still be included in your final build results. This has resulted in a needless increase in JavaScript downloaded by users. Local components are recommended.
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <script src="../statics/vue.min.js"></script>
+</head>
+<body>
+<div id="component-demo">
+</div>
+<script>
+     // The attributes is same to the global components
+    let Header = {
+        template: `
+        <button @click="count++">{{ count }}</button>
+      `,
+        data() {
+            return {
+                count: 0
+            }
+        }
+    };
+
+    new Vue({
+        el: "#component-demo",
+        // does not render div into DOM, with template as root element
+        template: `<my-header></my-header>`,
+        components: {
+            'my-header': Header
+        }
+    });
+</script>
+</body>
+</html>
+```
+
+
+
 <a id="History" />
 
 ## The development history of Vue. js
