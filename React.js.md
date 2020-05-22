@@ -431,14 +431,14 @@ Now we can see a constantly changing time on the browser page：
 7. CSS-Tricks. 2020. Advanced Tooling For Web Components | CSS-Tricks. [online] Available at: <https://css-tricks.com/advanced-tooling-for-web-components/> [Accessed 21 May 2020].
 8. Cnblogs.com. 2020. 目前js比较流行的js框架 - 程序猿- - 博客园. [online] Available at: <https://www.cnblogs.com/zx0303/p/js-liuxingkuangjia.html> [Accessed 21 May 2020].
 9. Segmentfault.com. 2020. Javascript - React适用于哪些应用场景 - Segmentfault 思否. [online] Available at: <https://segmentfault.com/q/1010000003854305> [Accessed 21 May 2020].
-10. 2020. [online] Available at: <https://medium.com/js-dojo/react-or-vue-which-javascript-ui-library-should-you-be-using-543a383608d%23.dgeudmjmb> [Accessed 21 May 2020].
+10. [online] Available at: <https://medium.com/js-dojo/react-or-vue-which-javascript-ui-library-should-you-be-using-543a383608d%23.dgeudmjmb> [Accessed 21 May 2020].
 11. React.docschina.org. 2020. 入门教程: 认识 React – React. [online] Available at: <https://react.docschina.org/tutorial/tutorial.html> [Accessed 21 May 2020].
 
-12. 2020. [online] Available at: <https://www.zybuluo.com/zhongjianxin/note/832918> [Accessed 21 May 2020].
+12. [online] Available at: <https://www.zybuluo.com/zhongjianxin/note/832918> [Accessed 21 May 2020].
 13. Reactjs.org. 2020. Hello World – React. [online] Available at: <https://reactjs.org/docs/hello-world.html> [Accessed 21 May 2020].
 14. Runoob.com. 2020. React 安装 | 菜鸟教程. [online] Available at: <https://www.runoob.com/react/react-install.html> [Accessed 21 May 2020].
 15. Runoob.com. 2020. React 元素渲染 | 菜鸟教程. [online] Available at: <https://www.runoob.com/react/react-rendering-elements.html> [Accessed 21 May 2020].
-16. 2020. [online] Available at: <https://www.cnblogs.com/sunyangkai123/p/10840390.html> [Accessed 21 May 2020].
+16.  [online] Available at: <https://www.cnblogs.com/sunyangkai123/p/10840390.html> [Accessed 21 May 2020].
 17. React 中文. 2020. Reactjs学习体验. [online] Available at: <http://react-china.org/t/reactjs/943> [Accessed 21 May 2020].
 
 
