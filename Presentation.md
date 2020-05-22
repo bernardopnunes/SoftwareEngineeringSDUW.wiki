@@ -5,7 +5,7 @@
 You can also put the link of your poster downside your group in [groups wiki page](Groups)
 
 ### Class 1
-* TeamWang
+* Team Wang
 * The Hateful Eight
 * 9-up
 * goodgood
