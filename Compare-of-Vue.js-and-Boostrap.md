@@ -152,14 +152,14 @@ BootstrapVue, With more than 85 components, over 45 available plugins, several d
 <a id="Summary" />
 
 # Summary
-Bootstrap is a simple, intuitive and powerful front-end development framework based on HTML, CSS and JavaScript developed by Mark Otto and Jacob Thornton, designers of American twitter company, which makes web development faster.
+**Bootstrap** is a simple, intuitive and powerful front-end development framework based on HTML, CSS and JavaScript developed by Mark Otto and Jacob Thornton, designers of American twitter company, which makes web development faster.
 
-Vue is a set of progressive JavaScript framework for building user interface. Unlike other large frameworks, Vue is designed to be applied layer by layer from bottom to top. Vue's core library only focuses on visual layers, which facilitates integration with third-party libraries or existing projects.
+**Vue** is a set of progressive JavaScript framework for building user interface. Unlike other large frameworks, Vue is designed to be applied layer by layer from bottom to top. Vue's core library only focuses on visual layers, which facilitates integration with third-party libraries or existing projects.
 
-BootStrap:            
+## BootStrap:            
 It is characterized by grid system, simple to use and easy to use. It is specially produced for responsive pages. A set of code can adapt to tablet and PC.
 The disadvantage is that there is a lack of a set of powerful and systematic components. When you actually use it, there may be a problem of scope conflict. If you don't sort out a complete set of components, the development is very tired            
-Vue:            
+## Vue.js:            
 The characteristic is that standing on the shoulder of react, many aspects are better            
 The disadvantage is that it is difficult to start, and large-scale development requires systematic development accumulation
             
