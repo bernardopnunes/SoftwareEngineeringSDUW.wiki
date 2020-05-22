@@ -28,11 +28,13 @@ Team Wang
 
 ## Brief Introduction
 ### What is React.js
-![icon of react](//5b0988e595225.cdn.sohucs.com/q_70,c_zoom,w_640/images/20171227/b7e5c603f92f4f5f9e0a820d134809d3.webp)
+![icon of react](https://upload-images.jianshu.io/upload_images/2979799-082a124643e0c57d.png)
+
 React.js (also known as React) is a JavaScript library for building user interfaces. It is an open source JavaScript framework that aims to create compelling and rich Web applications that can run efficiently with minimal coding. React.js focuses on the functionality of individual components, and developers find their newly developed web pages render faster.In addition to having the flexibility to cover extensive usage test exceptions, it also has a large tutorial base and a large developer community that can provide solutions for new developers as well as experienced developers.
 
 ### What is Vue.js
-![icon of vue](//5b0988e595225.cdn.sohucs.com/q_70,c_zoom,w_640/images/20171227/0cffdcd8dd984d7a84baa36ab4e9a58a.webp)
+![icon of vue](https://pics7.baidu.com/feed/b64543a98226cffcdcdaf5638c59c094f403eac8.jpeg?token=e115f3d65455c9e6a901ae5fad499040&amp;s=45903C7281E07D110ACC005E0000D0B2)
+
 Vue.js is a set of progressive JavaScript frameworks for building user interfaces.Unlike other large frameworks, Vue is designed to be applied layer by layer from the bottom up.The core Vue libraries focus only on the view layer and are very easy to learn and integrate with other libraries or existing projects.On the other hand, Vue is fully capable of driving complex single-page applications developed using single-file components and libraries supported by the Vue ecosystem.The goal of vue. js is to achieve responsive data binding and composite view components through the simplest possible API.
 
 <a id="adv" />
@@ -58,7 +60,7 @@ Vue.js is a set of progressive JavaScript frameworks for building user interface
 >
 >  
 >
-> * ** Virtual DOM**
+> * **Virtual DOM**
 >
 > >Speed is more and more fast, now many people are dozens or even hundreds of M optical fiber in the home, mobile phone is 4 g start, according to the way a web page to a few hundred K, and the browser itself will cache many resource files, why so few M optical fiber has been open, before open a slow have cached page or feel? This is because the browser itself has performance bottlenecks when dealing with the DOM, especially in traditional development, when frequently manipulating the DOM with JQuery or native JavaScript DOM manipulation functions, the browser has to constantly render the new DOM tree, resulting in the page looks very stuck.
 >>
