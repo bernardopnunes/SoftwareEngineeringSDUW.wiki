@@ -5,7 +5,7 @@
 You can also put the link of your poster downside your group in [groups wiki page](Groups)
 
 ## Presentation list:
-Presentations are conducted in this order.
+### Presentations are conducted in this order.
 
 1. Beauty and the beast
 
