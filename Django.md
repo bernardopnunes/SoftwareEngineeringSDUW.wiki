@@ -11,6 +11,7 @@
 * <a href="#DesignDjango"> Design of Django </a>
 * <a href="#Designphilosophy"> Design philosophy </a>
 * <a href="#AdvantagesDjango"> Advantages of Django </a>
+* <a href="#short"> Shortcoming </a>
 * <a href="#TrendDjango"> The development trend of Django </a>
 * <a href="#History"> History </a>
 * <a href="#Version_better"> Which Django version is better </a>
@@ -65,6 +66,11 @@ MTV model is similar to the MVC model. However, there are some differences in th
 |Model|Dealing with database and objecte|
 |Template|Showing the pages to user|
 |Controller|Dealing with logic between model and template|
+1. Stands for Model, the data access layer. This layer handles all transactions related to the data: how to access it, how to validate it, what behaviors are included, and the relationships between the data.
+2. Stands for Template, the presentation layer. This layer handles performance-related decisions about how to display in a page or other type of document.
+3. This layer contains the logic to access the model and retrieve the appropriate template. You can think of it as a bridge between the model and the template.
+
+
 
 <a id="Designphilosophy" />
 
@@ -182,6 +188,13 @@ Some of the busiest sites on the planet use Django’s ability to quickly and fl
 ## Incredibly versatile
 Companies, organizations and governments have used Django to build all sorts of things — from content management systems to social networks to scientific computing platforms.
 
+<a id="short" />
+
+# Shortcoming
+
+* Over-encapsulation: many classes and methods are encapsulated, which makes it easier to use directly, but harder to change.
+* Compared to C and C ++, Django's performance is low
+* This is all for you :Django comes with some lightweight applications that don't need it, and it's not portable like Flask.
 
 <a id="TrendDjango" />
 
