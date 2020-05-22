@@ -17,6 +17,7 @@
 * <a href="#code"> Helloworld in Vue.js </a>
 * <a href="#using"> Who is using Vue.js </a>
 * <a href="#integrated"> Vue.js Frontend with a Spring Boot Backend </a>
+* <a href="#ecosystem"> Vue.js and the Ecosystem </a>
 * <a href="#reference"> Reference </a>
 
 <a id="Over" />
@@ -184,9 +185,20 @@ More than 700 companies are using Vue.js. Some of the most important are: Xiaomi
 #### Friendly Recommends
 [We fairly recommend you to have a glance about another most popular modern JavaScript frameworks(as you metioned in Overview): Angular](https://github.com/bernardopnunes/SoftwareEngineeringSDUW/wiki/Angular)
 
+<a id="ecosystem" />
 
+## Vue.js and the Ecosystem
 
+The core library comes with tools and libraries both developed by the core team and contributors.
 
+### Official Tooling
+* **Devtools** - Browser devtools extension for debugging Vue.js applications
+* **Vue CLI** - Standard Tooling for rapid Vue.js development
+* **Vue Loader** - a webpack loader that allows the writing of Vue components in a format called Single-File Components (SFCs)
+### Official Libraries
+* **Vue Router** - The official router for Vue.js
+* **Vuex** - Flux-inspired Centralized State Management for Vue.js
+* **Vue Server Renderer** - Server-Side Rendering for Vue.js
 <a id="reference" />
 
 ## Reference
