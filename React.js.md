@@ -254,9 +254,7 @@ The component accepts certain props, such as the attributes that we need to make
 
  
 
-[[images/wps3.jpg]]
-
-[[images/wps4.jpg]]
+[[images/wps3.jpg]][[images/wps4.jpg]]
 
  
 <a id="Characteristic" />
