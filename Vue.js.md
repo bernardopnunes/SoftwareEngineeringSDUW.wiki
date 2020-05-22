@@ -58,7 +58,23 @@ On October 27, 2015, 1.0.0 was officially released.
 Preview 2.0 will be released on April 27, 2016.
 A more stable version of 1.0.24 is currently recommended.
 
-
+| Version | Release date | Title                    |
+| ------- | ------------ | ------------------------ |
+| 2.6     | 2019 Feb 4   | Macross                  |
+| 2.5     | 2017 Oct 13  | Level E                  |
+| 2.4     | 2017 Jul 13  | Kill la Kill             |
+| 2.3     | 2017 Apr 27  | JoJo's Bizarre Adventure |
+| 2.2     | 2017 Feb 26  | Initial D                |
+| 2.1     | 2016 Nov 22  | Hunter X Hunter          |
+| 2.0     | 2016 Sep 30  | Ghost in the Shell       |
+| 1.0     | 2015 Oct 27  | Evangelion               |
+| 0.12    | 2015 Jun 12  | Dragon Ball              |
+| 0.11    | 2014 Nov 7   | Cowboy Bebop             |
+| 0.10    | 2014 Mar 23  | Blade Runner             |
+| 0.9     | 2014 Feb 25  | Animatrix                |
+| 0.8     | 2014 Jan 27  | N/A                      |
+| 0.7     | 2013 Dec 24  | N/A                      |
+| 0.6     | 2013 Dec 8   | N/A                      |
 
 <a id="advan" />
 
