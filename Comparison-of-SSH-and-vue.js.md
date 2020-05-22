@@ -122,7 +122,7 @@ SSM is the mainstream Java EE enterprise framework after SSH, which is suitable 
 
 <a id="Hibernate and MyBatis (comparison of two ORM frameworks)" />
 
-##Hibernate and MyBatis (comparison of two ORM frameworks) 
+## Hibernate and MyBatis (comparison of two ORM frameworks) 
 
 |                                               | Hibernate     | MyBatis       |
 | :-------------------------------------------- |:-------------:| -------------:|
