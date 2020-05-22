@@ -100,7 +100,55 @@ Now the network speed is faster and faster. Many people have dozens or even hund
 
 Virtual DOM, in short, is a kind of computing that can be done through JavaScript in advance to calculate and optimize the final DOM operation. Because this DOM operation is a preprocessing operation, there is no real DOM operation, so it is called virtual dom. Finally, the DOM operation is actually submitted after the calculation, and the DOM operation changes are reflected on the DOM tree.
 
+<a id="disadvan" />
 
+## Disadvantages of Vue.js
+  * The ecosystem is not complete.
+  * Less scalability.
+***
+<a id="lifecycle" />
+
+## Lifecycle
+Each Vue instance goes through a series of initialization steps when it’s created - for example, it needs to set up data observation, compile the template, mount the instance to the DOM, and update the DOM when data changes. Along the way, it also runs functions called lifecycle hooks, giving users the opportunity to add their own code at specific stages.
+
+For example, the created hook can be used to run code after an instance is created:
+
+  new Vue({
+    data: {
+      a: 1
+       },created: function () {
+    console.log('a is: ' + this.a)
+  }
+})
+### Division of events in the lifecycle:
+**1) Lifecycle function during creation**
+* beforeCreate：
+The instance has just been created in memory, at this time, the data and methods properties have not been initialized;
+* Created：
+The instance has been created in memory, at this time data and methods have been created, and the template has not yet been compiled;
+* beforeMount：
+At this point, the template has been compiled, but it has not been mounted on the page;
+* Mounted：
+At this point, the compiled template has been mounted and displayed in the container specified on the page;
+
+**2) Life cycle function during operation**
+* beforeUpdate：
+This function is executed before the status update. At this time, the status value in data is the latest, but the data displayed on the interface is still old, because at this time, the DOM node has not been re-rendered;
+* Updated：
+This function is called after the instance is updated. At this time, the status value in data and the data displayed on the interface have been updated, and the interface has been re-rendered!
+
+**3) Life cycle function during destruction**
+* beforeDestroy：
+Called before the instance is destroyed. In this function, the instance is still fully available.
+* Destroyed：
+Called after the Vue instance is destroyed. After calling this function, everything indicated by the Vue instance will be unbound, all event listeners will be removed, and all child instances will also be 
+destroyed.
+
+
+
+Below is a diagram for the instance lifecycle.
+
+***
 
 <a id="reasons" />
 
