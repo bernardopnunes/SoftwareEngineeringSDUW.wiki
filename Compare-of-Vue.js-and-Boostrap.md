@@ -68,6 +68,26 @@ The Vue community is very popular, with all kinds of UI components, animation ef
 
 3. There are N ways to write the same set of requirements with Vue. It is easy to cause maintenance difficulties caused by inconsistent code styles.
 
+4. **Less Plugins/Components**
+
+Common plugins are useful as they work with various other tools to make development easy. Vue.js does not have most of the common plugins, and that is the drawbacks of Vue.js.
+
+5. **Vue.js Evolving Fast**
+
+What is working in Vue today may be outdated tomorrow. This is the most significant drawbacks of Vue as developers find it is rather complicated, and they have to learn the framework quite frequently.
+
+6. **Issues with iOS & Safari**
+
+If you are using Vue.js app on older version iOS and Safari, then you are supposed to get some problems, though they are fixable.
+
+7. **Small Community**
+
+Vue was initially launched in 2014, and therefore it is still new and evolving very fast. As a result, it is not so popular compared to other frameworks such as React and Angular. Besides, as a Chinese company has created the framework, most of the code has been written in the Chinese language, which creates some issues for English speaking users. Most of the members in the community are non-English speakers that too in small numbers which may not be supportive.
+
+8. **More Flexible than Needed**
+
+Flexibility is excellent, but it’s not always good as when you are working on some more significant projects in which developers are involved, then it will create some issues. Over-flexibility causes more errors and irregularity within the code. More errors and irregularity means, projects will get delayed.
+
 # Features
 ## Bootstrap
 * Preprocessors: Bootstrap ships with vanilla CSS, but its source code utilizes the two most popular CSS preprocessors, Less and Sass. Quickly get started with precompiled CSS or build on the source.
