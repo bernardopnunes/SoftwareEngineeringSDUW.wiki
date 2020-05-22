@@ -39,7 +39,7 @@ The functionality of the Spring framework can be used in any J2EE server, and mo
 
 <h2 id="2">advantages and disadvantages</h2>
 
-### advantages  
+### Advantages  
 1. It provides a method of managing objects, which can effectively organize the objects in the middle layer. A perfect frame "glue".  
 2. Use Spring's IOC container to transfer the dependency between objects to Spring, reduce the coupling between components, and let us focus on application logic.  
 3. The hierarchical structure is adopted, which can be added to the project incrementally.  
@@ -49,7 +49,7 @@ The functionality of the Spring framework can be used in any J2EE server, and mo
 7. Spring DI mechanism reduces the complexity of business object replacement.  
 8. Spring is highly open and does not rely on spring. Developers are free to choose part or all of Spring.  
 
-### disadvantages
+### Disadvantages
 1. Interrupt the logic of the application program, making the code incomplete and not intuitive. At this time, only from the Source can not fully grasp all the behaviors of the application.  
 2. Configure the logic that should have been coded, increasing the chance of error and additional burden.  
 3. Time goes backwards and the support of IDE is lost. In the era of IDE's increasingly powerful functions, the past code refactoring and other headaches are more and more easy. Moreover, IDE also provides many powerful auxiliary functions, which reduces the threshold of programming. Generally speaking, it is much easier to maintain the code than to maintain the configuration file, or the mixture of configuration file and code.  
