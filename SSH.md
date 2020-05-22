@@ -9,6 +9,7 @@
 * <a href="#1"> What is SSH </a>
 * <a href="#2"> The business process of SSH framework </a>
 * <a href="#6"> SSH = Struts + Spring + Hibernate </a>
+* <a href="#9"> The sample SSH code
 * <a href="#3"> The advantages of the SSH framework </a>
 * <a href="#8"> The disadvantages of the SSH framework </a>
 * <a href="#4"> The significance of the SSH framework </a>
@@ -189,11 +190,56 @@ In December 2018, Hibernate ORM 5.4.0 Final was released.
 
 <a id="9" />
 
-# The core code of SSH framework
-![](https://img-blog.csdn.net/20180426095929633)
+# The sample code of SSH framework
+  
+## hibernate
+`<!DOCTYPE hibernate-mapping PUBLIC`  
+ ` "-//Hibernate/Hibernate Mapping DTD 3.0//EN"`  
+ ` "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">`  
+`<hibernate-mapping>`  
+ `<class name="com.xwd.entity.User" table="user">`  
+ ` <id name="id"> `  
+ `<generator class="native"/>`  
+`</id>`  
+ `<property name="name"/>`  
+ `<property name="pwd"/>`
 
+## stutus
+`<?xml version="1.0" encoding="UTF-8"?>`  
+`<!DOCTYPE struts PUBLIC`  
+	`"-//Apache Software Foundation//DTD Struts Configuration 2.3//EN"`  
+	` "http://struts.apache.org/dtds/struts-2.3.dtd">`  
+`<struts>`  
+	`<package name="default" extends="struts-default">`  
+		`<action name="testaction_*" class="ta" method="{1}">`  
+			`<result name="success">/list.jsp</result>`  
+		`</action>`  	
+	`</package>`  
+`</struts>`  
+
+## Spring  
+	<property name="mappingResources">
+			<list>
+				<value>com/xwd/entity/User.hbm.xml</value>
+			</list>
+		</property>
+	</bean>
+	
+		
+	
+	<bean id="td" class="com.xwd.dao.TestDao">
+		<property name="sf" ref="sf"></property>
+	</bean>
+	
+	<bean id="ts" class="com.xwd.service.TestService">
+		<property name="testdao" ref="td"></property>
+	</bean>
+	
+	<bean id="ta" class="com.xwd.action.TestAction">
+		<property name="testservice" ref="ts"></property>
+	</bean>
+	
 <a id="3" />
-
 # The advantages of SSH framework
 
 1. A typical three-tier architecture embodies the idea of MVC(Model, View and Controller), which can relieve developers of the burden and effort of re-establishing solutions to complex problems, facilitate agile development of new requirements, and reduce the development time cost
@@ -233,11 +279,17 @@ Application framework is more inclined to software reuse for professional fields
 6. [https://blog.csdn.net/ycclydy/article/details/80451571](https://blog.csdn.net/ycclydy/article/details/80451571)
 7. [https://www.cnblogs.com/hoobey/p/6100937.html](https://www.cnblogs.com/hoobey/p/6100937.html)
 8. [https://blog.csdn.net/qq_28143647/article/details/79459004](https://blog.csdn.net/qq_28143647/article/details/79459004)
-9. [https://www.jianshu.com/p/69030f8f5437](https://www.jianshu.com/p/69030f8f5437)
+9. [https://www.jianshu.com/p/69030f8f5437](https://www.jianshu.com/p/69030f8f5437) 
+10. [https://blog.csdn.net/sinat_37001576/java/article/details/80089526](https://blog.csdn.net/sinat_37001576/java/article/details/80089526)
 
 <a id="7" />
 
 # Division of work
+## The division of Seven Dwarves
+Jifeng Li,Jiawei Du,Bowei Wang finished the work of SSH.
+
+**The following is our group's contribution to this wiki：**
+
 ## The division of Seven Dwarves
 Song Zekai,Guan Hongzheng,Zhang Yaqing and Zhu Hongrui finished the work of SSH.
 
