@@ -62,11 +62,11 @@ The Vue community is very popular, with all kinds of UI components, animation ef
 
 ### Cons of Vue.js
 
-1.In order to catch up with the existing framework, Vue has given Vuex and VueRouter the official supporting technical solutions for the entire ecological environment. This is a good thing, but if we look for other frameworks that can replace Vuex and VueRouter, the requirements are more popular, the files are complete, the update frequency is faster and there are tutorials, you will find none. So Vue currently lacks a "second choice".
+1. In order to catch up with the existing framework, Vue has given Vuex and VueRouter the official supporting technical solutions for the entire ecological environment. This is a good thing, but if we look for other frameworks that can replace Vuex and VueRouter, the requirements are more popular, the files are complete, the update frequency is faster and there are tutorials, you will find none. So Vue currently lacks a "second choice".
 
-2,Vue does not lack introductory tutorials, but it lacks high-level tutorials and documentation. There are also books.
+2. Vue does not lack introductory tutorials, but it lacks high-level tutorials and documentation. There are also books.
 
-3,There are N ways to write the same set of requirements with Vue. It is easy to cause maintenance difficulties caused by inconsistent code styles.
+3. There are N ways to write the same set of requirements with Vue. It is easy to cause maintenance difficulties caused by inconsistent code styles.
 
 # Features
 ## Bootstrap
