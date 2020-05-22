@@ -420,26 +420,23 @@ Now we can see a constantly changing time on the browser page：
 
 ## Reference
 
-1..En.wikipedia.org. 2020. React (Web Framework). [online] Available at: <https://en.wikipedia.org/wiki/React_(web_framework)> [Accessed 21 May 2020]. [En.wikipedia.org. 2020. React (Web Framework). [online][Accessed 21 May 2020]. ](https://en.wikipedia.org/wiki/React_(web_framework))
+1.En.wikipedia.org. 2020. React (Web Framework). [online] Available at: <https://en.wikipedia.org/wiki/React_(web_framework)> [Accessed 21 May 2020].
+2. Baijiahao.baidu.com. 2020. React.Js会在2019年继续占据主导地位吗？. [online] Available at: <https://baijiahao.baidu.com/s?id=1623170597316218984&wfr=spider&for=pc> [Accessed 21 May 2020].
+3. Blog.csdn.net. 2020. React工作原理_Javascript_浅夏晴空的博客-CSDN博客. [online] Available at: <https://blog.csdn.net/gongch0604/article/details/80166433> [Accessed 21 May 2020].
+4. 简书. 2020. Reactjs历史时间轴一览. [online] Available at: <https://www.jianshu.com/p/ad533d71f79e> [Accessed 21 May 2020].
+5. React.docschina.org. 2020. React – 用于构建用户界面的 Javascript 库. [online] Available at: <https://react.docschina.org/> [Accessed 21 May 2020].
+6. En.wikipedia.org. 2020. React (Web Framework). [online] Available at: <https://en.wikipedia.org/wiki/React_(web_framework)> [Accessed 21 May 2020].
+7. CSS-Tricks. 2020. Advanced Tooling For Web Components | CSS-Tricks. [online] Available at: <https://css-tricks.com/advanced-tooling-for-web-components/> [Accessed 21 May 2020].
+8. Cnblogs.com. 2020. 目前js比较流行的js框架 - 程序猿- - 博客园. [online] Available at: <https://www.cnblogs.com/zx0303/p/js-liuxingkuangjia.html> [Accessed 21 May 2020].
+9. Segmentfault.com. 2020. Javascript - React适用于哪些应用场景 - Segmentfault 思否. [online] Available at: <https://segmentfault.com/q/1010000003854305> [Accessed 21 May 2020].
+10. 2020. [online] Available at: <https://medium.com/js-dojo/react-or-vue-which-javascript-ui-library-should-you-be-using-543a383608d%23.dgeudmjmb> [Accessed 21 May 2020].
+11. React.docschina.org. 2020. 入门教程: 认识 React – React. [online] Available at: <https://react.docschina.org/tutorial/tutorial.html> [Accessed 21 May 2020].
+12. React.docschina.org. 2020. 入门教程: 认识 React – React. [online] Available at: <https://react.docschina.org/tutorial/tutorial.html> [Accessed 21 May 2020].
+13. 2020. [online] Available at: <https://www.zybuluo.com/zhongjianxin/note/832918> [Accessed 21 May 2020].
+14. Reactjs.org. 2020. Hello World – React. [online] Available at: <https://reactjs.org/docs/hello-world.html> [Accessed 21 May 2020].
+15. Runoob.com. 2020. React 安装 | 菜鸟教程. [online] Available at: <https://www.runoob.com/react/react-install.html> [Accessed 21 May 2020].
+16. Runoob.com. 2020. React 元素渲染 | 菜鸟教程. [online] Available at: <https://www.runoob.com/react/react-rendering-elements.html> [Accessed 21 May 2020].
+17. 2020. [online] Available at: <https://www.cnblogs.com/sunyangkai123/p/10840390.html> [Accessed 21 May 2020].
+18. React 中文. 2020. Reactjs学习体验. [online] Available at: <http://react-china.org/t/reactjs/943> [Accessed 21 May 2020].
 
-2. [Baijiahao.baidu.com. 2020. **React.Js会在2019年继续占据主导地位吗？** [Accessed 21 May 2020].](https://baijiahao.baidu.com/s?id=1623170597316218984&wfr=spider&for=pc)
 
-3. [`react.js`'s history ]( https://www.jianshu.com/p/ad533d71f79e)
-
-4. [`react.js`'s design philosophy and principle 1](https://react.docschina.org/)
-
-5. [`react.js`'s design philosophy and principle 2](https://blog.csdn.net/gongch0604/article/details/80166433)
-
-6. [Components Assembly 1](https://css-tricks.com/demonstrating-reusable-react-components-in-a-form/)
-7. [Components Assembly 2]( https://css-tricks.com/advanced-tooling-for-web-components/)
-8. [Weak point of react.js 1]( https://blog.csdn.net/weixin_30300523/article/details/98063466#%E5%A4%A7%E5%A4%9A%E6%95%B0%E5%9D%91%E6%B2%A1%E8%B8%A9%E5%87%BA%E6%9D%A5/)
-9. [Weak point of react.js 2](https://www.zhihu.com/question/263638712)
-10. [advantage of react.js](https://react.docschina.org/tutorial/tutorial.html)
-11. [advantage of react.js](https://www.zybuluo.com/zhongjianxin/note/832918)
-12. [simple example 1](https://reactjs.org/docs/hello-world.html)
-13. [simple example 2](https://www.runoob.com/react/react-install.html)
-14. [simple example 3](https://www.runoob.com/react/react-rendering-elements.html)
-15. [Experience of `react.js` 1](https://www.cnblogs.com/sunyangkai123/p/10840390.html )
-16. [Experience of `react.js` 2](https://www.jianshu.com/p/227d9a84f3f2)
-17. [Experience of `react.js` 3](https://www.jianshu.com/p/0a96b79749ea)
-18. [Experience of `react.js` 4](http://react-china.org/t/reactjs/943)
