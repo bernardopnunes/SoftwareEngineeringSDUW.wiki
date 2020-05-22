@@ -51,6 +51,18 @@ AngularJS is a JavaScript-based open-source front-end web framework mainly maint
 VueJS is an open source progressive JavaScript framework used to develop interactive web interfaces. It is one of the famous frameworks used to simplify web development. VueJS focusses on the view layer. It can be easily integrated into big projects for front-end development without any issues.
 The installation for VueJS is very easy to start with. Any developer can easily understand and build interactive web interfaces in a matter of time. VueJS is created by Evan You, an ex-employee from Google. The first version of VueJS was released in Feb 2014.
 
+<a id="A  Comparison Angular vs. React vs. Vue" />
+
+## A Comparison Angular vs. React vs. Vue
+
+* Usage and popularity
+
+A good measure of their popularity is the number of stars their GitHub repository has acquired.React and R have always been popular, and the number of stars on Vue changed suddenly in mid-2016. Recently, Vue was one of the most popular frameworks along with React.
+![](https://iotvnaw69daj.i.optimole.com/6LNb4wA-R5StNuCI/w:693/h:452/q:90/dpr:1.5/https://mk0codeinwp10tp0961a.kinstacdn.com/wp-content/uploads/2019/01/star-history.png)
+
+![](https://s3.tproger.ru/uploads/2018/12/1_a8ANIeKV-H8uTXaXOcfPEQ1.png)
+* 
+
 <a id="Summary" />
 
 ## Summary
