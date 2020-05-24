@@ -53,7 +53,7 @@ Poster link:
 
 12. Team Wang
 
-Poster link:
+Poster link:[https://github.com/Frost2020/2020SE/blob/master/Compare%20of%20React.js%20and%20Vue.js.pdf](https://github.com/Frost2020/2020SE/blob/master/Compare%20of%20React.js%20and%20Vue.js.pdf)
 
 13. California
 
