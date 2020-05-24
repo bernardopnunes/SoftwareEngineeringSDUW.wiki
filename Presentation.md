@@ -29,7 +29,7 @@ Poster link:
 
 6. 9-up
 
-Poster link:
+Poster link:[https://github.com/liuxiaoyu1104/poster/blob/master/poster.pdf](https://github.com/liuxiaoyu1104/poster/blob/master/poster.pdf)
 
 7. the beauties
 
