@@ -17,7 +17,7 @@ Poster link:
 
 3. dsNo1
 
-Poster link:[https://github.com/ZijunWang810/Poster/blob/master/dsNo1_1.jpg](https://github.com/ZijunWang810/Poster/blob/master/dsNo1_1.jpg)
+Poster link:[https://github.com/ZijunWang810/Poster/blob/master/dsNo1.pdf](https://github.com/ZijunWang810/Poster/blob/master/dsNo1.pdf)
 
 4. goodgood
 
