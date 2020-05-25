@@ -2,9 +2,6 @@
 
 **Hello World!**
 
-[Review](https://github.com/dehaitest/SDUWdemo/wiki/Review-lecture-3)
-
-[Have fun](https://ncase.me/trust/)
 
 Welcome to the Software Engineering course, a course offered by [the Australian National University (ANU)](The-Australian-National-University) and [the Shandong University (SDUW)](The-Shandong-University).
 
@@ -14,7 +11,7 @@ Let's start?!
 
 Do you have a group? If not, go to the [Groups](Groups) page.
 
-Do you know how to use the GitHub Wiki? No? No worries! @zhihengzhou and @dehaiXXX will teach you during the first tutorial. We also prepared a step-by-step guide to help you build your own Wiki papes: [How to create and edit a Github wiki](How-to-create-and-edit-a-GitHub-wiki).
+Do you know how to use the GitHub Wiki? No? No worries! @zhihengzhou and @DehaiZhao will teach you during the first tutorial. We also prepared a step-by-step guide to help you build your own Wiki papes: [How to create and edit a Github wiki](How-to-create-and-edit-a-GitHub-wiki).
 
 You can work on this Wiki locally if you prefer. Use the command below in your terminal:
 
@@ -27,6 +24,9 @@ This Wiki is inspired by the following Github projects:
 * [mcMMO-Dev/mcMMO](https://github.com/mcMMO-Dev/mcMMO/wiki)
 * [thinkaurelius/titan](https://github.com/thinkaurelius/titan/wiki)
 
+[Lecture 3 - Review](https://github.com/dehaitest/SDUWdemo/wiki/Review-lecture-3)
+
+[Have fun](https://ncase.me/trust/)
 
 ## Reference
 
