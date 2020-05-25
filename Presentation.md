@@ -49,7 +49,7 @@ Poster link:
 
 11. wiki master
 
-Poster link:
+Poster link:[https://github.com/soysc/Wiki-Master/blob/master/dango%26flask.pdf](https://github.com/soysc/Wiki-Master/blob/master/dango%26flask.pdf)
 
 12. Team Wang
 
