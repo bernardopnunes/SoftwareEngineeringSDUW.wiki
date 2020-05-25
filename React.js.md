@@ -45,7 +45,7 @@ Team Wang
 
 Over the past few years, `react.js` has become one of the most popular tools for building Web applications. The main reason React is popular is that it doesn't require any extra effort or developer rework. With the flexibility and robustness it provides, developers can build complex modules faster and more easily and reuse as much code as possible in other modules, ensuring that faster applications can be easily rendered in different browsers with very little load time. This makes it a perfect choice for developers who are passionate about cross-browser compatibility.
 
-
+<a id="History" />
 
 ## Development History
 
