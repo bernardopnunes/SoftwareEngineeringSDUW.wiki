@@ -107,4 +107,13 @@ In conclusion,Vue.js and Node.js are fundamentally different.Vue.js is a progres
 https://baike.sogou.com/m/fullLemma?key=node.js
 
 https://www.cnblogs.com/masterhxh/p/12655007.html
-
+# Division of work
+Meilin Guo(@juicyguo) summary
+Ziyue Wang（@Ashley-zy）comparison
+Yilin Li（@SakuraLyl）Introduction and examples of node.js
+Ye Tao（@taoye886）The advantages and disadvantages of node.js
+Jinran Wang(@Eilands) do wikipage
+Mufeng Su(@su-mufeng) do wikipage
+Xinyi Dai(@DaisyDai233) The advantages and disadvantages of vue.js
+Shaofei Xu(@Sophie973) comparison
+Rao Wang(@Wendy-rao) Introduction and examples of vue.js
