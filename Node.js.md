@@ -29,3 +29,13 @@ The primary goal of NodeJs is to provide a simple development tool for creating 
 Node.js is a development tool for developing various web servers. In the Node.js server, it runs the high-performance V8 JavaScript scripting language, which is a scripting language that can run on the server side.
 4. Short development cycle, low development cost and low learning cost
 Node.js itself spends minimal hardware costs, pursuing higher concurrency and higher processing performance.
+# Division of work
+* Meilin Guo(@juicyguo) summary
+* Ziyue Wang（@Ashley-zy）summary
+* Yilin Li（@SakuraLyl）Introduction and examples of node.js
+* Ye Tao（@taoye886）The advantages and disadvantages of node.js
+* Jinran Wang(@Eilands) Hisotory
+* Mufeng Su(@su-mufeng) do wikipage The advantages and disadvantages of node.js
+* Xinyi Dai(@DaisyDai233) The advantages and disadvantages of node.js
+* Shaofei Xu(@Sophie973) The advantages and disadvantages of node.js
+* Rao Wang(@Wendy-rao) the code
