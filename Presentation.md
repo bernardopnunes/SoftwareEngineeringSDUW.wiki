@@ -21,7 +21,7 @@ Poster link:[https://github.com/ZijunWang810/Poster/blob/master/dsNo1.pdf](https
 
 4. goodgood
 
-Poster link:
+Poster link:[https://github.com/su-mufeng/node.js-and-vue.js/blob/master/poster.pdf](https://github.com/su-mufeng/node.js-and-vue.js/blob/master/poster.pdf)
 
 5. seven Dwarves
 
