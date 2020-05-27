@@ -59,8 +59,7 @@ Poster link:
 13. California
 
 Poster link:
-[https://github.com/California3/Web-Frameworks/blob/master/test1.png]
-(https://github.com/California3/Web-Frameworks/blob/master/test1.png)
+https://github.com/California3/Web-Frameworks/blob/master/test1.png
 ### Class 1
 1. The right light team
 2. goodgood
