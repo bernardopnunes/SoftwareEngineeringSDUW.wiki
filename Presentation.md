@@ -33,7 +33,7 @@ Poster link:[https://github.com/liuxiaoyu1104/poster/blob/master/poster.pdf](htt
 
 7. the beauties
 
-Poster link:
+Poster link:https://github.com/Wiliingwii/Beauties/blob/master/The%20Beauties.pdf
 
 8. Petty and Low Group
 
