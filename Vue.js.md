@@ -445,3 +445,13 @@ Vue.js is very popular when it comes to creating rich User Interface and Single 
 *   Cnblogs.com. 2020. Vue 组件系统 - 与鹿逐秋 - 博客园. [online] Available at: <https://www.cnblogs.com/wangyueping/p/11445766.html> [Accessed 22 May 2020].
 * 简书. 2020. Github Markdown语法--图文详解. [online] Available at: <https://www.jianshu.com/p/8d7325f54ce4> [Accessed 22 May 2020].
 *  Cloud.tencent.com. 2020. Vue.Js渐进式javascript框架 - 云+社区 - 腾讯云. [online] Available at: <https://cloud.tencent.com/developer/article/1585755> [Accessed 22 May 2020].
+# Division of work
+* Meilin Guo(@juicyguo) what is vue.js
+* Ziyue Wang（@Ashley-zy）what is vue.js
+* Yilin Li（@SakuraLyl）reference to MVVM
+* Ye Tao（@taoye886）reference to MVVM
+* Jinran Wang(@Eilands) The advantages of node.js
+* Mufeng Su(@su-mufeng) do wikipage The advantages of node.js
+* Xinyi Dai(@DaisyDai233) The advantages of vue.js
+* Shaofei Xu(@Sophie973) The advantages of vue.js
+* Rao Wang(@Wendy-rao) the code of helloworld
