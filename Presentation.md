@@ -13,7 +13,7 @@ Poster link:
 
 2. The right light team
 
-[https://github.com/MapleSea777/Django-and-Tornado/blob/master/Django%20and%20Tornado.pdf](https://github.com/MapleSea777/Django-and-Tornado/blob/master/Django%20and%20Tornado.pdf)
+Poster link:[https://github.com/MapleSea777/Django-and-Tornado/blob/master/Django%20and%20Tornado.pdf](https://github.com/MapleSea777/Django-and-Tornado/blob/master/Django%20and%20Tornado.pdf)
 
 3. dsNo1
 
