@@ -37,7 +37,7 @@ Poster link:https://github.com/Wiliingwii/Beauties/blob/master/The%20Beauties.pd
 
 8. Petty and Low Group
 
-Poster link:
+Poster link:https://github.com/Edward-HE/Petty-and-Low-Group/blob/master/Petty%26Low-poster.pdf
 
 9. EDG
 
