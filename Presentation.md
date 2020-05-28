@@ -45,7 +45,7 @@ Poster link:
 
 10. The Hateful Eight
 
-Poster link:
+Poster link:[https://github.com/TTurambar/sss/blob/master/THE8.pptx](https://github.com/TTurambar/sss/blob/master/THE8.pptx)
 
 11. wiki master
 
