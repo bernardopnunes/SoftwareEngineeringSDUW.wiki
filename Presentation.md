@@ -25,7 +25,7 @@ Poster link:[https://github.com/su-mufeng/node.js-and-vue.js/blob/master/poster.
 
 5. seven Dwarves
 
-Poster link:
+Poster link:[https://github.com/Alice-szk/Django-and-SSH/blob/master/Poster.pdf](https://github.com/Alice-szk/Django-and-SSH/blob/master/Poster.pdf)
 
 6. 9-up
 
