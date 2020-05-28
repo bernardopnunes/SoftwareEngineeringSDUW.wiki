@@ -54,7 +54,7 @@ Poster link:[https://github.com/soysc/Wiki-Master/blob/master/django%26flask.pdf
 12. Team Wang
 
 Poster link:
-[https://github.com/Frost2020/2020SE/blob/master/Compare%20of%20React.js%20and%20Vue.js.pdf](https://github.com/Frost2020/2020SE/blob/master/Compare%20of%20React.js%20and%20Vue.js.pdf)
+[https://github.com/Frost2020/2020SE/blob/master/Compare%20of%20React%20and%20Vue.pdf](https://github.com/Frost2020/2020SE/blob/master/Compare%20of%20React%20and%20Vue.pdf)
 
 13. California
 
