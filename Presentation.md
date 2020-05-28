@@ -45,8 +45,7 @@ Poster link:
 
 10. The Hateful Eight
 
-Poster link:[https://github.com/TTurambar/sss/blob/master/THE8.pptx](https://github.com/TTurambar/sss/blob/master/THE8.pptx)
-
+Poster link:[https://github.com/TTurambar/sss/blob/master/THE8.pdf](https://github.com/TTurambar/sss/blob/master/THE8.pdf)
 11. wiki master
 
 Poster link:[https://github.com/soysc/Wiki-Master/blob/master/django%26flask.pdf](https://github.com/soysc/Wiki-Master/blob/master/django%26flask.pdf)
