@@ -63,8 +63,7 @@ Poster link:
 png: 
 https://github.com/California3/Web-Frameworks/blob/master/test1.png
 
-pdf:
-https://www.6zgm.com/io/index.php?user/publicLink&fid=8910iQcl4rLby2mEklKG1eeLtuiUQvmwM2LZsr_hmBq2oWUbwd5GAvpgl_BA7k3zQ6SsW6W6z-ACz-YYbRmdxbISgMISQHwSKhw8IjPlI_q-Va8r5HlIcuPuykWN&file_name=/California.pdf
+
 ### Class 1
 1. The right light team
 2. goodgood
