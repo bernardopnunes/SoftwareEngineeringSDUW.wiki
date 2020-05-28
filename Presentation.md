@@ -45,7 +45,7 @@ Poster link:[https://github.com/xiaozhuzhu2333/Spring-SPringMVC/blob/master/spri
 
 10. The Hateful Eight
 
-Poster link:[https://github.com/TTurambar/sss/blob/master/THE8.pdf](https://github.com/TTurambar/sss/blob/master/THE8.pdf)
+Poster link:[https://github.com/TTurambar/sss/blob/master/THE8pos.pdf](https://github.com/TTurambar/sss/blob/master/THE8pos.pdf)
 
 11. wiki master
 
