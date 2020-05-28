@@ -9,7 +9,7 @@ You can also put the link of your poster downside your group in [groups wiki pag
 
 1. Beauty and the beast
 
-Poster link:
+Poster link:[https://github.com/vipbuddy/Software-Engineering/blob/master/angular%20and%20vue.pdf](https://github.com/vipbuddy/Software-Engineering/blob/master/angular%20and%20vue.pdf)
 
 2. The right light team
 
